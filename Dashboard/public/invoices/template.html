@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Invoice Template</title>
+    <style>
+      .invoice-container {
+        box-sizing: border-box;
+        overflow: hidden;
+        font-family: "Helvetica", "Arial", sans-serif;
+        background-color: #ffffff;
+        border: 1px solid #e0e0e0;
+        border-radius: 8px;
+        padding: 30px 40px;
+        max-width: 900px;
+        margin: 30px auto;
+        color: #2d3748;
+      }
+      header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding-bottom: 15px;
+        margin-bottom: 20px;
+        border-bottom: 2px solid #e2e8f0;
+      }
+      .company-header h1 {
+        margin: 0;
+        font-size: 1.9em;
+        font-weight: 700;
+        color: #1a4971;
+        text-transform: uppercase;
+      }
+      .company-header p {
+        margin: 3px 0;
+        font-size: 0.9em;
+        color: #4a5568;
+      }
+      .logo {
+        width: 140px;
+        height: auto;
+      }
+      .invoice-title {
+        text-align: center;
+        margin: 20px 0;
+      }
+      .invoice-title h2 {
+        margin: 0;
+        font-size: 1.7em;
+        font-weight: 600;
+        color: #1a4971;
+      }
+      .billed-to {
+        text-align: center;
+        font-size: 1em;
+        color: #4a5568;
+        margin-top: 5px;
+      }
+      .billed-to strong {
+        color: #1a4971;
+        font-weight: 600;
+      }
+      .meta-info {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 15px;
+        margin: 25px 0;
+        font-size: 0.95em;
+      }
+      .meta-info div {
+        color: #4a5568;
+      }
+      .meta-info strong {
+        color: #1a4971;
+        font-weight: 600;
+      }
+      .stats {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+        gap: 15px;
+        margin: 25px 0;
+      }
+      .stat-box {
+        background: #ffffff;
+        border: 1px solid #e2e8f0;
+        border-radius: 6px;
+        padding: 15px;
+        text-align: center;
+      }
+      .stat-box h4 {
+        margin: 0;
+        font-size: 0.85em;
+        font-weight: 500;
+        color: #718096;
+        text-transform: uppercase;
+      }
+      .stat-box p {
+        margin: 8px 0 0;
+        font-size: 1.15em;
+        font-weight: 700;
+        color: #1a4971;
+      }
+      h3 {
+        color: #1a4971;
+        font-size: 1.2em;
+        font-weight: 600;
+        margin: 20px 0 10px;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-bottom: 20px;
+        page-break-inside: avoid;
+      }
+      table tr {
+        page-break-inside: avoid;
+        page-break-after: auto;
+      }
+      table th,
+      table td {
+        border: 1px solid #e2e8f0;
+        padding: 12px 10px;
+        font-size: 0.9em;
+        text-align: left;
+        min-height: 30px;
+      }
+      table th {
+        background-color: #1a4971;
+        color: #ffffff;
+        font-weight: 600;
+        text-transform: uppercase;
+        font-size: 0.85em;
+      }
+      table td {
+        background-color: #ffffff;
+        color: #2d3748;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="invoice-container">
+      <header>
+        <div class="company-header">
+          <h1>Sideways Tours and Car Hire</h1>
+          <p>P.O Box 42369-00100, Nairobi, Kenya</p>
+          <p>Email: info@sidewaystoursandcarhire.com</p>
+          <p>Phone: +254 0709 346 000</p>
+        </div>
+        <img
+          src="/SidewaysLogo.jpg"
+          alt="Sideways Logo"
+          class="logo"
+          onerror="this.src='/fallback-logo.png'"
+        />
+      </header>
+
+      <div class="invoice-title">
+        <h2>Invoice {{invoiceNumber}}</h2>
+        <p class="billed-to">Billed To: <strong>{{agencyName}}</strong></p>
+      </div>
+
+      <div class="meta-info">
+        <div><strong>Invoice ID:</strong> {{invoiceId}}</div>
+        <div><strong>Issued:</strong> {{issuedAt}}</div>
+        <div>
+          <strong>Billing Period:</strong> {{periodStart}} – {{periodEnd}}
+        </div>
+        <div><strong>Status:</strong> {{status}}</div>
+      </div>
+
+      <div class="stats">
+        <div class="stat-box">
+          <h4>Total Trips</h4>
+          <p>{{totalTrips}}</p>
+        </div>
+        <div class="stat-box">
+          <h4>Total Dispatches</h4>
+          <p>{{totalDispatchCount}}</p>
+        </div>
+        <div class="stat-box">
+          <h4>Total Bookings</h4>
+          <p>{{totalBookingCount}}</p>
+        </div>
+      </div>
+
+      <h3>Trip Details</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Trip Code</th>
+            <th>Route</th>
+            <th>Date</th>
+            <th>Dispatches</th>
+            <th>Bookings</th>
+            <th>Trip Cost</th>
+          </tr>
+        </thead>
+        <tbody>
+          {{tripRows}}
+        </tbody>
+      </table>
+    </div>
+  </body>
+</html>

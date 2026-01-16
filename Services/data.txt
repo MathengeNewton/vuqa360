@@ -1,0 +1,19 @@
+sudo systemctl restart postgresql.service
+sudo /etc/init.d/postgresql restart
+sudo systemctl restart postgresql
+sudo systemctl reload postgresql
+
+# Database administrative login by Unix domain socket
+local   all             postgres                                trust
+
+# TYPE  DATABASE        USER            ADDRESS                 METHOD
+
+# "local" is for Unix domain socket connections only
+local   all             all                                     peer
+# IPv4 local connections:
+#host    all             all             127.0.0.1/32            scram-sha-256
+host    all             all             172.17.0.1/16           trust
+host    all             all             172.18.0.1/16           trust
+host    all             all             172.19.0.1/16           trust
+
+ALTER ROLE potsgres  WITH PASSWORD 'password';

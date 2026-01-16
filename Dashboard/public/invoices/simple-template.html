@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Invoice Simple Template</title>
+    <style>
+      .invoice-container {
+        box-sizing: border-box;
+        font-family: "Helvetica", "Arial", sans-serif;
+        background-color: #ffffff;
+        padding: 20px;
+        max-width: 900px;
+        margin: 10px auto;
+        color: #2d3748;
+      }
+      h3 {
+        color: #1a4971;
+        font-size: 1.2em;
+        font-weight: 600;
+        margin: 10px 0;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-bottom: 20px;
+        page-break-inside: avoid;
+      }
+      table tr {
+        page-break-inside: avoid;
+        page-break-after: auto;
+      }
+      table th,
+      table td {
+        border: 1px solid #e2e8f0;
+        padding: 12px 10px;
+        font-size: 0.9em;
+        text-align: left;
+        min-height: 30px;
+      }
+      table th {
+        background-color: #1a4971;
+        color: #ffffff;
+        font-weight: 600;
+        text-transform: uppercase;
+        font-size: 0.85em;
+      }
+      table td {
+        background-color: #ffffff;
+        color: #2d3748;
+      }
+      .total-section {
+        padding-top: 20px;
+        padding-bottom: 10px;
+        margin-bottom: 10px;
+        text-align: right;
+      }
+      .total-section h2 {
+        color: #1a4971;
+        font-size: 1.4em;
+        font-weight: 700;
+      }
+      footer {
+        text-align: center;
+        margin-top: 40px;
+        padding-top: 15px;
+        border-top: 1px solid #e2e8f0;
+        font-size: 0.85em;
+        color: #718096;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="invoice-container">
+      <table>
+        <thead>
+          <tr>
+            <th>Trip Code</th>
+            <th>Route</th>
+            <th>Date</th>
+            <th>Dispatches</th>
+            <th>Bookings</th>
+            <th>Trip Cost</th>
+          </tr>
+        </thead>
+        <tbody>
+          {{tripRows}}
+        </tbody>
+        <div class="total-section">{{totalDue}}</div>
+      </table>
+
+      <footer>
+        © 2025 Sideways Tours and Car Hire — All Rights Reserved.
+        <br />
+        Thank you for choosing Sideways for your transport solutions.
+        <br />
+      </footer>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,672 @@
+datasource db {
+    provider = "postgresql"
+    url      = env("DATABASE_URL")
+}
+
+generator client {
+    provider = "prisma-client-js"
+}
+
+model User {
+    id String @id @default(uuid())
+    old_id String?
+    username String
+    email String @unique
+    password String
+    mobileNumber String?
+    mobileNumberVerification Boolean @default(false)
+    agency Agency? @relation("UserAgency", fields: [agencyId], references: [id])
+    agencyId String?
+    departmentId String?
+    profilePhoto String?
+    deviceToken String?
+    accountActivationToken String?
+    index_no String? 
+    status UserStatus @default(ACTIVE)
+    userLogs UserLogs[]
+    account_type UserAccountType? @default(REGULAR)
+    userActivationCodes ActivationCodes[]
+    bookings Bookings[]
+    notifications Notification[]    
+    vehicle Vehicle[]
+    driverContract DriverContract[]
+    fueling_record FuelingRecord[]
+    driver_dispatch Dispatch[]
+    driver_reports DriverReport[]
+    passengerContractRenewal PassengerContractRenewal[]
+    driverContractRenewal DriverContractRenewal[]
+    roles UserRoleEnum @default(PASSENGER)
+    sys_roles Roles[]
+    assignedAgencies Agency[] @relation("AgencyApprovers")
+    driver_activity_status DriverActivityStatus?
+    is2FAEnabled Boolean @default(false)
+    twofaType TwofaType?
+    created_at DateTime @default(now())
+    updated_at DateTime?
+    contract_expiry DateTime?
+}
+
+model Roles{
+    id String @id @default(uuid())
+    name String @unique
+    users User[]
+    description String?
+    created_at DateTime @default(now())
+    updated_at DateTime?
+}
+
+model DriverContract {
+    id String @id @default(uuid())
+    userId String
+    user User @relation(fields: [userId], references: [id])
+    isValid Boolean @default(true)
+    status DriverContractStatus
+    type DriverContractType
+    start_date DateTime
+    expiry_date DateTime
+    created_at DateTime @default(now())
+    updated_at DateTime?
+    contract_renewal DriverContractRenewal[]
+}
+
+model PassengerContractRenewal{
+    id String @id @default(uuid())
+    contract_id String
+    renewer_id String
+    renewer User @relation(fields: [renewer_id], references: [id])
+    created_at DateTime @default(now())
+}
+
+model DriverContractRenewal{
+    id String @id @default(uuid())
+    contract_id String
+    driver_contract DriverContract @relation(fields: [contract_id], references: [id])
+    renewer_id String @unique
+    renewer User @relation(fields: [renewer_id], references: [id])
+    created_at DateTime @default(now())
+}
+
+enum UserRoleEnum {
+    SUPERADMIN
+    ADMIN
+    DISPATCH
+    ACCOUNTS
+    CAPADMIN
+    CAPAPROVER
+    DRIVER
+    PASSENGER    
+}
+
+enum UserStatus {
+    ACTIVE
+    INACTIVE
+    PENDING_APPROVAL
+    REJECTED
+}
+
+enum DriverContractStatus {
+    ACTIVE
+    EXPIRED
+    INACTIVE
+    PENDING_APPROVAL
+}
+
+enum DriverContractType {
+    PARMANENT
+    TEMPOR
+}
+enum PassangerContractStatus {
+    ACTIVE
+    INACTIVE
+    PENDINGAPPROVAL
+}
+
+enum TwofaType {
+    AUTHENTICATOR
+    EMAIL
+    SMS
+}
+
+enum UserAccountType {
+    SECURITY
+    REGULAR
+}
+
+model ActivationCodes {
+    id String @id @default(uuid())
+    user User @relation(fields: [userId], references: [id])
+    userId String
+    activationCode String @unique
+    created_at DateTime  @default(now())
+    expiry DateTime 
+    updated_at DateTime?
+}
+
+model UserLogs {
+    id String @id @default(uuid())
+    action String
+    user User @relation(fields: [userId], references: [id])
+    userId String
+    created_at DateTime @default(now())
+    updated_at DateTime?
+}
+
+model EmailQueue {
+    id String @id @default(uuid())
+    emailDescription String
+    recipient String
+    subject String
+    body String
+    scheduledTime DateTime?
+    status String @default("pending")
+    createdAt DateTime  @default(now())
+    sentAt DateTime?
+    sentAttempts Int @default(0)
+    updatedAt DateTime?
+}
+
+model NotificationQueue {
+    id String @id @default(uuid())
+    title String
+    message String
+    token String
+    confirmation String?
+    scheduledTime DateTime?
+    status String @default("pending")
+    createdAt DateTime  @default(now())
+    sentAt DateTime?
+    sentAttempts Int @default(0)
+    updatedAt DateTime?
+}
+
+model shortMessagesQueue {
+    id String @id @default(uuid())
+    message String
+    phoneNumber String
+    scheduledTime DateTime?
+    status String @default("pending")
+    createdAt DateTime  @default(now())
+    sentAt DateTime?
+    sentAttempts Int @default(0)
+    updatedAt DateTime?
+}
+
+model JobQueue {
+    id String @id @default(uuid())
+    queueId String   
+    description String   
+    status String @default("pending")
+    scheduledTime DateTime? 
+    executedTime DateTime? 
+    retryAttempts Int @default(0) 
+    errorDetails String?
+    createdAt DateTime @default(now())
+    updatedAt DateTime @updatedAt
+}
+
+model Invoice {
+  id String @id @default(uuid())
+  invoiceNumber String @unique
+  bookings Bookings[]
+  amount Float
+  status InvoiceStatus @default(DRAFT)
+  issuedAt DateTime @default(now())
+  paidAt DateTime?
+  dueDate DateTime?
+  periodStart DateTime?
+  periodEnd DateTime?
+  routeType RouteType @default(REGULAR)
+  agencyId String?
+  agency Agency? @relation(fields: [agencyId], references: [id])
+  created_at DateTime @default(now())
+  updated_at DateTime?
+  trips Trip[]
+}
+
+model Agency {
+    id String @id @default(uuid())
+    old_id String?
+    name String
+    agencyType AgencyType
+    route_type RouteType @default(REGULAR)
+    parentAgencyId String?
+    status Boolean @default(true)
+    parentAgency Agency? @relation("SubAgency", fields: [parentAgencyId], references: [id])
+    subAgencies Agency[] @relation("SubAgency")
+    users User[] @relation("UserAgency")
+    approvers User[] @relation("AgencyApprovers")
+    tariff Tariffs[]
+    routes Route[]
+    invoices Invoice[]
+    created_at DateTime @default(now())
+    updated_at DateTime?
+}
+
+enum AgencyType {
+    CAPACCOUNT
+    SUPERCAPACCOUNT
+}
+
+enum RouteType {
+    REGULAR
+    SECURITY
+}
+
+model Route {
+    id String @id @default(uuid())
+    old_id String?
+    start_point String
+    start_point_coordinates String?
+    end_point String
+    default_vehicle Vehicle? @relation(fields: [vehicle_id], references: [id])
+    vehicle_id String?
+    client Agency @relation(fields: [agency_id], references: [id])
+    agency_id String
+    route_code String @unique
+    end_point_coordinates String?
+    estimate_length Float? @default(0.0)
+    stages Stage[]
+    route_assignents VehicleRouteAssignment[]
+    bookings Bookings[]
+    trips Trip[]
+    driverReports DriverReport[]
+    route_type RouteType
+    session BookingSessions?
+    status RouteStatus @default(ACTIVE)
+    created_at DateTime @default(now())
+    updated_at DateTime?
+}
+
+model Stage {
+    id String @id @default(uuid())
+    old_id String?
+    name String
+    route Route @relation(fields: [routeId], references: [id])
+    routeId String
+    coordinates String
+    distance_from_source  Float? @default(0.0)
+    created_at DateTime @default(now())
+    updated_at DateTime?
+    bookings Bookings[]
+}
+
+model Bookings {
+    id String @id @default(uuid())
+    old_id String?
+    code Int? @default(autoincrement()) 
+    trip_code String?
+    session String?
+    boarded_at String?
+    board_time DateTime?
+    alighted_at String?
+    alight_time DateTime?
+    user User @relation(fields: [userId], references: [id])
+    userId String
+    route Route @relation(fields: [route_id], references: [id])
+    route_id String
+    stage_id String?
+    invoice_id String?
+    invoice Invoice? @relation(fields: [invoice_id], references: [id])
+    stage Stage? @relation(fields: [stage_id], references: [id])
+    is_dispatched Boolean @default(false)
+    cost Float? @default(0.0)
+    dispatch_id String?
+    dispatch Dispatch? @relation(fields: [dispatch_id], references: [id])
+    distance_travelled Float? @default(0.0)
+    offBoardDistance Float? @default(0.0)
+    onBoardingDistance Float? @default(0.0)
+    status BookingStatus
+    review_id String?
+    review BookingFeedback? @relation(fields: [review_id], references: [id])
+    created_at DateTime @default(now())
+    updated_at DateTime?
+    trip_date DateTime?
+    trip_connections TripConnection[]
+}
+
+model BookingFeedback {
+    id String @id @default(uuid())
+    rating Int
+    comment String
+    created_at DateTime @default(now())
+    updated_at DateTime?
+    bookings Bookings[]
+}
+
+model Trip {
+    id String @id @default(uuid())
+    trip_code Int @default(autoincrement()) 
+    trip_cost Float? @default(0.0)
+    route Route @relation(fields: [route_id], references: [id])
+    route_id String
+    invoice Invoice? @relation(fields: [invoice_id], references: [id])
+    invoice_id String?
+    trip_status TripStatus
+    trip_leg TripSession
+    created_at DateTime @default(now()) 
+    updated_at DateTime?
+    bookings TripConnection[]
+    trip_date DateTime
+    dispatch Dispatch[]
+}
+
+model Dispatch {
+    id String @id @default(uuid())
+    old_id String?
+    dispatch_code Int @default(autoincrement()) 
+    driver User? @relation(fields: [driver_id], references: [id])
+    driver_id String?
+    vehicle Vehicle? @relation(fields: [vehicle_id], references: [id])
+    vehicle_id String?
+    trip Trip @relation(fields: [trip_id], references: [id])
+    trip_id String
+    parent_dispatch_id String?
+    parent_dispatch Dispatch? @relation("BrokenDispatch", fields: [parent_dispatch_id], references: [id])
+    child_dispatches Dispatch[] @relation("BrokenDispatch")
+    broken_dispatch_config Json?
+    securityCode String?
+    starting_millage String?
+    started_at DateTime?
+    ended_at DateTime?
+    ending_millage String?
+    total_trip_cost Float?
+    cost_per_km Float?
+    trackedDistance Float?
+    is_confirmed Boolean @default(false)
+    is_accepted Boolean @default(false)
+    tripPathCoordinates TripPathCoordinates[]
+    trip_connection TripConnection[]
+    bookings Bookings[]
+    status DispatchStatus @default(NEW)
+    billing_status Boolean @default(false)
+    billing_notes String?
+    created_at DateTime @default(now())
+    updated_at DateTime?
+}
+
+model TripConnection {
+    id String @id @default(uuid())
+    booking Bookings @relation(fields: [booking_id], references: [id])
+    booking_id String
+    trip Trip @relation(fields: [trip_id], references: [id])
+    trip_id String
+    dispatch Dispatch? @relation(fields: [dispatch_id], references: [id])
+    dispatch_id String?
+    trip_date DateTime?
+    created_at DateTime @default(now())
+    @@unique([booking_id, trip_id, dispatch_id])
+}
+
+
+enum dispatch_leg {
+    MORNING
+    EVINING
+    SINGLE
+}
+
+enum TripLegType {
+    MORNING
+    EVINING
+    SINGLE
+}
+
+
+model TripPathCoordinates {
+    id String @id @default(uuid())
+    dispatch Dispatch? @relation(fields: [dispatch_id], references: [id])
+    dispatch_id String?
+    lat String
+    lng String
+    distance_travelled String?
+    created_at DateTime @default(now())
+}
+
+enum BookingStatus {
+    NEW
+    RESERVED
+    CONFIRMED
+    ONBOARD
+    COMPLETED
+    NO_SHOW
+    NO_BOOKING
+    CANCELLED
+}
+
+enum BookingSessions {
+    INBOUND
+    OUTBOUND
+}
+
+
+enum DriverActivityStatus {
+    FREE
+    OCCUPIED
+    AWAY
+}
+
+enum DispatchStatus {
+    NEW
+    DECLINED
+    CANCELLED
+    DISPATCHED
+    ACTIVE      
+    COMPLETED
+}
+
+
+model VehicleRouteAssignment {
+    id String @id @default(uuid())
+    vehicle Vehicle @relation(fields: [vehicleId], references: [id])
+    vehicleId String
+    route Route @relation(fields: [route_id], references: [id])
+    route_id String
+    status Boolean @default(true)
+    created_at DateTime @default(now())
+    updated_at DateTime?
+}
+
+enum Recurrence {
+    ONCE
+    DAILY
+    WEEKLY
+    MONTHLY
+}
+
+model Holidays {
+    id String @id @default(uuid())
+    name String
+    affects String @default("all")
+    date DateTime
+    created_at DateTime @default(now())
+    updated_at DateTime?
+}
+
+enum TripStatus {
+    NEW
+    PENDING_DISPATCH
+    DISPATCHED
+    ACTIVE
+    ACCEPTED
+    CANCELlED
+    COMPLETED
+}
+
+enum TripSession {
+    INBOUND
+    OUTBOUND
+    SINGLE
+}
+
+enum RouteStatus {
+    ACTIVE
+    INACTIVE
+}
+
+enum InvoiceStatus {
+    NEW
+    DRAFT
+    PENDING
+    FINAL
+    PAID
+}
+
+enum CompletionStatus {
+    COMPLETED
+    PENDING
+    IN_PROGRESS
+    CANCELLED
+}
+
+model Vehicle {
+    id String @id @default(uuid())
+    old_id String?
+    registration String @unique
+    fleet_number String
+    default_driver User? @relation(fields: [driver_id], references: [id])
+    driver_id String?
+    status VehicleStatus @default(ACTIVE)
+    ownership VehicleOwnerhipType @default(OUTSOURCED)
+    fuel_type String
+    make String
+    model String
+    capacity Int
+    is_engaged Boolean @default(false)
+    service_mileage Float
+    current_mileage Float
+    next_inspection DateTime?
+    insurance_expiry DateTime?
+    vehicle_picture String?
+    km_litre Float?  
+    route Route[]   
+    route_assignments VehicleRouteAssignment[]
+    vehicle_incidents Incidents[]
+    trip_dispatch Dispatch[]
+    driverReports DriverReport[]
+    fueling_records FuelingRecord[]
+    created_at DateTime @default(now())
+    updated_at DateTime?
+}
+
+model FuelingRecord {
+    id String @id @default(uuid())
+    vehicle Vehicle @relation(fields: [vehicleId], references: [id])
+    vehicleId String
+    driver User @relation(fields: [driver_id], references: [id])
+    driver_id String
+    fuel_amount Float
+    cost Float
+    mileage Float
+    fuel_date DateTime
+    trip_id String
+    created_at DateTime @default(now())
+    updated_at DateTime?
+}
+
+
+model Incidents {
+    id String @id @default(uuid())
+    vehicle Vehicle @relation(fields: [vehicle_id], references: [id])
+    vehicle_id String
+    details String
+    status IncidentsSTatus @default(ACTIVE)
+    created_at DateTime  @default(now())
+    updated_at DateTime?
+}
+
+enum VehicleOwnerhipType {
+    OUTSOURCED
+    OWNED
+}
+
+enum IncidentsSTatus {
+    RESOLVED
+    ACTIVE
+}
+
+enum VehicleStatus {
+    ACTIVE
+    MAINTENANCE
+    SUSPENDED
+    INACTIVE
+}
+
+model Notification {
+    id String @id @default(uuid())
+    user User? @relation(fields: [userId], references: [id])
+    userId String?
+    type NotificationType
+    message String
+    status NotificationStatus
+    created_at DateTime @default(now())
+    updated_at DateTime?
+}
+
+enum ApprovalStatus {
+    PENDING
+    APPROVED
+    REJECTED
+}
+
+enum NotificationType {
+    EMAIL
+    SMS
+}
+
+enum NotificationStatus {
+    SENT
+    FAILED
+    PENDING
+}
+
+model Tariffs {
+    id String @id @default(uuid())
+    vehicle_capacity Int
+    charge_per_km Int
+    fuel_chart FuelChart @relation(fields: [chart_id], references: [id])
+    chart_id String
+    agency Agency @relation(fields: [agency_id], references: [id])
+    agency_id String
+    created_at DateTime @default(now())
+    updated_at DateTime?
+    @@unique([vehicle_capacity, chart_id,agency_id])
+}
+
+model FuelChart {
+    id String @id @default(uuid())
+    lower_limit Int
+    upper_limit Int
+    is_active Boolean @default(true)
+    created_at DateTime @default(now())
+    updated_at DateTime?
+    fuel_chart Tariffs[]
+    activity_period ActivePeriod[]
+    @@unique([lower_limit, upper_limit])
+}
+
+model ActivePeriod {
+    id String @id @default(uuid())
+    fuel_chart FuelChart @relation(fields: [chart_id], references: [id])
+    chart_id String
+    start_date DateTime
+    end_date DateTime?
+    updated_at DateTime?
+}
+
+model DriverReport {
+    id String @id @default(uuid())
+    route Route @relation(fields: [route_id], references: [id])
+    route_id String
+    tripStart DateTime
+    tripEnd DateTime
+    distance Int
+    pass_onboard Int
+    pass_booked Int
+    pass_noshow Int
+    vehicle Vehicle @relation(fields: [vehicle_id], references: [id])
+    vehicle_id String
+    dispatch_id String
+    driver_id String
+    driver User @relation(fields: [driver_id], references: [id])
+    created_at DateTime @default(now())
+    updated_at DateTime?
+}

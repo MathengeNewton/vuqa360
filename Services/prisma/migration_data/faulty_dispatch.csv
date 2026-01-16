@@ -1,0 +1,1 @@
+id,dispatch_code,trip_id,vehicle_id,driver_id,status,securityCode,starting_mileage,ending_mileage,total_trip_cost,cost_per_km,start_time,end_time,pickup_time,created_at,updated_at,error

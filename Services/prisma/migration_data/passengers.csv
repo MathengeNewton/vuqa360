@@ -1,0 +1,960 @@
+id,approved,approved_by,account_id,email,first_name,last_name,otp,password,phone,user_name,reg_date,agency,contract_date,index_no,agency_id,approval_id,is_security,active
+8,True,1,7,info@supreme.co.ke,Patrick,Kaka,1234,1234567890,0777537575,info@supreme.co.ke,2023-11-21 15:50:25.237,NULL,2024-01-04 05:08:03,1234567890,37,d399ed0e-b1cc-4f47-bebb-d212cbbab042,True,True
+12,True,1,2,george.omari@un.org,George,Omari,1234,C@704d97a5,0704424342,george.omari@un.org,2023-12-08 11:35:20.102,NULL,2024-01-04 00:00:00,10260892,40,NULL,False,True
+53,True,1,2,kimathi.mungania@un.org,Zakayo,Mungania,1234,C@66fc0209,0707724830,kimathi.mungania@un.org,2023-12-11 12:07:59.603,NULL,2024-01-04 05:08:03.773045,1234567890,1,NULL,False,True
+60,True,1,2,james@mugambi.net,James,Mwerekania,1234,1234567890,254734555560,james@mugambi.net,2023-12-12 12:16:57.052,Sideways,2024-01-04 05:08:03.773045,1234567890,37,NULL,True,True
+98,True,1,2,samwel.ombuki@un.org,Samwel,Ombuki,1234,Mainye@2024 ,0723360121,samwel.ombuki@un.org,2023-12-27 12:39:18.301,NULL,2024-12-31 00:00:00,42515,40,NULL,False,True
+128,True,12,2,judith.akoth@un.org,Judith,Akoth,1234,Nineematena13,254724671774,judith.akoth@un.org,2024-01-09 09:11:07.897,NULL,2024-04-27 00:00:00,534436,2,NULL,False,True
+133,True,60,2,james@m-safiri.com,James,Mwerekania,1234,123456789,0734555560,james@m-safiri.com,2024-01-12 01:30:12.251,NULL,2024-04-27 00:00:00,12345,37,,True,True
+135,True,12,2,antony.nzuki@un.org,Antony,Nzuki,1234,C@6e7da6ec,254724757701,antony.nzuki@un.org,2024-01-12 06:06:16.003,NULL,2024-01-13 00:00:00,10190407,2,,False,True
+136,False,98,2,kenneth.kariuki@un.org,Kenneth,Njau,1234,C@596ecb89,254718727100,kenneth.kariuki@un.org,2024-01-12 06:18:43.299,NULL,2024-02-29 00:00:00,71423032,2,db10321b-5081-4aea-8c2f-8430fce4e73b,False,True
+144,True,8,2,test.noah@sidewaystoursandcarhire.com,Noah,njuguna,1234,shawn2014,254720988993,noah@sidewaystoursandcarhire.com,2024-01-14 13:51:19.875,NULL,2024-01-17 00:00:00,12345,37,,False,True
+145,True,53,2,wilson.wahome@un.org,Wilson,Wahome,1234,C@45a2598d,254721502414,wilson.wahome@un.org,2024-01-14 17:36:10.351,NULL,2024-08-06 00:00:00,10116004,2,,False,True
+146,True,53,2,sharon.murage@un.org,Sharon,Murage,1234,C@ac22602,254719891856,sharon.murage@un.org,2024-01-14 17:46:26.505,NULL,2024-12-04 00:00:00,N000109192,13,NULL,False,True
+147,True,98,2,raphael.mutitu@undp.org,Raphael,mutitu,1234,C@7a0baff6,254725289207,raphael.mutitu@undp.org,2024-01-14 17:49:41.425,NULL,2024-04-24 00:00:00,71316498,10,,False,True
+149,True,409,2,Pauline.makongo@wfp.org,Pauline ,Makongo ,1234,C@4e87b7f1,0714287162,Pauline.makongo@wfp.org,2024-01-14 18:01:37.736,NULL,2024-05-21 00:00:00,8866269,29,,False,True
+150,True,53,2,gabriel.musembi@un.org,Gabriel,Musembi,1234,C@50090463,0721922764,gabriel.musembi@un.org,2024-01-14 18:06:35.97,NULL,2024-07-11 00:00:00,N000095076,19,NULL,False,True
+151,True,53,2,marymavisi@gmail.com,Mary,Mavisi,1234,C@7e416326,254722856573,marymavisi@gmail.com,2024-01-14 18:08:40.573,NULL,2024-03-31 00:00:00,8810687,31,,False,True
+153,True,409,2,vincent.kyalo@wfp.org,Vincent,Kyalo,1234,C@47aa268c,254713235692,vincent.kyalo@wfp.org,2024-01-14 18:31:06.712,NULL,2024-04-06 00:00:00,8867178,29,,False,True
+154,True,53,2,njine.marion@gmail.com,Marion,Njine,1234,C@6bb5cce2,254721265633,njine.marion@gmail.com,2024-01-14 18:35:45.119,NULL,2024-06-15 00:00:00,8828115,31,,False,True
+155,True,53,2,faith.maweu@un.org,Faith,Maweu,1234,C@6d99b5f3,254799451062,faith.maweu@un.org,2024-01-14 18:36:54.123,NULL,2024-02-01 00:00:00,10147422,2,NULL,False,False
+157,True,53,2,rachael.ojodo@un.org,Rachael,Ojodo,1234,C@4779ad1,0717080656,rachael.ojodo@un.org,2024-01-14 19:09:14.794,NULL,2025-01-01 00:00:00,10224984,13,,False,True
+161,True,53,2,lilian.omwandho1@un.org,Lilian,Omwandho,1234,C@944910f,254703157764,lilian.omwandho1@un.org,2024-01-14 20:16:20.192,NULL,2024-07-08 00:00:00,10123162,2,,False,True
+164,True,98,2,elizabeth.kimani@un.org,Elizabeth,Kimani,1234,C@5a7c1f1a,0727683674,elizabeth.kimani@un.org,2024-01-15 03:57:12.26,NULL,2025-02-17 00:00:00,10246526,13,NULL,False,True
+166,True,53,2,bakhita.oduor@un.org,Bakhita,Oduor,1234,C@4ab8425a,254735161162,bakhita.oduor@un.org,2024-01-15 05:34:36.134,NULL,2024-12-31 00:00:00,N000104521,13,,False,True
+167,True,53,2,pamella.njeru@un.org,pamella,njeru ,1234,C@6661e3e9,254716401801,pamella.njeru@un.org,2024-01-15 05:42:34.235,NULL,2024-05-01 00:00:00,71401456,13,,False,True
+168,True,53,2,melissa.ngilandala@un.org,Melissa,Ngilandala ,1234,C@41f670ee,0798523512,melissa.ngilandala@un.org,2024-01-15 06:09:38.585,NULL,2025-01-02 00:00:00,71400702,13,,False,True
+171,True,53,2,rahama.ali@un.org,Rahama,Ali,1234,C@6709dc87,254726809197,rahama.ali@un.org,2024-01-15 07:05:10.229,NULL,2024-03-31 00:00:00,10250183,2,,False,True
+172,True,53,2,gladys.murangi@un.org,Gladys,Murangi,1234,C@75606f8c,254722934887,gladys.murangi@un.org,2024-01-15 07:41:51.027,NULL,2025-05-31 00:00:00,138602,2,,False,True
+173,True,53,2,mary.kithioma@un.org,mary,kavuu,1234,C@39f608fc,0726272934,mary.kithioma@un.org,2024-01-15 07:48:23.785,NULL,2024-07-31 00:00:00,71421889,13,,False,True
+175,True,53,2,faith.wanjugu@un.org,Faith,Wanjugu,1234,C@21be8dad,0713381042,faith.wanjugu@un.org,2024-01-15 08:11:42.332,NULL,2024-08-08 00:00:00,71419993,17,,False,True
+176,True,53,2,Dickson.chemase@un.org,Dickson,Chemase,1234,C@4c29b4ed,254721759506,Dickson.chemase@un.org,2024-01-15 08:19:36.587,NULL,2024-06-30 00:00:00,744947,2,,True,True
+178,True,53,2,john.gakunya@un.org,JOHN ,GAKUNYA ,1234,C@7f60ea94,0726247437,john.gakunya@un.org,2024-01-15 09:03:58.58,NULL,2024-10-09 00:00:00,71175,13,NULL,False,True
+179,True,942,2,emmah.odero@un.org,Emmah,Odero,1234,C@62224333,254716388784,emmah.odero@un.org,2024-01-15 09:09:23.302,NULL,2024-01-15 12:08:00,10115741,9,,False,True
+180,True,53,2,vinither.mairura@un.org,Vinither,Mairura,1234,C@7727ea4c,0720535963,vinither.mairura@un.org,2024-01-15 09:33:11.997,NULL,2024-03-31 00:00:00,10248375,2,,False,True
+181,True,53,2,ndungumilkah2@gmail.com,Milka,Ndungu,1234,C@6d4e9e16,254791694487,ndungumilkah2@gmail.com,2024-01-15 09:34:48.662,NULL,2024-05-31 00:00:00,171257,23,NULL,False,True
+182,True,53,2,bethsheba.muchiri@un.org,Bethsheba ,Muchiri ,1234,C@556da252,0799870292,bethsheba.muchiri@un.org,2024-01-15 10:18:15.672,NULL,2024-06-06 00:00:00,N000098811,13,NULL,False,True
+183,True,53,2,winnie.ikinya@un.org,Winnie,Ikinya,1234,Bambi1990,0783960968,winnie.ikinya@un.org,2024-01-15 11:07:45.188,NULL,2024-02-24 00:00:00,N000084114,13,NULL,False,False
+189,True,53,2,salome.cheruiyot1@un.org,Salome ,cheruiyot,1234,C@3a8abe56,254727132302,salome.cheruiyot1@un.org,2024-01-15 11:46:59.119,NULL,2025-01-16 00:00:00,10125955,26,,False,True
+191,True,53,2,frankline.nyoka@un.org,Frankline,Nyoka,1234,C@12ae3429,254712746882,frankline.nyoka@un.org,2024-01-15 11:50:05.921,NULL,2024-08-31 00:00:00,10276476,13,,False,True
+192,True,53,2,franklin.mutua@un.org,Franklin,Mutua,1234,C@16e13adc,254703761602,franklin.mutua@un.org,2024-01-15 12:15:00.634,NULL,2024-05-01 00:00:00,N000102581,13,NULL,False,True
+194,True,53,2,emily.moraa@un.org,Emily,Moraa,1234,C@17a4bd66,254706736542,emily.moraa@un.org,2024-01-15 12:25:03.066,NULL,2024-05-10 00:00:00,10277130,2,,False,True
+196,True,53,2,emilymomata@gmail.com,Emily,Matoke,1234,C@27db9ff8,254740720007,emilymomata@gmail.com,2024-01-15 12:55:34.042,NULL,2024-05-10 00:00:00,10277130,2,,False,True
+197,True,53,2,obieroj@un.org,Jenipher,Obiero,1234,C@73fb3d14,0723929365,obieroj@un.org,2024-01-15 13:33:12.4,NULL,2024-12-31 00:00:00,983607,26,,False,True
+198,False,53,2,Dickson.chemase un.org,Dickson,Chemase,1234,C@5e10c75e,254721759506,Dickson.chemase un.org,2024-01-15 13:36:20.287,NULL,2025-06-30 00:00:00,744947,36,,True,True
+199,True,98,2,judy.ngungi@un.org,Judie,Ngungi,1234,C@342551e0,070290834,judy.ngungi@un.org,2024-01-15 13:43:30.639,NULL,2025-06-20 00:00:00,N000102897,27,NULL,False,True
+200,True,53,2,moses.kiget@un.org,MOSES,KIGET,1234,C@73ee7b64,254723361628,moses.kiget@un.org,2024-01-15 13:45:13.001,NULL,2024-07-16 00:00:00,N000092702,27,NULL,False,True
+201,True,53,2,Crystal.norman@un.org,Crystal,Norman,1234,C@2cff99ec,254748450831,Crystal.norman@un.org,2024-01-15 13:45:37.442,NULL,2025-01-09 00:00:00,71400653,2,,False,True
+202,True,53,2,bavelyne.mibei@un.org,Bavelyne,Mibei,1234,C@5f130b94,25427088746,bavelyne.mibei@un.org,2024-01-15 13:51:04.123,NULL,2025-01-31 00:00:00,N000109334,13,,False,True
+203,True,53,2,pkmgosh@gmail.com,peter,kirongothi,1234,C@c990776,254717718828,pkmgosh@gmail.com,2024-01-15 13:51:12.048,NULL,2024-10-01 00:00:00,71424967,13,,False,True
+204,True,53,2,thaddeus.kiplimo@un.org,Thaddeus Idi,Kiplimo,1234,C@25479d75,254725208051,thaddeus.kiplimo@un.org,2024-01-15 13:53:24.422,NULL,2025-03-31 00:00:00,N000101118,13,NULL,False,True
+205,True,53,2,immaculate.mwololo@un.org,Immaculate,Mwololo,1234,C@57e23ad3,254729852560,immaculate.mwololo@un.org,2024-01-15 14:57:29.486,NULL,2025-02-05 00:00:00,71337385,27,,False,True
+206,True,53,2,agnes.muriuki@un.org,Agnes,Muriuki,1234,C@7fb6d0be,254719395839,agnes.muriuki@un.org,2024-01-15 15:43:45.335,NULL,2024-10-31 00:00:00,758931,13,NULL,False,True
+207,True,53,2,eric.nzomo@un.org,Eric,Nzomo,1234,C@40f3eeb4,254704139185,eric.nzomo@un.org,2024-01-15 16:00:41.976,NULL,2024-09-29 00:00:00,N000081161,13,NULL,False,True
+208,True,53,2,kagwib@un.org,BONIFACE,KAGWI,1234,C@3c2880af,254726471826,kagwib@un.org,2024-01-15 16:09:11.205,NULL,2025-01-31 00:00:00,98391,6,,False,True
+209,True,53,2,Maurice.chabi@un.org,Maurice Kevin ,chabi,1234,C@21f251ad,254795279181,Maurice.chabi@un.org,2024-01-15 16:22:13.816,NULL,2024-09-17 00:00:00,10270987,13,NULL,False,True
+210,True,53,2,mark.muiruri@un.org,mark,mungai,1234,C@42de1d7e,254798547659,mark.muiruri@un.org,2024-01-15 16:25:19.88,NULL,2024-03-06 00:00:00,71405706,28,,False,True
+212,True,53,2,michael.ndiary@un.org,michael,ndiary,1234,C@1414b8cd,254702179156,michael.ndiary@un.org,2024-01-16 03:18:39.215,NULL,2024-08-14 00:00:00,N000105359,27,NULL,False,True
+214,True,98,2,irene.nanjala@un.org,Irene,Wangila,1234,C@56b47de5,254720662239,irene.nanjala@un.org,2024-01-16 03:55:58.364,NULL,2024-10-15 00:00:00,861502,36,,True,True
+215,True,98,2,margaret.omurumba@un.org,Margaret,Omurumba,1234,C@6326a344,254724857996,margaret.omurumba@un.org,2024-01-16 04:01:13.89,NULL,2024-09-30 00:00:00,10033841,2,,False,True
+216,True,53,2,nyamogo@un.org,James,Nyamogo,1234,C@3534facd,254723233274,nyamogo@un.org,2024-01-16 04:08:38.58,NULL,2024-10-07 00:00:00,840091,2,,False,True
+217,True,53,2,cathrine.muthomi@un.org,Cathrine,Muthomi,1234,C@27318ccc,254733660910,cathrine.muthomi@un.org,2024-01-16 04:21:26.006,NULL,2024-12-31 00:00:00,10141013,2,,False,True
+218,True,53,2,joseph.owino@un.org,Joseph,owino,1234,C@7a9c3013,254722751302,joseph.owino@un.org,2024-01-16 04:25:52.382,NULL,2028-10-31 00:00:00,98941,2,,False,True
+220,True,323,2,fredrick.njeri@un.org,Fredrick,Njeri,1234,C@e40ad11,254705400341,fredrick.njeri@un.org,2024-01-16 04:40:38.94,NULL,2025-01-04 00:00:00,10244593,24,NULL,False,True
+221,True,53,2,crystal.norman@un.org,Crystal,Norman,1234,C@361c6111,254748450831,crystal.norman@un.org,2024-01-16 05:54:52.796,NULL,2026-01-16 00:00:00,71400653,2,,False,True
+222,True,53,2,josephat.kariuki@un.org,Josephat,Kariuku,1234,C@66c70797,254103827972,josephat.kariuki@un.org,2024-01-16 06:29:40.902,NULL,2027-12-31 00:00:00,73383,13,,False,True
+224,True,323,2,calvin.kuria@un.org,Calvin,Kuria,1234,C@372f477f,254707401639,calvin.kuria@un.org,2024-01-16 07:42:30.49,NULL,2024-04-05 00:00:00,207649,24,NULL,False,True
+225,True,98,2,janet.anastasia@un.org,Janet,Anastasia,1234,C@454985b4,254701667761,janet.anastasia@un.org,2024-01-16 11:33:40.399,NULL,2023-06-30 00:00:00,10296591,13,NULL,False,True
+227,True,53,2,Mercy.mwangi@un.org,Mercy,Mwangi,1234,Baraka86,0722781007,Mercy.mwangi@un.org,2024-01-16 11:38:59.138,NULL,2028-09-14 00:00:00,856813,13,,False,True
+228,True,98,2,fidelis.mwatu@un.org,Fidelis,Mwatu,1234,C@1966db65,254799169000,fidelis.mwatu@un.org,2024-01-16 13:36:51.286,NULL,2024-04-30 00:00:00,71349062,13,,False,True
+229,True,98,2,elizabeth.naibor@un.org,Elizabeth,Leona ,1234,C@7ac13a20,254707981133,elizabeth.naibor@un.org,2024-01-16 13:39:10.032,NULL,2024-12-04 00:00:00,N000109303,13,NULL,False,True
+230,True,98,2,Fred.lerionka@un.org,Fred,Lerionka,1234,C@745122e,254712023900,Fred.lerionka@un.org,2024-01-16 13:40:53.952,NULL,2025-12-31 00:00:00,100607,13,,False,True
+231,True,98,2,ambrose.kaptilak@un.org,Ambrose ,Kaptilak,1234,C@254959b9,254717732025,ambrose.kaptilak@un.org,2024-01-16 13:42:36.566,NULL,2024-08-31 00:00:00,425227,2,,False,True
+232,True,98,2,Penina.letela@un.org,Penina,Letela,1234,C@3420034f,254701286079,Penina.letela@un.org,2024-01-16 13:43:59.783,NULL,2024-11-28 00:00:00,71430190,27,,False,True
+233,True,98,2,edwike.nyauncho@un.org,Edwike,Nyauncho,1234,C@6524a622,254718013941,edwike.nyauncho@un.org,2024-01-16 13:44:13.738,NULL,2024-08-31 00:00:00,71421884,13,,False,True
+234,True,53,2,derrick.muriithi@un.org,Derrick,muriithi,1234,C@1a46e283,254705789816,derrick.muriithi@un.org,2024-01-16 13:44:38.339,NULL,2024-05-10 00:00:00,10277128,2,,False,True
+235,True,53,2,mercy.muriithi@un.org,Mercy,Muriithi,1234,C@4f583cad,254718788383,mercy.muriithi@un.org,2024-01-16 13:45:29.953,NULL,2024-07-31 00:00:00,71419975,13,,False,True
+236,True,98,2,samwel.gitau@un.org,Samwel ,Gitau,1234,C@4aec04a7,254705745668,samwel.gitau@un.org,2024-01-16 13:47:05.726,NULL,2024-10-10 00:00:00,N000107485,13,NULL,False,True
+238,True,98,2,elly.etyang@un.org,Elly,Etyang,1234,C@4fb0c8ef,254723937266,elly.etyang@un.org,2024-01-16 13:49:06.639,NULL,2024-12-31 00:00:00,10006657,2,,False,True
+239,True,53,2,sheila.thuo@un.org,Sheila,Thuo,1234,C@2f6bbb6a,254795840715,sheila.thuo@un.org,2024-01-16 13:52:34.41,NULL,2024-07-11 00:00:00,71417448,13,,False,True
+240,True,98,2,eric.gachoka@un.org,Eric,Gachoka,1234,C@27f4faec,254722794064,eric.gachoka@un.org,2024-01-16 13:54:36.657,NULL,2024-07-25 00:00:00,10026135,17,,False,True
+241,True,98,2,fred.lerionka@un.org,Fredrick,Lerionka,1234,C@e63fe64,254712023900,fred.lerionka@un.org,2024-01-16 13:58:15.73,NULL,2025-12-31 00:00:00,100607,13,,False,True
+242,True,98,2,rebeccaambwere@gmail.com,Rebecca,Ambwere,1234,C@f639e5d,254740137884,rebeccaambwere@gmail.com,2024-01-16 14:00:20.575,NULL,2024-01-31 00:00:00,10264971,2,,False,True
+243,True,98,2,derrick.murithi@un.org,Derrick,murithi,1234,C@15e2d95e,254705789816,derrick.murithi@un.org,2024-01-16 14:05:44.745,NULL,2024-05-10 00:00:00,10277128,2,,False,True
+244,True,53,2,anne.muchiri@un.org,Hannah,Muchiri,1234,C@6d06fdcb,0720871169,anne.muchiri@un.org,2024-01-16 15:00:12.003,NULL,2024-03-31 00:00:00,355082,17,NULL,False,False
+245,True,53,2,polycarp.odiedo@un.org,polycarp,odiedo,1234,C@2f4ebecd,254705924038,polycarp.odiedo@un.org,2024-01-16 15:14:27.267,NULL,2024-04-24 00:00:00,71348208,13,,False,True
+246,True,53,2,bmwabuyele@gmail.com,Barbara ,Wabuyele ,1234,C@5f28225,254727823872,bmwabuyele@gmail.com,2024-01-16 15:18:59.606,NULL,2024-07-08 00:00:00,210951,7,,False,True
+248,True,98,2,maurice.chabi@un.org,Maurice,chabi,1234,C@4b08d87,254795279181,maurice.chabi@un.org,2024-01-16 16:36:29.346,NULL,2024-09-17 00:00:00,71423693,13,NULL,False,True
+251,True,53,2,ezra.juma@un.org,Ezra,Juma,1234,C@5f354a1c,0742100268,ezra.juma@un.org,2024-01-17 04:58:51.232,NULL,2025-04-30 00:00:00,10103951,2,,False,True
+252,True,53,2,timothy.makale@un.org,Timothy,Makale,1234,C@120f33ac,254716169804,timothy.makale@un.org,2024-01-17 06:33:01.937,NULL,2024-08-27 00:00:00,71420996,27,,False,True
+255,True,98,2,harriet.kakai@un.org,Harriet ,Kaki,1234,105780,0798333822,harriet.kakai@un.org,2024-01-17 11:51:38.95,NULL,2024-03-01 00:00:00,10268545,17,,False,True
+256,True,98,2,anthony.sirengo@un.org,Anthony,Sirengo,1234,C@5c1ed83f,254721796591,anthony.sirengo@un.org,2024-01-17 12:52:08.825,NULL,2024-03-31 00:00:00,869936,13,,False,True
+257,True,98,2,maryann.kuria@un.org,Maryann,Kuria,1234,C@29810cfb,254701773907,maryann.kuria@un.org,2024-01-17 13:09:49.904,NULL,2024-12-03 00:00:00,N000107455,13,NULL,False,True
+258,True,98,2,teddy.mwangi@un.org,Teddy,Mwangi,1234,C@60df9779,254795110567,teddy.mwangi@un.org,2024-01-17 13:35:32.042,NULL,2024-12-31 00:00:00,71350886,13,,False,True
+259,True,98,2,mwendwam@un.org,milka,mwende,1234,C@75ca98b9,254721726939,mwendwam@un.org,2024-01-17 13:43:46.379,NULL,2024-01-31 00:00:00,22239926,33,NULL,False,True
+260,True,98,2,amanya.kwanda@un.org,Amanya,Kwanda,1234,C@57f9ea71,254706763442,amanya.kwanda@un.org,2024-01-17 13:50:17.004,NULL,2024-11-17 00:00:00,570759,13,,False,True
+263,True,98,2,susan.ngugi@un.org,Susan,Ngugi,1234,C@34651ca4,254707681128,susan.ngugi@un.org,2024-01-17 13:59:54.071,NULL,2025-05-31 00:00:00,10217638,13,,False,True
+264,True,98,2,damaris.mungai@un.org,Damaris,Mungai,1234,C@5539a257,0722157357,damaris.mungai@un.org,2024-01-17 15:20:38.707,NULL,2024-11-30 00:00:00,93150,13,,False,True
+266,True,98,2,eva.gitonga@un.org,Eva,Gitonga,1234,C@26127372,254724003668,eva.gitonga@un.org,2024-01-18 06:25:38.303,NULL,2025-02-28 00:00:00,525020,2,,False,True
+267,True,98,2,Hesbon nyaori@un.org,Hesbon,Nyaori,1234,C@18ef0507,254704081150,Hesbon nyaori@un.org,2024-01-18 08:18:01.63,NULL,2027-12-31 00:00:00,687661,2,,False,True
+268,True,98,2,hesbon.nyaori@un.org,Hesbon,Nyaori,1234,C@71992ebf,254704081150,hesbon.nyaori@un.org,2024-01-18 11:37:06.343,NULL,2027-12-31 00:00:00,687661,2,,False,True
+270,True,98,2,manzano.ngwenya@un.org,Manzano,Ngwenya,1234,C@ec6f679,254707224132,manzano.ngwenya@un.org,2024-01-18 12:23:02.573,NULL,2024-10-11 00:00:00,N000106974,13,NULL,False,True
+271,True,98,2,David.Ndungu@un.org,David,Ndung'u ,1234,C@82e7fab,0722994074,David.Ndungu@un.org,2024-01-18 12:37:00.354,NULL,2025-12-31 00:00:00,866218,2,,False,True
+274,True,12,2,Donah.kigunda@un.org,Donah,Kigunda,1234,C@14e8dbd,254797137231,Donah.kigunda@un.org,2024-01-18 13:51:53.334,NULL,2024-10-08 00:00:00,71425449,17,,False,True
+275,True,12,2,nicanor.odongo@un.org,Nicanor,Odongo,1234,C@402ebf48,254724130585,nicanor.odongo@un.org,2024-01-18 13:54:35.985,NULL,2026-02-06 00:00:00,10244916,13,NULL,False,True
+276,True,12,2,susan.kabura20@gmail.com,Susan ,Maina ,1234,C@2ef91666,254701439536,susan.kabura20@gmail.com,2024-01-18 13:56:21.091,NULL,2025-01-14 00:00:00,10252853,17,,False,True
+278,True,98,2,mary.hiuhu@un.org,Mary,Hiuhu,1234,C@65e8c9be,254710824613,mary.hiuhu@un.org,2024-01-19 03:24:23.836,NULL,2025-01-31 00:00:00,10124650,17,NULL,False,True
+280,True,12,2,arnold.adenya@un.org,Arnold,Adenya,1234,C@1cf352ec,254726020808,arnold.adenya@un.org,2024-01-19 07:16:06.624,NULL,2024-07-29 00:00:00,755396,2,,False,True
+281,True,12,2,margaret.maina@un.org,Margaret,Maina,1234,C@3f78d9d9,254721148052,margaret.maina@un.org,2024-01-19 08:27:19.203,NULL,2025-01-01 00:00:00,571746,2,,False,True
+282,True,98,2,mcsang@unicef.org,Morine,Sang,1234,C@5fc06a3a,0720204341,mcsang@unicef.org,2024-01-19 08:56:30.34,NULL,2024-09-17 00:00:00,71423748,19,,False,True
+283,True,12,6,marto.acc@gmail.com,martin,njuguna,1234,Njuguna29,254712711125,marto.acc@gmail.com,2024-01-19 10:01:02.86,NULL,2025-01-20 00:00:00,1,37,,True,True
+284,True,98,2,Kennedy.Kihiko@un.org,Kennedy,Kihiko,1234,C@12d3ed39,254722327264,Kennedy.Kihiko@un.org,2024-01-19 10:02:39.811,NULL,2028-12-31 00:00:00,994362,2,,False,True
+285,True,12,2,brent.okoth@undp.org,Brent,Okoth,1234,C@404b8dfd,254721995487,brent.okoth@undp.org,2024-01-19 10:15:35.237,NULL,2024-12-31 00:00:00,N000076955,10,NULL,False,True
+286,True,12,2,michael.wanyama@un.org,Michael,Wanyama,1234,C@2708c8a0,0721207440,michael.wanyama@un.org,2024-01-19 11:50:15.129,NULL,2024-05-10 00:00:00,10277462,2,,False,True
+287,True,98,2,kangogo@unfpa.org,Leonard ,Kangogo,1234,@Zabco74172020,254723492966,kangogo@unfpa.org,2024-01-20 09:12:46.619,NULL,2025-07-31 00:00:00,71005125,15,,False,True
+288,True,98,2,janet.opati@un.org,Janet,Opati,1234,C@2efc6398,254733426644,janet.opati@un.org,2024-01-21 03:31:05.763,NULL,2024-11-14 00:00:00,25212,13,,False,True
+289,True,98,2,walterkowuor@gmail.com,Walter,Owuor,1234,C@4e508d3d,254723998877,walterkowuor@gmail.com,2024-01-21 17:04:31.98,NULL,2025-01-12 00:00:00,10277516,13,,False,True
+290,True,98,2,rosemary.njenga@un.org,Rosemary,Nje.ga,1234,C@4357749f,254720499371,rosemary.njenga@un.org,2024-01-21 18:07:57.952,NULL,2035-01-03 00:00:00,842346,13,NULL,False,True
+293,True,98,2,joyce.nyagah@un.org,Joyce,Nyagah ,1234,C@2181ae34,0729014488,joyce.nyagah@un.org,2024-01-22 03:19:38.375,NULL,2024-05-02 00:00:00,N000093129,13,NULL,False,True
+294,True,98,2,rebecca.ambwere@un.org,Rebecca,Ambwere,1234,C@187cde35,254740137884,rebecca.ambwere@un.org,2024-01-22 06:01:09.005,NULL,2024-01-31 00:00:00,10264971,2,,False,True
+296,True,12,2,gladys.wambua@un.org,Gladys,Wambua,1234,Tania@34,254719398927,gladys.wambua@un.org,2024-01-22 09:54:08.477,NULL,2024-02-28 00:00:00,10266177,2,,False,True
+302,True,98,2,wasonga@un.org,Steven,Wasonga,1234,C@2b6471f6,254722231272,wasonga@un.org,2024-01-22 13:50:41.318,NULL,2024-10-15 00:00:00,668276,26,,False,True
+303,True,98,2,norah.mugita@un.org,Norah,Mugita,1234,C@1bb3c551,254720258916,norah.mugita@un.org,2024-01-22 13:57:02.201,NULL,2024-12-31 00:00:00,944550,33,,False,True
+305,True,98,2,josephine.achola@un.org,Josephine,Achola,1234,C@31c72b36,254733423200,josephine.achola@un.org,2024-01-22 14:41:31.898,NULL,2024-12-30 00:00:00,507455,2,,False,True
+306,True,98,2,susanmmutua@gmail.com,Susan,Munyao,1234,C@5bf48297,0705332892,susanmmutua@gmail.com,2024-01-22 15:28:51.532,NULL,2024-02-06 00:00:00,10264602,13,,False,True
+308,True,98,2,Fatma.gatabaki@un.org,Fatma,Gatabaki,1234,C@79bf98fe,254733874133,Fatma.gatabaki@un.org,2024-01-22 15:43:22.423,NULL,2035-01-01 00:00:00,840609,2,,False,True
+310,True,98,2,irene.mukuriah@un.org,Irene,Mukuriah,1234,C@37300b6b,254723818184,irene.mukuriah@un.org,2024-01-22 16:39:03.772,NULL,2033-02-28 00:00:00,088338,13,NULL,False,False
+311,True,98,2,kiariee@un.org,Elizabeth,Kiarie,1234,C@18b5167a,0721430372,kiariee@un.org,2024-01-22 18:23:05.82,NULL,2024-06-30 00:00:00,441083,26,,False,True
+312,True,98,2,christine.kisenga@un.org,CHristine ,KISENGA,1234,C@1ac1d11a,0751654743,christine.kisenga@un.org,2024-01-22 18:28:33.109,NULL,2024-07-31 00:00:00,424433,2,,False,True
+314,True,323,2,ayan.keynan@un.org,Ayan,Keynan,1234,C@4c791e0f,0113298860,ayan.keynan@un.org,2024-01-22 21:28:58.266,NULL,2024-06-30 00:00:00,10186949,24,,False,True
+318,False,0,2,munyao1@un.org,Gabriel,Munyao,1234,C@3a1ffc0a,254717731616,munyao1@un.org,2024-01-23 06:01:33.803,NULL,2024-06-30 00:00:00,668514,26,bbba7a0a-20e8-4269-8de9-10c7f1797c18,False,True
+319,True,98,2,catherine.kimeu@un.org,Catherine ,Kimeu,1234,C@25a12073,0722871393,catherine.kimeu@un.org,2024-01-23 07:27:57.52,NULL,2026-04-03 00:00:00,337297,2,,False,True
+320,True,12,2,nicholas.simwichi@un.org,Nicholas,Simwichi,1234,C@63066f18,254712345678,nicholas.simwichi@un.org,2024-01-23 07:43:17.594,NULL,2025-03-12 00:00:00,12345678,2,,False,True
+321,True,12,2,Mary.masika@un.org,Mary,Masika,1234,C@7b139939,254710787893,Mary.masika@un.org,2024-01-23 10:55:10.7,NULL,2034-05-31 00:00:00,872415,2,,False,True
+322,True,12,2,derrick.njiru@un.org,Derrick,Njiru,1234,C@118c81aa,254728757742,derrick.njiru@un.org,2024-01-23 12:35:01.908,NULL,2024-12-18 00:00:00,71431263,13,,False,True
+323,True,323,2,rebecca.mwai@un.org,Rebecca,Mwai,1234,C@48eae716,254722112488,rebecca.mwai@un.org,2024-01-23 12:50:00.945,NULL,2024-12-31 00:00:00,991030,24,,False,True
+327,True,12,2,mathengem@un.org,Margaret,Mathenge,1234,C@46e22c9a,254722793113,mathengem@un.org,2024-01-23 13:33:07.176,NULL,2029-12-31 00:00:00,48592,2,,False,True
+328,False,0,2,j.ondieki@unido.org,Justin,Ondieki,1234,C@7301ef45,254748842517,j.ondieki@unido.org,2024-01-23 13:33:59.782,NULL,2024-04-19 00:00:00,209542,21,ed94daa9-c176-486e-9001-1dba6aace757,False,True
+330,True,98,2,mwangi21@un.org,Grace,Mwangi,1234,C@3dd1056b,254710717233,mwangi21@un.org,2024-01-23 13:37:54.947,NULL,2024-08-22 00:00:00,71408002,10,NULL,False,True
+331,True,98,2,phanice.ombati@un.org,Phanice,Ombati,1234,C@12456149,254725881325,phanice.ombati@un.org,2024-01-23 13:40:23.835,NULL,2024-07-31 00:00:00,10247266,33,,False,True
+332,True,98,2,kioko2@un.org,Irene,Kioko,1234,C@50177ea,254722362282,kioko2@un.org,2024-01-23 13:41:24.655,NULL,2024-12-31 00:00:00,377900,13,,False,True
+334,True,12,2,shannen.kimeu@un.org,Shannen,Kimeu,1234,C@59af92f,254727534341,shannen.kimeu@un.org,2024-01-23 13:44:20.773,NULL,2024-06-10 00:00:00,591592,2,,False,True
+336,True,98,2,mutuku1@un.org,Cosmus,Mutuku,1234,C@54d1fd6a,254727834561,mutuku1@un.org,2024-01-23 13:47:10.464,NULL,2025-01-31 00:00:00,320923,13,,False,True
+337,True,12,2,mark.mwakesi@un.org,Mark,Mwakesi,1234,C@57d5fabc,254723663375,mark.mwakesi@un.org,2024-01-23 13:48:00.083,NULL,2024-11-28 00:00:00,10196538,13,,False,True
+338,True,12,2,odhiambon@un.org,Norine,Odhiambo,1234,C@2b8b52fc,254714369971,odhiambon@un.org,2024-01-23 13:48:42.946,NULL,2024-06-30 00:00:00,803116,26,,False,True
+340,True,323,2,elizabeth.nyoike@un.org,Elizabeth,Nyoike,1234,C@6d603e6f,254734179928,elizabeth.nyoike@un.org,2024-01-23 13:50:36.896,NULL,2024-01-25 00:00:00,821473,24,,False,True
+341,True,12,2,ondatto@un.org,GERTRUDE,ONDATTO,1234,C@3114cfcd,254768315310,ondatto@un.org,2024-01-23 13:50:50.923,NULL,2024-01-24 00:00:00,819666,2,,False,True
+347,True,12,2,moses.chemabus@un.org,Moses,Chemabus,1234,C@e9a2000,254720232340,moses.chemabus@un.org,2024-01-23 14:49:58.968,NULL,2024-08-31 00:00:00,413856,36,,True,True
+348,True,12,2,macharia5@un.org,Jacinta,Macharia,1234,Shamrim*67,0748997625,macharia5@un.org,2024-01-23 14:55:38.261,NULL,2024-12-09 00:00:00,566630,26,,False,True
+351,True,12,2,paul.maina@un.org,Paul,Maina,1234,Wonderw@l1,0722822791,paul.maina@un.org,2024-01-23 15:18:39.159,NULL,2024-05-27 00:00:00,397657,13,,False,True
+354,True,12,2,Joseph.muruku@un.org,Joseph,Muruku,1234,C@23d71568,254720667967,Joseph.muruku@un.org,2024-01-23 16:22:19.486,NULL,2024-04-30 00:00:00,N000097498,13,NULL,False,True
+357,True,12,2,steve.nyairo@un.org,Steve,Nyairo,1234,C@16ebf10e,704546262,steve.nyairo@un.org,2024-01-23 17:15:08.818,NULL,2024-10-23 00:00:00,N000107725,13,NULL,False,True
+358,True,12,2,jessie.bugo@un.org,Jessie,Bugo,1234,C@64b872e7,254722285062,jessie.bugo@un.org,2024-01-23 18:08:20.372,NULL,2025-02-28 00:00:00,640692,2,,False,True
+359,True,12,2,gaithuru-ndungu@un.org,Alice,Gaithuru-Ndungu,1234,C@295cfe0e,254722779369,gaithuru-ndungu@un.org,2024-01-23 18:26:32.902,NULL,2027-12-31 00:00:00,357314,2,,False,True
+360,True,12,2,lincence.otiende@un.org,Lincence,Otiende,1234,C@4ae95e5a,254725861889,lincence.otiende@un.org,2024-01-23 18:29:52.965,NULL,2024-06-29 00:00:00,10270384,13,,False,True
+361,True,12,2,arnold.mudinyu@un.org,Arnold,Mudinyu,1234,C@6abe51ba,254721457413,arnold.mudinyu@un.org,2024-01-23 19:19:19.967,NULL,2024-12-31 00:00:00,10078924,2,,False,True
+362,True,12,2,julie.kaibe@un.org,Julia,Kaibe,1234,C@3d62eca1,254711520437,julie.kaibe@un.org,2024-01-23 20:18:04.994,NULL,2030-07-31 00:00:00,536619,13,,False,True
+363,True,12,2,kevin.mungai@un.org,Kevin,Mungai,1234,Netherl@nd1288,254721519570,kevin.mungai@un.org,2024-01-24 03:46:59.06,NULL,2025-04-02 00:00:00,10248478,26,NULL,False,True
+365,True,12,2,joyce.shihembetsa@un.org,Joyce,Machaha,1234,C@3ec622d2,254720437195,joyce.shihembetsa@un.org,2024-01-24 04:03:11.809,NULL,2024-05-31 00:00:00,433020,2,,False,True
+367,True,12,2,nancy.chelangat@un.org,Nancy,Chelangat,1234,C@7f40f0a6,254796100945,nancy.chelangat@un.org,2024-01-24 04:13:36.856,NULL,2024-06-08 00:00:00,71414360,13,,False,True
+368,True,12,2,jacob.owuor@un.org,jacob,owuor,1234,C@43f7cea5,254716431770,jacob.owuor@un.org,2024-01-24 04:17:30.652,NULL,2024-05-15 00:00:00,710733,2,,False,True
+369,True,12,2,mirriam.tina@un.org,mirriam,Tina,1234,C@14c7088e,254702804725,mirriam.tina@un.org,2024-01-24 04:19:36.383,NULL,2024-08-31 00:00:00,N000092039,13,NULL,False,True
+370,True,12,2,abel.kiprono@un.org,Abel,Kiprono,1234,C@17fccf57,254727664615,abel.kiprono@un.org,2024-01-24 05:01:34.194,NULL,1994-01-14 00:00:00,1963885,13,NULL,False,True
+371,True,12,2,victor.mutua@un.org,Victor,Mutua,1234,C@4c055999,254701421883,victor.mutua@un.org,2024-01-24 05:03:21.182,NULL,2024-09-06 00:00:00,N0000100765,13,NULL,False,True
+372,True,98,2,nyamoraw@yahoo.com,Wycliffe ,Anunda,1234,C@7d8c2794,254706899564,nyamoraw@yahoo.com,2024-01-24 05:41:51.63,NULL,2024-02-29 00:00:00,177585,33,,False,True
+373,True,12,2,mwendwam un.org,milka,mwende,1234,C@3037da62,254721726939,mwendwam un.org,2024-01-24 05:41:51.858,NULL,2024-02-29 00:00:00,22239926,33,NULL,False,True
+379,True,12,2,evelynne.makaka@un.org,Evelynne,Chepkoech Makaka,1234,Gasamoah@713,254726638742,evelynne.makaka@un.org,2024-01-24 06:55:07.836,NULL,2024-10-15 00:00:00,10080250,36,,True,True
+380,False,12,2,kanyi@un.org,benson,kanyi,1234,C@31a3b1d6,254732391053,kanyi@un.org,2024-01-24 06:56:03.816,NULL,2027-11-30 00:00:00,175855,22,,False,True
+381,True,12,2,Philip.Mweu@un.org,Philip,Mweu,1234,C@41e521ff,254715903973,Philip.Mweu@un.org,2024-01-24 06:56:55.326,NULL,2024-08-13 00:00:00,10124298,13,,False,True
+382,True,12,2,mukangura@un.org,Daniel,Mukangura,1234,C@76de309c,254722698061,mukangura@un.org,2024-01-24 07:02:39.552,NULL,2034-12-31 00:00:00,463890,2,,False,True
+386,True,12,2,gertrude.odede@un.org,Gertrude,Odede,1234,C@5eaa44dc,254715658504,gertrude.odede@un.org,2024-01-24 07:21:17.763,NULL,2024-02-12 00:00:00,10273127,2,,False,True
+387,True,942,2,mike.indangasi@un.org,Mike ,Indangasi,1234,C@33bbd813,0738303071,mike.indangasi@un.org,2024-01-24 07:29:23.469,NULL,2024-12-31 00:00:00,398056,9,,False,True
+388,False,0,2,abubakar.hassan@un.org,Hassan ,Abubakar,1234,C@72ec6a90,254729675902,abubakar.hassan@un.org,2024-01-24 07:31:30.75,NULL,2026-09-14 00:00:00,351455,2,eaa21b6d-fb06-47a9-8c31-32d8a650e0fc,False,True
+389,True,12,2,magdalene.kamunya@un.org,Magdalene,Kamunya,1234,C@37569e00,254722466843,magdalene.kamunya@un.org,2024-01-24 07:31:43.124,NULL,2024-12-13 00:00:00,10241022,2,,False,True
+390,False,12,2,martin.musambai.org,Martin,Musambai,1234,C@2bd3f1f9,254739815081,martin.musambai.org,2024-01-24 07:32:58.871,NULL,2024-12-31 00:00:00,10028660,24,,False,True
+392,True,380,2,lwembae@un.org,Evalyn ,Lwemba ,1234,C@428713c9,072278127,lwembae@un.org,2024-01-24 07:40:29.618,NULL,2024-01-31 00:00:00,55224,22,,False,True
+393,True,12,2,muthengi@unfpa.org,Dorcas,Muthengi ,1234,C@42ffa533,254721425959,muthengi@unfpa.org,2024-01-24 07:45:34.508,NULL,2024-12-31 00:00:00,229936,15,,False,True
+394,True,12,2,Velmas@unops.org,velma,Shitanda,1234,Restored2024!,254740028826,Velmas@unops.org,2024-01-24 07:48:07.526,NULL,2024-04-04 00:00:00,135262,25,,False,True
+395,True,12,2,russel.mwadena@un.org,Russel,Mwadena,1234,C@44ae995a,254723394984,russel.mwadena@un.org,2024-01-24 07:49:29.556,NULL,2024-07-17 00:00:00,99172,13,NULL,False,True
+396,True,12,2,bryan.michuki@un.org,Bryan,Michuki,1234,C@493784b3,254724313188,bryan.michuki@un.org,2024-01-24 07:54:37.218,NULL,2024-06-16 00:00:00,228296,13,,False,True
+397,False,12,2,monica.wanjiru@un.org,Monica,Wanjiku,1234,C@584af14b,254790713990,monica.wanjiru@un.org,2024-01-24 08:10:21.506,NULL,2024-04-30 00:00:00,207261,24,,False,True
+398,True,12,2,dennis.nyangau@un.org,Dennis,Nyangau,1234,okeyos83#,254720619691,dennis.nyangau@un.org,2024-01-24 08:28:53.836,NULL,2025-03-14 00:00:00,10209236,2,,False,True
+399,True,12,2,kiruthi@un.org,monica,kiruthi,1234,C@380800a8,254729566990,kiruthi@un.org,2024-01-24 08:29:49.284,NULL,2027-12-31 00:00:00,590448,2,,False,True
+400,True,12,2,ricky.ayiera@un.org,Ricky,Ayiera,1234,C@402f46e8,0790283675,ricky.ayiera@un.org,2024-01-24 08:34:54.82,NULL,2025-01-07 00:00:00,71430707,13,,False,True
+401,True,942,2,lucas.buluma@un,Lucas,Buluma,1234,C@1d1c1979,254715777616,lucas.buluma@un,2024-01-24 08:57:27.843,NULL,2024-04-30 00:00:00,428769,9,,False,True
+402,True,409,2,mary.muchoki-waweru@wfp.org,Mary,Waweru,1234,C@676b532f,254722222446,mary.muchoki-waweru@wfp.org,2024-01-24 09:05:48.818,NULL,2024-04-30 00:00:00,8809770,29,,False,True
+403,True,12,2,benson.kabugi@un.org,Benson,Kabugi,1234,C@7080dd4,254725517512,benson.kabugi@un.org,2024-01-24 09:24:10.106,NULL,2024-08-06 00:00:00,10264349,26,,False,True
+404,True,98,2,caroline.mramba@un.org,Caroline,Mramba,1234,C@50e68173,254725995381,caroline.mramba@un.org,2024-01-24 09:24:31.27,NULL,2025-04-30 00:00:00,706503,13,,False,True
+405,True,12,2,caroline.murihia@un.org,Caroline,Murihia,1234,C@356e4c58,254722338179,caroline.murihia@un.org,2024-01-24 09:24:42.437,NULL,2024-12-31 00:00:00,739679,17,,False,True
+408,True,12,2,Penina.meritei@un.org,Penina,Meritei,1234,C@b0b454a,254712300894,Penina.meritei@un.org,2024-01-24 09:32:45.799,NULL,2024-02-01 00:00:00,575461,2,,False,True
+409,True,409,2,belinda.otieno@wfp.org,Belinda,Otieno,1234,C@497e5fde,254721747350,belinda.otieno@wfp.org,2024-01-24 09:41:04.214,NULL,2024-08-14 00:00:00,8862634,29,,False,True
+411,True,12,2,BRIGITTE.OHANGA@UN.ORG,BIRGITA,OHANGA,1234,Nyarosuka1%,0722714954,BRIGITTE.OHANGA@UN.ORG,2024-01-24 09:55:07.841,NULL,2025-03-11 00:00:00,958174,13,,False,True
+412,True,12,2,Aggrey.obonyo@un.org,Aggrey,Obonyo,1234,C@60f6034,254722939066,Aggrey.obonyo@un.org,2024-01-24 10:00:34.398,NULL,2025-12-31 00:00:00,664388,2,,False,True
+413,True,12,2,catherine.mudimbia@un.org,Catherine,Mudimbia,1234,C@68c33a4c,254721216767,catherine.mudimbia@un.org,2024-01-24 10:29:37.472,NULL,2028-12-31 00:00:00,216079,2,,False,True
+414,True,12,2,Abubakar.hassan@un.org,Abubakar,Hassan,1234,C@1b0020dc,254729675902,Abubakar.hassan@un.org,2024-01-24 10:34:25.336,NULL,2026-09-14 00:00:00,351355,2,,False,True
+416,True,12,2,edward.kinyanjui@un.org,Edward,Kinyanjui,1234,wesley1973,254717732014,edward.kinyanjui@un.org,2024-01-24 10:56:24.969,NULL,2026-05-14 00:00:00,646786,13,,False,True
+418,True,942,2,lucas.buluma@un.org,Lucas,Buluma,1234,C@604911b9,254715777616,lucas.buluma@un.org,2024-01-24 11:07:13.942,NULL,2024-04-30 00:00:00,428769,9,,False,True
+420,True,12,2,Wycliffe.Ogweno@un.org,Wycliffe,Ogweno,1234,Kawach456,0722945833,Wycliffe.Ogweno@un.org,2024-01-24 11:17:34.269,NULL,2024-08-28 00:00:00,187861,13,,False,True
+421,True,12,2,Lndegwa@icao.int,Lilian ,Ndegwa,1234,C@13eb8108,254716616687,Lndegwa@icao.int,2024-01-24 11:25:16.561,NULL,2028-12-31 00:00:00,44608,1,,False,True
+422,True,12,2,judith.abwoga@un.org,Judith,Abwoga,1234,C@73e80077,254711531872,judith.abwoga@un.org,2024-01-24 11:30:16.61,NULL,2029-09-30 00:00:00,470571,13,,False,True
+423,True,12,2,kayeli.ian@un.org,Ian,Kayeli,1234,C@7287d697,0718508150,kayeli.ian@un.org,2024-01-24 11:30:41.884,NULL,2025-01-01 00:00:00,71431647,13,,False,True
+424,True,12,2,beryl.imwene@un.org,Beryl,Imwene,1234,C@3faec64b,0719422498,beryl.imwene@un.org,2024-01-24 11:35:38.834,NULL,2024-10-31 00:00:00,10125769,13,,False,True
+425,True,12,2,maureen.ngugi1@un.org,Maureen,Ngugi,1234,Imaningugi@29,254728038343,maureen.ngugi1@un.org,2024-01-24 11:52:27.87,NULL,2024-12-10 00:00:00,71430672,13,,False,True
+430,True,409,2,irenewandei@gmail.com,Irene,Wandei,1234,C@3ab86fa7,0725911879,irenewandei@gmail.com,2024-01-24 12:16:13.884,NULL,2024-04-02 00:00:00,8865730,29,,False,True
+431,True,12,2,samuel.diba@un.org,Samuel,Diba,1234,C@6e502b68,254791738383,samuel.diba@un.org,2024-01-24 12:35:30.489,NULL,2024-04-22 00:00:00,207827,23,NULL,False,False
+432,False,0,2,wanjiru.hinga@un.org,Wanjiru ,Hinga ,1234,C@5ca8be9f,0721847473,wanjiru.hinga@un.org,2024-01-24 12:49:38.3,NULL,2024-12-31 00:00:00,71330187,11,88739c3c-2944-4660-8bd3-a4272e38ae30,False,True
+433,True,98,2,ndungu@unfpa.org,Caroline ,Ndung’u ,1234,Skyelar123!,0723301211,ndungu@unfpa.org,2024-01-25 00:26:57,NULL,2024-11-15 00:00:00,71009037,15,,False,True
+434,True,8,2,noah@sidewaystoursandcarhire.com,noah,njuguna,1234,Shawn2014,254720988993,noah@sidewaystoursandcarhire.com,2024-01-25 05:37:27.473,NULL,2024-01-26 00:00:00,12345,37,NULL,False,True
+436,True,12,2,ambuchi@un.org,Mary,Ambuchi,1234,Derricks1997,0720402593,ambuchi@un.org,2024-01-25 06:07:18.021,NULL,2025-03-26 00:00:00,606415,26,,False,True
+438,True,12,2,mary.okoth-kambona@un.org,Mary,Okoth-Kambona,1234,Ny36TaHa,0733985785,mary.okoth-kambona@un.org,2024-01-25 06:50:56.175,NULL,2027-12-25 00:00:00,59395,13,,False,True
+439,False,0,2,ALEX.NYASAKA@UN.ORG,ALEX,NYASAKA,1234,Grainbulk@012020,25472957032,ALEX.NYASAKA@UN.ORG,2024-01-25 07:43:23.609,NULL,2024-07-31 00:00:00,10274591,2,0662311c-baa9-4d0f-8c41-4c16366cb79e,False,True
+441,True,12,2,muthokaa@un.org,Anne,Muthoka,1234,C@6a0467a,254729758292,muthokaa@un.org,2024-01-25 08:43:00.509,NULL,2024-06-30 00:00:00,845174,2,,False,True
+442,True,12,2,phyllis.mathenge@un.org,Phyllis,Mathenge,1234,C@4e177105,254724654004,phyllis.mathenge@un.org,2024-01-25 08:50:37.349,NULL,2026-03-31 00:00:00,10207405,2,,False,True
+445,True,12,2,elizabeth.kipruto@un.org,Elizabeth,Kipruto,1234,C@1f2abaa9,254721564490,elizabeth.kipruto@un.org,2024-01-25 09:28:19.035,NULL,2026-01-31 00:00:00,10243060,2,,False,True
+447,True,323,2,becky.adiele@un.org,Becky,Adiele,1234,C@59d754c5,0790504765,becky.adiele@un.org,2024-01-25 10:03:26.066,NULL,2024-06-30 00:00:00,N000105914,24,NULL,False,True
+448,True,12,2,ann.njuguna@un.org,Ann,Njuguna,1234,C@5f883576,254722770128,ann.njuguna@un.org,2024-01-25 10:28:25.729,NULL,2026-12-31 00:00:00,599042,13,,False,True
+449,True,323,2,violet.khejeri@un.org,Violet,Khejeri,1234,C@481d8d1b,254729878409,violet.khejeri@un.org,2024-01-25 10:33:17.008,NULL,2024-10-05 00:00:00,178329,24,,False,True
+450,True,12,2,susan.muiruri@un.org,Susan,Muiruri,1234,Kithinji2024,254721607566,susan.muiruri@un.org,2024-01-25 10:35:23.389,NULL,2024-12-09 00:00:00,571095,13,,False,True
+451,True,12,2,sylvia.anyangu@un.org,Sylvia,Anyangu,1234,C@4f7c0b2b,254724626325,sylvia.anyangu@un.org,2024-01-25 10:37:33.064,NULL,2027-12-31 00:00:00,210028,23,NULL,False,True
+452,True,12,2,eddy.obala@un.org,Eddy,Obala,1234,C@3a559415,254727124287,eddy.obala@un.org,2024-01-25 10:41:13.296,NULL,2024-12-10 00:00:00,71430655,13,,False,True
+454,True,12,2,jackline.fussstetter@unwomen.org,Jackline,Fussstetter,1234,C@6c22d771,07227172763,jackline.fussstetter@unwomen.org,2024-01-25 10:56:17.696,NULL,2024-12-31 00:00:00,71349627,7,,False,True
+455,True,12,2,wigdan.mohamad@un.org,Wigdan,Mohamad,1234,3ninelinger*,0741393947,wigdan.mohamad@un.org,2024-01-25 11:08:26.608,NULL,2024-10-29 00:00:00,71426761,13,,False,True
+456,True,12,2,chrispine.otaalo@un.org,Chrispine,Otaalo,1234,C@62d9fcad,254725160399,chrispine.otaalo@un.org,2024-01-25 12:00:32.724,NULL,2025-09-07 00:00:00,10123759,2,,False,True
+458,False,0,2,moses.garama@un.org,Moses,Garama,1234,C@5b6c9f37,254715618632,moses.garama@un.org,2024-01-25 12:36:25.947,NULL,2025-12-31 00:00:00,963021,2,feff4dfd-fafd-4c5a-8ef6-209586d2eae8,False,True
+459,True,12,2,catherine.kilonzo@un.org,Catherine,Kilonzo,1234,C@47011e9,254722839476,catherine.kilonzo@un.org,2024-01-25 12:36:43.521,NULL,2024-12-31 00:00:00,538222,2,,False,True
+461,True,12,2,v.injeria@unesco.org,Vincent,INJERIA,1234,Nairobi@123456789,0798165347,v.injeria@unesco.org,2024-01-25 15:35:19.845,NULL,2024-12-31 00:00:00,10158219,14,,False,True
+462,True,380,2,suleiman.hassan@un.org,Suleiman,Hassan,1234,C@70aaab39,254737903375,suleiman.hassan@un.org,2024-01-25 16:59:22.024,NULL,2024-12-31 00:00:00,71423904,22,,False,True
+463,True,12,2,masha@unhcr.org,catherine,Masha,1234,C@1a1e1d96,254722790571,masha@unhcr.org,2024-01-25 20:20:29.927,NULL,2034-08-11 00:00:00,635217,12,,False,True
+464,True,935,2,brian.njogu@wfp.org,Brian,Njogu,1234,C@20cf83c8,254714040883,brian.njogu@wfp.org,2024-01-26 03:02:17.732,NULL,2024-02-16 00:00:00,8862249,30,NULL,False,False
+465,True,12,2,daisy.manyatta@un.org,Daisy,Manyatta,1234,Romanjelani21!,0714514484,daisy.manyatta@un.org,2024-01-26 03:03:21.756,NULL,2025-05-03 00:00:00,826184,36,NULL,True,True
+466,True,749,2,othienoq@who.int,Quentin,Othieno,1234,C@79d23928,254723300610,othienoq@who.int,2024-01-26 03:29:13.776,NULL,2024-12-31 00:00:00,300383,32,,False,True
+467,True,12,2,agumba@unhcr.org,Andrew,Agumba,1234,C@52c1b2b8,254754373771,agumba@unhcr.org,2024-01-26 03:47:57.65,NULL,2024-12-31 00:00:00,73012292,12,,False,True
+468,True,12,2,hermenegild.okido@un.org,Hermenegild,Okido,1234,C@c6804e4,254704464005,hermenegild.okido@un.org,2024-01-26 03:50:55.676,NULL,2024-01-27 00:00:00,961396,36,,True,True
+469,True,98,2,jennifer.wamaitha@un.org,Jennifer Wamaitha,Karuru,1234,C@39696c1,0722586411,jennifer.wamaitha@un.org,2024-01-26 04:39:17.1,NULL,2037-07-11 00:00:00,112523,2,,False,True
+470,True,12,2,wilson.ndungu@un.org,Wilson,Ndungu,1234,C@6542bd73,254702316257,wilson.ndungu@un.org,2024-01-26 05:10:01.679,NULL,2024-11-30 00:00:00,71412853,17,,False,True
+471,True,12,2,Rinah.Wangila@fao.org,Rinah,Wangila⁩,1234,C@229057d9,254721274321,Rinah.Wangila@fao.org,2024-01-26 05:41:39.422,NULL,2024-09-30 00:00:00,3073672,33,NULL,True,True
+472,True,12,2,Esther.alavha@un.org,Esther,Alavha,1234,C@29d1961c,254715254160,Esther.alavha@un.org,2024-01-26 05:59:54.093,NULL,2025-05-31 00:00:00,311955,13,,False,True
+473,True,12,2,john.kinoti@un.org,john,kinoti,1234,C@516c2c22,254722910700,john.kinoti@un.org,2024-01-26 07:07:22.292,NULL,2024-09-11 00:00:00,859302,36,,True,True
+474,True,749,2,omwagrer@who.int,Omwagre ,Nelson,1234,C@794fa191,254724154441,omwagrer@who.int,2024-01-26 07:54:00.869,NULL,2024-01-26 10:53:00,86887,32,,False,True
+475,True,12,2,silas.ole-maloi@undp.org,Silas,Maloe,1234,Kintalel@2024,0726814116,silas.ole-maloi@undp.org,2024-01-26 08:27:59.367,NULL,2024-12-31 00:00:00,N000034622,10,NULL,False,True
+476,True,12,2,monica.mwove@un.org,Monica,Mwove,1234,Monivy-02,254728966599,monica.mwove@un.org,2024-01-26 08:38:06.044,NULL,2034-07-31 00:00:00,749135,13,NULL,False,True
+477,True,12,2,Pauline.njeri@un.org,Pauline,Njeri,1234,C@631bc2c7,254710993688,Pauline.njeri@un.org,2024-01-26 09:25:21.011,NULL,2024-04-02 00:00:00,2010242453,26,NULL,False,True
+478,True,12,2,dennis.kariuki@un.org,DENNIS,KARIUKI,1234,C@10eee4ba,254112009460,dennis.kariuki@un.org,2024-01-26 09:25:59.975,NULL,2024-06-05 00:00:00,71413409,13,,False,True
+479,True,12,2,isse.abdullahi@wfp.org,Isse,Abdullahi,1234,C@46efed54,0727771837,isse.abdullahi@wfp.org,2024-01-26 09:28:17.354,NULL,2024-06-15 00:00:00,8858159,31,,False,True
+480,True,12,2,j.wainaina@unesco.org,Jacqueline,wainaina,1234,C@7d2d89bf,254720572726,j.wainaina@unesco.org,2024-01-26 09:28:55.725,NULL,2024-12-31 00:00:00,10157643,14,,False,True
+481,True,12,2,geoffrey.karanja@un.org,Geoffrey,Njenga,1234,C@5421de8d,254700000696,geoffrey.karanja@un.org,2024-01-26 09:38:15.21,NULL,2024-10-01 00:00:00,71348111,27,,False,True
+482,True,409,2,allan.kute@wfp.org,Allan,Kute,1234,C@24f89f94,254707666387,allan.kute@wfp.org,2024-01-26 09:47:30.542,NULL,2024-04-30 00:00:00,8809660,29,,False,True
+483,True,409,2,jackline.gatimu@wfp.org,Jackline ,Gatimu,1234,C@59e1392d,254723921310,jackline.gatimu@wfp.org,2024-01-26 09:59:51.643,NULL,2024-12-31 00:00:00,8828647,29,NULL,False,True
+484,True,12,2,esther.osunga-wanjala@un.org,Esther,Wanjala,1234,C@a3827e5,254722274865,esther.osunga-wanjala@un.org,2024-01-26 10:02:03.969,NULL,2034-04-30 00:00:00,70271,17,,False,True
+485,True,12,2,e.waweru@unido.org,Elizabeth,WAWERU,1234,C@42251840,254725443120,e.waweru@unido.org,2024-01-26 10:10:59.305,NULL,2026-08-12 00:00:00,918259,21,,False,True
+518,True,12,2,g.musungu@unesco.org,George,Musungu,1234,C@6c57b6dc,254720964513,g.musungu@unesco.org,2024-01-26 10:39:48.613,NULL,2025-01-31 00:00:00,10059471,14,,False,True
+519,True,12,2,catherine.okochi@un.org,Catherine,Okoch,1234,Lopend02924#,254720866286,catherine.okochi@un.org,2024-01-26 10:54:12.859,NULL,2024-08-18 00:00:00,10108037,13,,False,True
+520,True,12,2,jackson.waweru@unwomen.org,Jackson,Gicharu,1234,C@2e70642e,254716574249,jackson.waweru@unwomen.org,2024-01-26 11:00:45.777,NULL,2025-01-02 00:00:00,71400786,8,,False,True
+521,True,12,2,michael.ngethe@un.org,Michael,Ng'ethe,1234,Ngethemike1,254716868514,michael.ngethe@un.org,2024-01-26 11:03:43.311,NULL,2035-01-01 00:00:00,725287,2,NULL,False,True
+522,True,12,2,richard.mwendwa@un.org,richard,mwendwa,1234,C@4c2fd830,254722775859,richard.mwendwa@un.org,2024-01-26 11:05:21.422,NULL,2024-11-01 00:00:00,904325,2,,False,True
+524,True,8,2,Edwin.owino.eo@gmail.com,Edwin,Owino,1234,C@38a07d09,254720807028,Edwin.owino.eo@gmail.com,2024-01-27 11:24:31.123,NULL,2024-01-28 00:00:00,737777,37,,False,True
+525,True,98,2,naom.maina@unwomen.org,Naom,Maina,1234,C@6dccaf49,254702202058,naom.maina@unwomen.org,2024-01-27 18:38:20.91,NULL,2024-02-14 00:00:00,203119,7,,False,True
+526,True,12,2,james.mugambi@gmail.com,James,Mugambi,1234,C@7ad2fe5a,0734555560,james.mugambi@gmail.com,2024-01-28 02:26:01.374,NULL,2024-02-03 00:00:00,1002,5,,False,True
+528,True,98,2,linnah.ngigi@wfp.org,Linnah,Ngigi,1234,C@508ffbd4,254712013041,linnah.ngigi@wfp.org,2024-01-28 11:03:32.968,NULL,2025-01-31 00:00:00,8860405,31,NULL,False,True
+529,True,409,2,njoki.mungai@wfp.org,Njoki,Mungai,1234,Shuttle@2024,0722805818,njoki.mungai@wfp.org,2024-01-28 11:30:11.377,NULL,2024-04-06 00:00:00,08867176,29,,False,True
+530,True,323,2,loice.angore@un.org,Loice,Angore,1234,C@708894d5,0701878121,loice.angore@un.org,2024-01-28 14:03:50.896,NULL,2024-04-05 00:00:00,207648,24,,False,True
+531,True,409,2,marion.orina@wfp.org,marion,orina,1234,C@4232f736,254720806583,marion.orina@wfp.org,2024-01-28 14:10:19.449,NULL,2024-10-06 00:00:00,8851683,29,,False,True
+532,True,409,2,Alice.Komu@wfp.org,Alice,Komu,1234,C@43a2c079,0721211607,Alice.Komu@wfp.org,2024-01-28 14:25:03.331,NULL,2024-12-31 00:00:00,8810015,29,,False,True
+533,True,98,2,osore@unfpa.org,Faith,Osore,1234,C@33c6faf4,0711440257,osore@unfpa.org,2024-01-28 14:27:20.522,NULL,2024-12-31 00:00:00,71005123,15,,False,True
+534,True,409,2,Lucywakamaa@gmail.com,Lucy,kamau,1234,C@5420ef5,254720135977,Lucywakamaa@gmail.com,2024-01-28 14:28:59.834,NULL,2024-04-30 00:00:00,08809807,29,,False,True
+535,True,98,2,wendy.akinyi@unwomen.org,Wendy,Akinyi,1234,C@66093cae,254791153458,wendy.akinyi@unwomen.org,2024-01-28 14:44:33.592,NULL,2024-04-22 00:00:00,206506,7,NULL,False,True
+536,True,12,2,nambuye@unhcr.org,Eddah,Nambuye,1234,C@494ba6a9,254799445524,nambuye@unhcr.org,2024-01-28 15:27:08.777,NULL,2025-04-30 00:00:00,73007081,12,NULL,False,True
+537,True,12,2,juliet.motende@un.org,Juliet,Motende,1234,C@336ba309,254748756586,juliet.motende@un.org,2024-01-28 15:46:51.663,NULL,2024-08-31 00:00:00,10133379,2,,False,True
+538,True,12,2,mmutuku@unicef.org,Margaret ,Mutuku ,1234,C@388fe2de,254739257787,mmutuku@unicef.org,2024-01-28 16:26:34.811,NULL,2024-01-28 00:00:00,888081,19,,False,True
+539,True,12,2,josephine.nduguti@un.org,Josphine,Nduguti,1234,C@698e442b,254711891677,josephine.nduguti@un.org,2024-01-28 17:17:53.945,NULL,2024-11-19 00:00:00,10252912,27,NULL,False,True
+540,True,935,2,jane.corazon@wfp.org,Jane,Corazon,1234,C@4c60ec9a,0723380283,jane.corazon@wfp.org,2024-01-28 17:33:15.495,NULL,2024-06-30 00:00:00,8867097,30,,False,True
+541,True,12,2,Pamela.Mubuta@un.org,PAMELA,MUBUTA,1234,C@6ba706a6,254722719717,Pamela.Mubuta@un.org,2024-01-28 18:02:28.242,NULL,2035-01-10 00:00:00,303735,13,,False,True
+542,True,98,2,ongera@unfpa.org,Ninnah,Ongera,1234,C@6a5abc14,254745719832,ongera@unfpa.org,2024-01-28 18:21:32.649,NULL,2024-03-15 00:00:00,206001,15,NULL,False,True
+543,True,98,2,ckwakha@unicef.org,Carolyne ,Kwakha ,1234,C@43364b21,0733522247,ckwakha@unicef.org,2024-01-28 18:24:07.888,NULL,2025-01-31 00:00:00,635373,19,,False,True
+544,True,98,2,Sarah.sawe@un.org,sarah,sawe,1234,C@6cd9db4b,254768409038,Sarah.sawe@un.org,2024-01-28 18:25:01.816,NULL,2024-05-10 00:00:00,N000087373,13,NULL,False,True
+545,True,98,2,wanjiru.edna@un.org,EDNA,WANJIRU,1234,C@72b2e67c,254739076013,wanjiru.edna@un.org,2024-01-28 19:05:46.192,NULL,2024-05-08 00:00:00,71411259,13,,False,True
+546,True,12,2,rose.ogot@un.org,Rose,Ogot,1234,Mavropanos@27,0722809748,rose.ogot@un.org,2024-01-28 20:40:43.852,NULL,2024-12-31 00:00:00,592619,13,,False,True
+547,True,12,2,isaac.mangole@wfp.org,Isaac,Mangole,1234,C@3d86ae5d,0733650051,isaac.mangole@wfp.org,2024-01-29 01:52:03.902,NULL,2024-09-04 00:00:00,8810689,31,,False,True
+548,True,409,2,phyllis.kariuki@wfp.org,Phyllis,Kariuki ,1234,C@4e4ff4b9,0722971454,phyllis.kariuki@wfp.org,2024-01-29 03:00:53.278,NULL,2024-12-05 00:00:00,8852277,29,,False,True
+549,True,409,2,michael.mutie@wfp.org,Michael,Mutie,1234,C@1bb2e9c8,254721218010,michael.mutie@wfp.org,2024-01-29 03:26:17.985,NULL,2024-04-30 00:00:00,8809812,29,,False,True
+550,True,98,2,janet.muthama@un.org,Janet,Muthama,1234,C@19e52c6d,254733708211,janet.muthama@un.org,2024-01-29 03:35:55.584,NULL,2024-05-28 00:00:00,71413147,23,,False,True
+551,True,98,2,omwengajustin74@gmail.com,Justin ,Ondieki ,1234,C@4dd4e24a,0748842517,omwengajustin74@gmail.com,2024-01-29 03:40:35.428,NULL,2024-04-19 00:00:00,209542,19,,False,True
+552,True,98,2,g.githaiga@ifad.org,Grace,Githaiga,1234,C@70417ef,0746615777,g.githaiga@ifad.org,2024-01-29 04:10:02.358,NULL,2025-07-01 00:00:00,10258078,3,,False,True
+553,True,98,2,john.ndere@un.org,John,Ndere ,1234,C@23ee7637,254753039804,john.ndere@un.org,2024-01-29 04:22:38.637,NULL,2024-01-30 00:00:00,10060331,2,,False,True
+554,True,98,2,dennis.mugambi@un.org,Dennis,Elegwa,1234,C@61ac06c6,254712658329,dennis.mugambi@un.org,2024-01-29 04:42:09.664,NULL,2024-07-09 00:00:00,71417268,13,,False,True
+555,True,98,2,mtiemasi@icao.int,Michael,Ole Tiemasi,1234,@Leteipa@1988,254721899932,mtiemasi@icao.int,2024-01-29 04:45:52.938,NULL,2026-10-10 00:00:00,56086,1,,False,True
+556,True,98,2,mwai@unfpa.org,Monica,Mwai,1234,C@7ff27051,254701162657,mwai@unfpa.org,2024-01-29 05:32:50.057,NULL,2024-03-15 00:00:00,186635,15,NULL,False,True
+557,True,98,2,esther.ochieng@un.org,Esther,Ochieng,1234,C@1b4bad9f,0721467391,esther.ochieng@un.org,2024-01-29 05:37:22.809,NULL,2024-05-13 00:00:00,10254063,2,NULL,False,False
+559,True,98,2,reba.nanjala@wfp.org,Reba ,Wekesa,1234,C@6e1f24a2,254720252521,reba.nanjala@wfp.org,2024-01-29 06:03:43.423,NULL,2024-05-01 00:00:00,8854748,31,,False,True
+560,True,98,2,irene.obote@un.org,Irene,Obote,1234,C@627c42fc,254713748006,irene.obote@un.org,2024-01-29 06:14:01.781,NULL,2024-05-10 00:00:00,10276612,2,,False,True
+561,True,98,2,jacqueline.gitau@un.org,Jacqueline,Gitau,1234,C@35b15a4,254720805731,jacqueline.gitau@un.org,2024-01-29 06:14:49.144,NULL,2027-12-31 00:00:00,520878,13,,False,True
+562,False,98,2,michael.njagi@wfp.org,Michael,Njagi,1234,C@482191df,254721289942,michael.njagi@wfp.org,2024-01-29 06:31:13.429,NULL,2024-11-30 00:00:00,8844374,29,ceb511e8-5c78-b4ee-9791-68a2b56b8fe1,False,True
+563,True,98,2,lukania@un.org,Jennifer,Lukania,1234,C@9314fb1,254724506387,lukania@un.org,2024-01-29 06:57:50.723,NULL,2024-12-31 00:00:00,1008602,23,,False,True
+564,True,409,2,jacob.owiti@wfp.org,JACOB,OWITI,1234,C@1cbd180b,254707722335,jacob.owiti@wfp.org,2024-01-29 07:23:13.731,NULL,2024-12-31 00:00:00,8810001,29,,False,True
+565,True,12,2,sukhjinder.bassan@un.org,Sukhjinder,Bassan,1234,C@6ac3c7aa,0715824022,sukhjinder.bassan@un.org,2024-01-29 07:51:14.809,NULL,2031-08-31 00:00:00,551336,17,,False,True
+566,True,98,2,njau.kenneth30@gmail.com,Kenneth,Kariuki,1234,C@500f84c,254718727100,njau.kenneth30@gmail.com,2024-01-29 07:53:17.561,NULL,2024-02-29 00:00:00,71423032,33,,False,True
+567,True,98,2,david.ojwang@un.org,David,Ojwang,1234,C@482be478,254722207492,david.ojwang@un.org,2024-01-29 08:11:00.462,NULL,2028-12-31 00:00:00,10119,2,,False,True
+568,True,12,2,tkinuthia@unicef.org,Titus,Kinuthia,1234,C@355a20c0,254727534713,tkinuthia@unicef.org,2024-01-29 08:28:22.567,NULL,2029-12-31 00:00:00,190319,20,,False,True
+569,True,12,2,edith.ogutu@un.org,Edith,Ogutu,1234,C@2c007956,254725400025,edith.ogutu@un.org,2024-01-29 08:57:16.183,NULL,2025-02-14 00:00:00,56958,2,,False,True
+570,True,12,2,jeanne.ingabire@un.org,Marie Jeanne,Ingabire ,1234,C@8b477ca,254113486366,jeanne.ingabire@un.org,2024-01-29 09:04:06.659,NULL,2024-07-13 00:00:00,10277551,13,,False,True
+571,True,12,2,Judith.mutai@un.org,Judith,Mutai,1234,C@5941b4ad,254721350326,Judith.mutai@un.org,2024-01-29 09:04:19.986,NULL,2024-06-30 00:00:00,71352370,2,,False,True
+572,True,12,2,joan.kimani@un.org,Joan,Kimani,1234,C@1ba7fac9,254114845335,joan.kimani@un.org,2024-01-29 09:25:29.334,NULL,2024-12-31 00:00:00,10184263,13,NULL,False,True
+573,True,12,2,kerubo.moseti@un.org,Kerubo,Moseti,1234,C@3d3b2a17,0729935796,kerubo.moseti@un.org,2024-01-29 09:35:10.554,NULL,2024-05-10 00:00:00,10266769,13,NULL,False,True
+574,True,12,2,irene.kanini@wfp.orf,Irene,Kanini,1234,C@270f358c,254739777796,irene.kanini@wfp.orf,2024-01-29 09:56:43.21,NULL,2024-12-31 00:00:00,8810734,31,,False,True
+575,True,98,2,juliana.tele@unv.org,Juliana,Tele,1234,C@6bafd86b,254716666393,juliana.tele@unv.org,2024-01-29 09:59:39.012,NULL,2024-12-30 00:00:00,N000085381,10,NULL,False,True
+576,True,98,2,raphael.musumba@un.org,Raphael,Musumba,1234,C@28b17300,254714696406,raphael.musumba@un.org,2024-01-29 10:26:42.466,NULL,2024-07-01 00:00:00,10123163,2,,False,True
+577,True,380,2,khaleji@un.org,Audrey,Khaleji,1234,Langata!5,254721849870,khaleji@un.org,2024-01-29 10:27:36.837,NULL,2024-12-31 00:00:00,25277,22,,False,True
+578,True,98,2,joyce.muchai@un.org,Joyce,Muchai,1234,C@7feccdc3,254723161137,joyce.muchai@un.org,2024-01-29 11:05:47.496,NULL,2024-04-30 00:00:00,71353742,13,,False,True
+579,True,98,2,martha.ngethe@gmail.com,martha ,ngethe,1234,C@3568aa90,254727943161,martha.ngethe@gmail.com,2024-01-29 11:22:49.881,NULL,2024-03-31 00:00:00,8863329,31,,False,True
+580,True,12,2,ckisenga@gmail.com,Christine,Kisenga,1234,C@6ce63c77,0751654743,ckisenga@gmail.com,2024-01-29 11:25:24.177,NULL,2024-07-31 00:00:00,424433,2,,False,True
+581,True,409,2,beatrice.mwongela@wfp.org,Beatrice,Mwongela,1234,C@2b9b28e7,254722241488,beatrice.mwongela@wfp.org,2024-01-29 11:41:02.076,NULL,2024-10-12 00:00:00,8809723,29,,False,True
+582,True,12,2,irene.kanini@wfp.org,Irene,kanini,1234,C@3db13a5f,254739777796,irene.kanini@wfp.org,2024-01-29 11:41:28.686,NULL,2024-12-31 00:00:00,8810734,31,,False,True
+583,True,409,2,josiah.obura@wfp.org,josiah,bunde,1234,C@242186da,254721333614,josiah.obura@wfp.org,2024-01-29 11:45:48.386,NULL,2024-06-30 00:00:00,8809643,29,,False,True
+584,True,98,2,ngechu@unfpa.org,Agnes,Ngechu,1234,C@58002cfb,254701664490,ngechu@unfpa.org,2024-01-29 11:51:15.128,NULL,2027-12-31 00:00:00,419385,15,,False,True
+585,True,98,2,joy.marima@un.org,Joy ,Marima,1234,C@1a659cad,254798631701,joy.marima@un.org,2024-01-29 12:09:52.536,NULL,2024-11-12 00:00:00,71429183,17,,False,True
+586,True,53,2,susan.mugo@un.org,Susan,Mugo,1234,C@258cee90,254717347275,susan.mugo@un.org,2024-01-29 12:49:02.845,NULL,2024-10-31 00:00:00,71353733,13,,False,True
+587,True,53,2,martha.ngethe@wfp.org,Martha,Ngethe,1234,C@2e477a6,254728837717,martha.ngethe@wfp.org,2024-01-29 12:59:03.804,NULL,2024-03-31 00:00:00,8863329,31,,False,True
+588,True,53,2,Moses.kiage@un.org,Moses,Kiage,1234,C@3745c64d,254722115663,Moses.kiage@un.org,2024-01-29 13:00:15.456,NULL,2025-01-27 00:00:00,014427,2,,False,True
+589,True,98,2,angaine@unhcr.org,Jane,Angaine,1234,C@413d9a0a,254727531130,angaine@unhcr.org,2024-01-29 13:06:16.312,NULL,2024-12-31 00:00:00,743156,12,,False,True
+590,True,98,2,jefferson.otaba@wfp.org,Jefferson,Otaba,1234,C@46643bb3,254738790310,jefferson.otaba@wfp.org,2024-01-29 13:11:38.305,NULL,2024-09-30 00:00:00,8865350,29,NULL,False,True
+591,True,98,2,wkirui@unicef.org,Wendy ,Chelangat ,1234,C@29796537,254722266502,wenchelangat@gmail.com,2024-01-29 13:15:57.458,NULL,2024-07-06 00:00:00,72008429  ,18,NULL,False,True
+592,True,53,2,janice.nduati@un.org,Janice,Nduati,1234,C@37c1188f,254719867907,janice.nduati@un.org,2024-01-29 13:29:50.47,NULL,2031-12-31 00:00:00,546923,38,,False,True
+593,True,53,2,eunice.kingori@un.org,Eunice,King'ori,1234,C@7e376898,254720926793,eunice.kingori@un.org,2024-01-29 13:34:00.339,NULL,2024-08-13 00:00:00,71420269,27,,False,True
+594,True,12,2,mary.mudogo@wfp.org,Mary,Mudogo,1234,C@35dd1791,254720929134,mary.mudogo@wfp.org,2024-01-29 13:34:27.187,NULL,2024-06-30 00:00:00,8810830,31,,False,True
+595,True,12,2,vanicemachogu@un.org,Vanice,Machogu,1234,C@4e16c770,254713254993,vanicemachogu@un.org,2024-01-29 13:35:56.726,NULL,2024-07-19 00:00:00,10114133,13,,False,True
+596,True,12,2,anne.omollo@un.org,Anne,Omollo,1234,C@681f29d5,254721166715,anne.omollo@un.org,2024-01-29 13:38:28.815,NULL,2024-09-30 00:00:00,10240755,13,,False,True
+597,True,12,2,olewe@un.org,Joyce,Olewe,1234,C@8ba4c2a,254722152969,olewe@un.org,2024-01-29 13:39:24.793,NULL,2024-09-08 00:00:00,377323,26,,False,True
+598,True,935,2,stella.chepkoech@wfp.org,Stella.,Chepkoech,1234,C@36b013be,254721465289,stella.chepkoech@wfp.org,2024-01-29 13:41:05.312,NULL,2024-08-14 00:00:00,8862633,30,,False,True
+599,True,12,2,sheila.koech@un.org,Sheila,Koech,1234,C@1c8ff76a,254705036874,sheila.koech@un.org,2024-01-29 13:41:09.141,NULL,2025-01-01 00:00:00,71349229,13,,False,True
+600,True,935,2,faith.mueni@wfp.org,faith,mueni,1234,C@4ac7ae55,254720828018,faith.mueni@wfp.org,2024-01-29 13:42:41.618,NULL,2024-06-30 00:00:00,8810016,30,,False,True
+601,False,12,2,faith.nyamaiwfp.org,Faith,Nyamai,1234,C@c7c110,254722471917,faith.nyamaiwfp.org,2024-01-29 13:44:53.928,NULL,2024-12-31 00:00:00,8826188,29,,False,True
+602,True,12,2,kevin.ochieng@unv.org,Kevin,Ochieng,1234,C@a064c27,254723292452,kevin.ochieng@unv.org,2024-01-29 13:45:21.456,NULL,2025-01-31 00:00:00,71000906,10,NULL,False,False
+603,True,12,2,enyausi@unicef.org,Esther,Nyausi,1234,C@585504a8,254702939037,enyausi@unicef.org,2024-01-29 13:45:34.298,NULL,2024-12-31 00:00:00,75652,19,,False,True
+604,True,12,2,evans.odongo@un.org,Evans,Odongo,1234,C@257cd2ad,254721431121,evans.odongo@un.org,2024-01-29 13:46:14.439,NULL,2024-07-01 00:00:00,7143160,13,,False,True
+605,True,409,2,Regina.kyalo@wfp.org,Regina,Kyalo,1234,C@2a9fce3d,254722792475,Regina.kyalo@wfp.org,2024-01-29 13:47:41.082,NULL,2024-04-30 00:00:00,8814927,29,,False,True
+606,True,98,2,Jedidah.njagi@un.org,Jedidah,Njagi,1234,C@233affba,254709025230,Jedidah.njagi@un.org,2024-01-29 13:47:45.966,NULL,2024-09-03 00:00:00,929384,2,,False,True
+607,True,409,2,bernard.nyatuga@wfp.org,Bernard,Nyatuga,1234,C@121d83b6,254727106120,bernard.nyatuga@wfp.org,2024-01-29 13:47:57.785,NULL,2025-01-31 00:00:00,8809725,29,,False,True
+608,True,12,2,kibubi@unfpa.org,Kevin,kibubi,1234,C@dd1102,254720672038,kibubi@unfpa.org,2024-01-29 13:48:02.684,NULL,2024-12-31 00:00:00,556966,16,,False,True
+609,True,12,2,nathan.majwa@un.org,Nathan,Majwa,1234,C@2c0e82c4,254711864816,nathan.majwa@un.org,2024-01-29 13:48:10.587,NULL,2024-06-30 00:00:00,91623,13,,False,True
+610,True,12,2,patrick.mwololo@un.org,Patrick,Mwololo,1234,C@113c5fe4,254702116164,patrick.mwololo@un.org,2024-01-29 13:49:14.848,NULL,2026-02-26 00:00:00,945740,2,NULL,False,True
+611,True,12,2,vanice.machogu@un.org,vanice,machogu,1234,C@4e115ba6,254713254993,vanice.machogu@un.org,2024-01-29 13:49:30.701,NULL,2024-07-19 00:00:00,N000097504,13,NULL,False,True
+612,True,12,2,onyango1@un.org,Linda,Onyango,1234,C@798bb2f,254725539155,onyango1@un.org,2024-01-29 13:52:19.749,NULL,2024-10-01 00:00:00,63961,23,,False,True
+613,True,935,2,michael.lagatt@un.org,Michael,Lagatt,1234,C@1b05624e,254728403223,michael.lagatt@wfp.org,2024-01-29 13:55:50.774,NULL,2024-06-20 00:00:00,08861996,2,NULL,False,True
+614,True,12,2,peninnahm@unops.org,Peninnah Kasiva,Muatha,1234,C@3da7ef7f,254714829787,peninnahm@unops.org,2024-01-29 14:03:09.043,NULL,2024-01-29 15:17:00,93349,25,,False,True
+615,True,409,2,aisha.maulid@wfp.org,Aisha,Maulid,1234,C@644cc465,0722718053,aisha.maulid@wfp.org,2024-01-29 14:31:04.687,NULL,2025-12-31 00:00:00,8809795,29,,False,True
+617,True,12,2,tirus.wainaina@un.org,Tirus,Wainaina,1234,C@cff3fec,254722829962,tirus.wainaina@un.org,2024-01-29 16:13:07.093,NULL,2024-12-31 00:00:00,100200,38,,False,True
+618,True,12,2,arnold.ambundo@undp.org,Arnold,Ambundo,1234,C@277fbd29,0723887201,arnold.ambundo@undp.org,2024-01-29 18:38:57.996,NULL,2024-10-29 00:00:00,71421678,10,NULL,False,True
+619,True,12,2,mondijo@unicef.org,Monica,Ondijo,1234,MopYtQ2n,254707712357,mondijo@unicef.org,2024-01-30 03:48:49.627,NULL,2035-01-12 00:00:00,925957,18,,False,True
+620,False,12,2,marindijm@gmail.com,joseph,marindi,1234,C@438dc38b,254728984349,marindijm@gmail.com,2024-01-30 04:06:20.484,NULL,2024-06-30 00:00:00,304173,32,,False,True
+621,True,12,2,Cngoto@unicef.org,Constance,Ngoto,1234,C@b2c761c,254715676944,Cngoto@unicef.org,2024-01-30 04:11:45.063,NULL,2025-01-31 00:00:00,1058376,20,NULL,False,True
+622,True,12,2,Tana.musyimi@un.org,Tana,Musyimi,1234,C@66165668,254722302499,Tana.musyimi@un.org,2024-01-30 04:15:40.259,NULL,2024-12-02 00:00:00,811801,13,,False,True
+623,True,12,2,james.ouka@un.org,James,Ouka,1234,C@7beff6f3,254721146926,james.ouka@un.org,2024-01-30 04:22:22.861,NULL,2025-12-31 00:00:00,741304,36,NULL,True,True
+624,True,12,2,kimberly.adhiamboasawo@un.org,Kimberly,Asawo,1234,C@28777280,254710968459,kimberly.adhiamboasawo@un.org,2024-01-30 05:14:49.344,NULL,2024-05-03 00:00:00,N000092710,13,NULL,False,True
+625,True,12,2,sf.adongo@unesco.org,Sylvia,Adongo,1234,C@73c27ab4,254704565242,sf.adongo@unesco.org,2024-01-30 05:25:22.965,NULL,2024-12-31 00:00:00,10157641,14,,False,True
+626,True,12,2,valentina.ricca@un.org,Valentina,Ricca,1234,C@ff7be8d,0715784029,valentina.ricca@un.org,2024-01-30 06:41:10.095,NULL,2025-03-21 00:00:00,71407494,13,NULL,False,True
+627,True,409,2,peter.karuri@wfp.org,Peter,Karuri,1234,C@63c5f0a7,254707724830,peter.karuri@wfp.org,2024-01-30 07:15:25.829,NULL,2024-01-31 00:00:00,8809822,29,,False,True
+628,True,409,2,mary.malit@wfp.org,Mary,Malit,1234,C@79034d48,254721365119,mary.malit@wfp.org,2024-01-30 07:17:38.214,NULL,2024-04-30 00:00:00,8809787,29,,False,True
+629,True,409,2,Vivianne.odongo@wfp.org,Vivianne,Odongo,1234,C@772fbd20,0726713974,Vivianne.odongo@wfp.org,2024-01-30 07:37:51.248,NULL,2024-12-31 00:00:00,08839151,29,,False,True
+630,True,12,2,obiero@un.org,dennis,obiero,1234,C@1bcfcd5e,0722821721,obiero@un.org,2024-01-30 08:30:57.665,NULL,2028-09-30 00:00:00,393590,2,,False,True
+631,True,12,2,mark.kogi@un.org,Mark,Kogi,1234,C@2edee635,0720623001,mark.kogi@un.org,2024-01-30 09:47:39.557,NULL,2024-02-21 00:00:00,71338848,27,,False,True
+633,True,12,2,kassenya@un.org,Barnabas,Kassenya,1234,C@61d5cd3c,254701971617,kassenya@un.org,2024-01-30 10:08:11.059,NULL,2024-12-31 00:00:00,314317,36,,True,True
+634,True,98,2,Jillian.cungu@un.org,Jillian,Cungu,1234,C@44321b44,254728975730,Jillian.cungu@un.org,2024-01-30 10:15:42.881,NULL,2024-12-31 00:00:00,734129,13,,False,True
+635,True,12,2,carolyne.kilel@un.org,Carolyne,Cherono,1234,C@664479f1,254722267997,carolyne.kilel@un.org,2024-01-30 10:27:49.261,NULL,2028-12-31 00:00:00,10010973,13,,False,True
+636,True,12,2,dickson.malala@un.org,Dickson ,Malal,1234,C@39a609b3,0722613069,dickson.malala@un.org,2024-01-30 10:29:08.502,NULL,2027-12-31 00:00:00,303179,13,,False,True
+638,True,12,2,pauline.odhiambo@undp.org,Pauline,Odhiambo,1234,C@3942608d,254723991940,pauline.odhiambo@undp.org,2024-01-30 10:41:48.17,NULL,2024-12-31 00:00:00,531211,11,,False,True
+641,True,12,2,lumunge@un.org,PHENIHAS,LUMUNGE,1234,C@a490b7c,254722363786,lumunge@un.org,2024-01-30 11:07:01.23,NULL,2034-04-30 00:00:00,842586,36,,True,True
+643,True,749,2,mweman@who.int,Nancy,Mwema,1234,C@1cdbcfea,254721404673,mweman@who.int,2024-01-30 11:15:06.677,NULL,2027-11-30 00:00:00,074941,32,NULL,False,True
+644,True,98,2,stanley.alwodi@unv.org,Stanley,Alwodi,1234,C@588bb0ef,0713478886,stanley.alwodi@unv.org,2024-01-30 11:16:11.478,NULL,2025-01-12 00:00:00,N000083393,10,NULL,False,True
+645,True,12,2,James.mbago@un.org,James,Mbago,1234,C@10df46ab,254706969045,James.mbago@un.org,2024-01-30 11:16:12.536,NULL,2024-01-30 14:15:00,30367,2,,False,True
+646,True,98,2,brian.mbanga@un.org,Brian,Mbanga,1234,Bongolicious1!,0704315891,brian.mbanga@un.org,2024-01-30 11:17:25.108,NULL,2024-05-22 00:00:00,71412729,27,,False,True
+647,True,98,2,raphael.kioko@undp.org,Raphael,Kioko,1234,C@6f92906f,254722267383,raphael.kioko@undp.org,2024-01-30 11:20:21.789,NULL,2024-12-31 00:00:00,175948,11,,False,True
+648,True,98,2,aodiyo@unicef.org,Abishagi,Odiyo,1234,C@657bc024,254721167836,aodiyo@unicef.org,2024-01-30 11:21:57.562,NULL,2028-12-31 00:00:00,72002307,19,,False,True
+649,True,98,2,gerald.mgoa@un.org,Gerald,MGOA,1234,C@1605edc2,254706855645,gerald.mgoa@un.org,2024-01-30 11:22:42.282,NULL,2025-10-31 00:00:00,585076,36,,True,True
+650,True,98,2,james.mbago@un.org,james,mbago,1234,C@4c4337db,254706969045,james.mbago@un.org,2024-01-30 11:23:00.954,NULL,2025-12-31 00:00:00,30367,36,,True,True
+651,True,409,2,mercy.ouko@wfp.org,Mercy,Ouko,1234,C@668eebcc,254722789362,mercy.ouko@wfp.org,2024-01-30 11:39:15.813,NULL,2024-08-01 00:00:00,8867119,29,,False,True
+652,True,98,2,Bencliff.mailuh@un.org,Bencliff,Mailuh,1234,C@7c18e2d,254722969119,Bencliff.mailuh@un.org,2024-01-30 11:48:24.994,NULL,2034-02-28 00:00:00,726439,2,,False,True
+653,True,98,2,mutua1@un.org,Anthony,mutua,1234,C@19d56bb,254722587719,mutua1@un.org,2024-01-30 11:51:36.487,NULL,2024-12-18 00:00:00,439766,26,NULL,False,False
+655,True,12,2,ododa@un.org,Martin,Ododa,1234,C@7a086b08,254722754483,ododa@un.org,2024-01-30 12:00:27.055,NULL,2025-01-29 00:00:00,1008667,26,,False,True
+656,True,12,2,jane.nnamdi@un.org,Jane,Nnamdi,1234,Waithira1961!,254720291520,jane.nnamdi@un.org,2024-01-30 12:01:12.403,NULL,2026-09-14 00:00:00,542188,13,,False,True
+657,True,12,2,cyrus.kamau@un.org,Cyrus,Kamau,1234,C@6a23d223,254720253730,cyrus.kamau@un.org,2024-01-30 12:24:20.872,NULL,2024-12-31 00:00:00,338703,36,,True,True
+658,True,12,2,kaneiya@un.org,Grece,Kaneiya,1234,C@699bfba5,0115525449,kaneiya@un.org,2024-01-30 12:34:01.703,NULL,2028-07-31 00:00:00,201814,13,,False,True
+660,True,409,2,ferdinand.wanyonyi@wfp.org,Ferdinand,Wanyonyi,1234,C@4106c09a,254722622766,ferdinand.wanyonyi@wfp.org,2024-01-30 12:50:05.981,NULL,2024-12-31 00:00:00,8809951,29,,False,True
+661,True,323,2,mary.njuguna1@un.org,Mary,Njuguna,1234,C@c551b28,254725282524,mary.njuguna1@un.org,2024-01-30 12:56:05.016,NULL,2025-01-24 00:00:00,71418457,24,,False,True
+662,True,12,2,clinton.awii@unwomen.org,Awii,Clinton,1234,CAwii@123,0746957623,clinton.awii@unwomen.org,2024-01-30 12:56:40.705,NULL,2024-02-09 00:00:00,203113,7,,False,True
+663,True,12,2,Loise.Kuria@un.org,Loise,Kuria,1234,C@52f53231,0706712568,Loise.Kuria@un.org,2024-01-30 12:56:47.836,NULL,2024-12-24 00:00:00,N000107192,13,NULL,False,True
+664,True,12,2,david.chirchir@un.org,DAVID,CHIRCHIR,1234,C@7732f1df,254721354581,david.chirchir@un.org,2024-01-30 13:06:32.955,NULL,2024-05-24 00:00:00,71412611,13,,False,True
+665,True,12,2,peter.musau@un.org,Peter,Musau,1234,Peta2326@1981,254702248620,peter.musau@un.org,2024-01-30 13:16:02.703,NULL,2024-07-25 00:00:00,10199419,2,NULL,False,True
+666,True,12,2,ckakuu@unicef.org,Christine,Kakuu,1234,C@5da16f93,254726143454,ckakuu@unicef.org,2024-01-30 13:33:08.145,NULL,2025-03-07 00:00:00,71346972,18,NULL,False,False
+667,True,12,2,kchangirwa@unicef.org,Kennedy,Changirwa,1234,C@4e2c5b36,254711520460,kchangirwa@unicef.org,2024-01-30 13:37:26.018,NULL,2027-01-31 00:00:00,880588,19,,False,True
+668,True,12,2,muthithi@unhcr.org,Godfrey,Muthith,1234,C@19c32a09,254720277651,muthithi@unhcr.org,2024-01-30 13:38:08.483,NULL,2027-12-31 00:00:00,667106,12,,False,True
+669,True,12,2,fngunjir@imo.org,Faith,Ngunjiri,1234,C@28a3864e,254721725817,fngunjir@imo.org,2024-01-30 13:39:51.28,NULL,2025-02-27 00:00:00,1991080190,4,,False,True
+670,True,935,2,fidelis.gitau@wfp.org,fidelis,gitau,1234,C@101e83bc,254723248427,fidelis.gitau@wfp.org,2024-01-30 13:41:00.829,NULL,2024-11-05 00:00:00,8868156,30,,False,True
+671,True,12,2,Ochiengt@unhcr.org,Tom,MBOYA,1234,C@64d5c6a,254722849678,Ochiengt@unhcr.org,2024-01-30 13:41:32.234,NULL,2025-06-30 00:00:00,164724,12,,False,True
+672,True,12,2,Richard.mugo@un.org,richard,mugo,1234,C@190b3d9a,254722750665,Richard.mugo@un.org,2024-01-30 13:42:45.134,NULL,2024-11-27 00:00:00,711778,13,,False,True
+673,True,935,2,walter.onyango@wfp.org,Walter,Onyango,1234,C@5984e2e9,254712835664,walter.onyango@wfp.org,2024-01-30 13:42:54.016,NULL,2024-08-14 00:00:00,8866025,30,,False,True
+674,True,409,2,berryl.lumumba@wfp.org,Berryl,Lumumba,1234,C@3f128f69,254715729642,berryl.lumumba@wfp.org,2024-01-30 13:43:24.745,NULL,2025-02-15 00:00:00,8851423,29,,False,True
+675,True,935,2,nicole.onunda@wfp.org,Nicole,Onunda,1234,C@5eb4ed15,254714371385,nicole.onunda@wfp.org,2024-01-30 13:43:51.121,NULL,2024-03-16 00:00:00,8865873,30,,False,True
+676,True,12,2,evelyne.okatch@unwomen.org,Evelyne,Okatch,1234,C@6351f1b9,254702976528,evelyne.okatch@unwomen.org,2024-01-30 13:45:21.134,NULL,2024-01-31 00:00:00,N0000999666,8,NULL,False,True
+677,False,12,2,kelvin.mmary@un.org,Kelvin,Mmary,1234,C@79631a5a,254703385026,kelvin.mmary@un.org,2024-01-30 13:45:23.223,NULL,2024-04-19 00:00:00,207999,24,,False,True
+678,True,409,2,vivian.opondoh@wfp.org,Vivian,Opondoh,1234,C@3a50cabc,254758271669,vivian.opondoh@wfp.org,2024-01-30 13:45:46.834,NULL,2024-10-31 00:00:00,8868125,29,,False,True
+679,True,409,2,priscilla.gikonyo@wfp.org,priscilla,gikonyo,1234,C@56a3f6be,254720322946,priscilla.Gikonyo2@gmail.com,2024-01-30 13:46:56.494,NULL,2024-12-31 00:00:00,8809785,29,NULL,False,True
+680,True,935,2,edna.gicovi@wfp.org,Edna,Gicovi,1234,C@1c8b3c8c,254725716768,edna.gicovi@wfp.org,2024-01-30 13:47:31.15,NULL,2024-07-31 00:00:00,8862457,30,,False,True
+681,False,12,2,koskebc@gmail.com,Beatrice,Koske,1234,C@30db695c,254706006568,koskebc@gmail.com,2024-01-30 13:51:54.377,NULL,2024-04-01 00:00:00,10277132,2,,False,True
+682,True,12,2,kevin.munene.thara@unv.org,KEVIN,THARA,1234,C@697423f0,254702669357,kevin.munene.thara@unv.org,2024-01-30 13:54:13.001,NULL,2024-01-31 00:00:00,N000105321,10,NULL,False,True
+683,True,935,2,ruth.ngunyi@wfp.org,Ruth,Ngunyi,1234,C@36a62876,254110836046,ruth.ngunyi@wfp.org,2024-01-30 13:54:42.348,NULL,2024-02-16 00:00:00,08862244,30,,False,True
+684,True,12,2,o.oreta@ifad.org,Olivia ,Oreta,1234,#Shinning24,0723748951,o.oreta@ifad.org,2024-01-30 13:55:42.195,NULL,2025-08-21 00:00:00,73832,3,,False,True
+685,True,409,2,prisca.owato@wfp.org,Prisca,Owato,1234,C@22cc6a0,254721284462,prisca.owato@wfp.org,2024-01-30 13:58:30.573,NULL,2024-04-30 00:00:00,8834067,29,,False,True
+686,True,12,2,a.oundo@ifad.org,Agnes,Oundo,1234,C@2f29565b,0727882932,a.oundo@ifad.org,2024-01-30 13:59:43.832,NULL,2025-10-07 00:00:00,73984,3,,False,True
+687,True,12,2,Donald.magoba@wfp.org,Donald,Magoba,1234,C@4eccb85f,0722806081,Donald.magoba@wfp.org,2024-01-30 14:38:41.878,NULL,2024-12-31 00:00:00,8825508,31,,False,True
+688,True,12,2,edwin.odhiambo@unv.org,Edwin,Odhiambo,1234,C@2fed8835,254718405778,edwin.odhiambo@unv.org,2024-01-30 14:45:14.772,NULL,NULL,933213,10,NULL,False,True
+689,True,12,2,jean.mbavu@un.org,Jean,MBAVU,1234,Coviable25262203,0722958857,jean.mbavu@un.org,2024-01-30 16:26:57.449,NULL,2026-06-13 00:00:00,10141706,2,,False,True
+690,True,12,2,lndegwa@icao.int,Lilian,Ndegwa,1234,C@53473afd,254716616687,lndegwa@icao.int,2024-01-30 16:58:27.158,NULL,2028-12-31 00:00:00,44608,1,,False,True
+691,True,12,2,kim.achieng@un.org,Kim,Achieng,1234,*Kisumu321A!,0748606375,kim.achieng@un.org,2024-01-30 18:18:58.965,NULL,2046-03-31 00:00:00,188726,6,,False,True
+692,True,12,2,e.karanja@unesco.org,Elizabeth,Karanja,1234,C@523dcacf,254721333568,e.karanja@unesco.org,2024-01-30 18:32:56.392,NULL,2024-07-31 00:00:00,10110083,14,,False,True
+693,True,409,2,peter.ngure@wfp.org,Peter,Ngure,1234,C@1297671d,254707722266,peter.ngure@wfp.org,2024-01-31 02:52:32.689,NULL,2024-04-30 00:00:00,8809716,29,,False,True
+694,True,12,2,f.onyango@ifad.org,Flavia,Onyango,1234,Blessings@1982,722387194,f.onyango@ifad.org,2024-01-31 03:39:08.693,NULL,2024-10-30 00:00:00,853646,3,,False,True
+695,True,12,2,mnjau@unicef.org,Mercy,Njau,1234,C@6a963712,254715629613,mnjau@unicef.org,2024-01-31 03:39:38.486,NULL,2025-12-31 00:00:00,829620,18,,False,True
+696,True,409,2,doreen.kituyi@wfp.org,Doreen ,Kituyi ,1234,C@7a8efa36,0722793288,doreen.kituyi@wfp.org,2024-01-31 03:45:58.534,NULL,2024-04-30 00:00:00,8845683 ,29,,False,True
+697,True,12,2,makomere@un.org,Alex,Makomere,1234,C@43ac989a,254720804156,makomere@un.org,2024-01-31 03:59:35.538,NULL,2032-10-20 00:00:00,840603,2,,False,True
+698,True,12,2,sophie.kariuki@un.org,Sophie,Kariuki,1234,C@41c3a7f4,0722242567,sophie.kariuki@un.org,2024-01-31 05:05:12.218,NULL,2025-01-14 00:00:00,433114,13,,False,True
+699,True,12,2,caroline.nelima@un.org,Caroline,Nelima,1234,C@759995c0,0729493232,caroline.nelima@un.org,2024-01-31 05:38:39.887,NULL,2026-01-31 00:00:00,929895,13,,False,True
+700,True,12,2,lynda.okoda@wfp.org,Lynda,Okoda⁩,1234,C@745a13f7,254721790497,lynda.okoda@wfp.org,2024-01-31 05:48:24.236,NULL,2024-06-10 00:00:00,8828911,31,,False,True
+701,True,409,2,maureen.waithira@wfp.org,Maureen,Waithira,1234,Bambi22.sherah,254705221122,maureen.waithira@wfp.org,2024-01-31 05:58:24.259,NULL,2024-04-06 00:00:00,8867180,29,,False,True
+702,True,935,2,beth.njoroge@wfp.org,Beth,Njoroge,1234,2024is4Sheeqowh,0711580901,beth.njoroge@wfp.org,2024-01-31 06:07:41.803,NULL,2024-08-01 00:00:00,8867471,30,,False,False
+703,True,12,2,skasura@unicef.org,Shanice,Kaasura,1234,Namunyak@0311,254706639022,skasura@unicef.org,2024-01-31 06:16:31.312,NULL,2024-04-10 00:00:00,71145441,18,,False,True
+704,True,409,2,patricia.ngahu@wfp.org,Patricia,Ngahu,1234,C@ef7f671,254722218440,patricia.ngahu@wfp.org,2024-01-31 06:26:32.038,NULL,2024-12-31 00:00:00,8824608,29,,False,True
+705,True,12,2,wmercy@hotmail.com,MERCY,WANJIKU,1234,C@3425d32e,254724296435,wmercy@hotmail.com,2024-01-31 06:38:41.514,NULL,2028-12-31 00:00:00,202154,12,,False,True
+706,True,12,2,hodero@unicef.org,Hillary,Odero,1234,C@51863a7e,254719420218,hodero@unicef.org,2024-01-31 06:42:40.719,NULL,2024-12-31 00:00:00,577470,19,,False,True
+707,True,12,2,wanjiku@unhcr.org,MERCY,WANJIKU,1234,C@7ed6c903,254724296435,wanjiku@unhcr.org,2024-01-31 06:47:28.665,NULL,2028-12-31 00:00:00,202154,12,,False,True
+708,True,12,2,ootieno@unicef.org,Olivia,Otieno,1234,C@4298c9a0,254714193093,ootieno@unicef.org,2024-01-31 06:58:52.88,NULL,2024-06-30 00:00:00,185639,18,,False,True
+710,True,409,2,eunice.kimbwarata@wfp.org,Eunice,KIMBWARATA,1234,1996ek,254707722205,eunice.kimbwarata@wfp.org,2024-01-31 07:33:39.887,NULL,2024-09-30 00:00:00,8818497,29,,False,True
+711,True,12,2,zakaria.musumba@un.org,zakaria,musumba,1234,C@15206e6b,254721859876,zakaria.musumba@un.org,2024-01-31 07:37:28.637,NULL,2024-09-14 00:00:00,10033940,36,,True,True
+712,True,12,2,wako.muloki@un.org,wako,muloki,1234,C@57412f63,254706190993,wako.muloki@un.org,2024-01-31 07:49:26.008,NULL,2025-10-31 00:00:00,171823,36,,True,True
+713,True,12,2,robinson.nthamburi@un.org,Robinson ,Nthamburi ,1234,C@2caaf315,0724109965,robinson.nthamburi@un.org,2024-01-31 07:51:49.106,NULL,2024-10-07 00:00:00,10270284,36,,True,True
+714,True,12,2,faith.kibet@un.org,faith,kibet,1234,C@549a27a7,254722660731,faith.kibet@un.org,2024-01-31 07:54:15.152,NULL,2026-02-19 00:00:00,745673,36,,True,True
+715,True,12,2,abigail.kamau@un.org,Abigail,Kamau,1234,C@21b4592c,727696207,abigail.kamau@un.org,2024-01-31 07:55:31.292,NULL,2024-10-15 00:00:00,714226775,13,NULL,False,True
+716,True,12,2,cmusau@unicef.org,Clinton,Musau,1234,C@50fef74e,254706558228,cmusau@unicef.org,2024-01-31 07:56:48.67,NULL,2024-11-05 00:00:00,71427434,18,,False,True
+717,True,12,2,lusekelo.mwambeta@un.org,GEORGE ,MWAMBETA ,1234,C@760c503b,254714240105,lusekelo.mwambeta@un.org,2024-01-31 08:02:43.055,NULL,2025-12-10 00:00:00,10079333,36,,True,True
+718,True,409,2,unice.musau@wfp.org,unice,musau,1234,C@b266257,254704102975,unice.musau@wfp.org,2024-01-31 08:25:19.24,NULL,2024-11-28 00:00:00,8864213,29,,False,True
+719,True,12,2,degi@unhcr.org,Rose,Degi,1234,C@2e052719,254721938811,degi@unhcr.org,2024-01-31 08:29:09.061,NULL,2027-12-31 00:00:00,156083,12,,False,True
+720,True,12,2,limaina@unicef.org,Lisa,Maina,1234,C@713238b1,254725516504,limaina@unicef.org,2024-01-31 08:29:54.626,NULL,2025-01-01 00:00:00,72000061,18,,False,True
+721,True,409,2,richard.weke@wfp.org,Richard,Weke,1234,C@2c4e6fff,254728381585,richard.weke@wfp.org,2024-01-31 08:32:30.492,NULL,2024-06-30 00:00:00,8828945,29,NULL,False,True
+722,True,12,2,Brian.malenya@un.org,brian,malenya,1234,C@c8e9773,254722998622,Brian.malenya@un.org,2024-01-31 08:33:09.942,NULL,2024-02-01 00:00:00,415590,2,,False,True
+723,True,12,2,mchemonges@unicef.org,Moses,Chepoton,1234,106537@Mc,254114336620,mchemonges@unicef.org,2024-01-31 08:33:27.663,NULL,2025-01-14 00:00:00,740795,19,,False,True
+724,True,12,2,sarah.chitaha@un.org,Sarah,Chitaha,1234,C@545a76cd,254704808061,sarah.chitaha@un.org,2024-01-31 08:33:55.411,NULL,2024-05-21 00:00:00,N000089112,13,NULL,False,True
+725,True,935,2,margaret.kinyanjui@wfp.org,Margaret,Kinyanjui,1234,C@69cb5f94,254722783516,margaret.kinyanjui@wfp.org,2024-01-31 08:34:13.267,NULL,2024-03-31 00:00:00,8809772,30,,False,True
+726,True,12,2,cnyagah@icao.int,Catherine,Nyagah,1234,C@64f88752,254722822557,cnyagah@icao.int,2024-01-31 08:35:15.191,NULL,2024-12-31 00:00:00,56345,1,,False,True
+727,True,12,2,stephen.gichuhi@un.org,stephen,gichuhi,1234,C@6733fc8f,254722200029,stephen.gichuhi@un.org,2024-01-31 09:14:53.828,NULL,2025-12-31 00:00:00,887871,2,,False,True
+728,True,12,2,patrick.kitao@un.org,Patrick ,Kitao,1234,C@5096150b,254722870662,patrick.kitao@un.org,2024-01-31 09:37:56.331,NULL,2026-12-31 00:00:00,0848897,2,,False,True
+729,True,323,2,denning.muchelule@un.org,Denning,Muchelule,1234,C@65891a37,0759317040,denning.muchelule@un.org,2024-01-31 09:39:59.752,NULL,2024-04-05 00:00:00,207650,24,,False,True
+730,True,12,2,sylvia.kyengo1@un.org,Sylvia,Kyengo,1234,Ilovec@ts2022,0725003131,sylvia.kyengo1@un.org,2024-01-31 09:50:17.431,NULL,2026-04-02 00:00:00,10219578,13,,False,True
+731,True,12,2,peter.mundia@un.org,Peter,Mundia,1234,0711416479DaD!,254714631288,peter.mundia@un.org,2024-01-31 09:58:00.319,NULL,2024-05-19 00:00:00,10278253,33,NULL,False,False
+732,True,12,2,victoria.munyao@un.org,Victoria,Munyao,1234,C@381748dd,254720360005,victoria.munyao@un.org,2024-01-31 10:06:25.099,NULL,2026-09-05 00:00:00,490588,36,NULL,True,True
+733,True,12,2,consolata.mwangombe@unwomen.org,consolata,meangombe,1234,C@2331b18,254727277857,consolata.mwangombe@unwomen.org,2024-01-31 10:15:37.159,NULL,2024-12-28 00:00:00,N000098572,8,NULL,False,True
+734,True,98,2,elizabeth.obanda@unwomen.org,elizabeth,obanda,1234,C@911d743,254722464365,elizabeth.obanda@unwomen.org,2024-01-31 10:23:07.175,NULL,2025-01-25 00:00:00,71338751,8,,False,True
+735,True,12,2,thomas.ogola@un.org,Thomas,Ogola,1234,C@7f61ad78,254722863552,thomas.ogola@un.org,2024-01-31 10:33:15.793,NULL,2024-02-11 00:00:00,10198500,13,,False,True
+736,True,12,2,dennis.murianki@unwomen.org,Dennis,Murianki,1234,C@52ac1265,254727136658,dennis.murianki@unwomen.org,2024-01-31 10:45:25.33,NULL,2024-05-15 00:00:00,207975,7,,False,True
+737,True,12,2,bethuel.tonui@un.org,bethuel,tonui,1234,Artet2015!,254742076002,bethuel.tonui@un.org,2024-01-31 11:04:24.662,NULL,2024-07-30 00:00:00,10258444,13,,False,True
+738,True,12,2,enoch.kipkoech@un.org,Enoch,Kipkoech,1234,C@7aca6683,254796198908,enoch.kipkoech@un.org,2024-01-31 11:08:19.203,NULL,2024-02-01 00:00:00,10256608,36,,True,True
+739,True,12,2,mohamed85@un.org,Adan,Mohamed,1234,C@2b6be99c,254722221439,mohamed85@un.org,2024-01-31 11:19:55.006,NULL,2024-02-01 00:00:00,415296,36,,True,True
+740,True,409,2,alice.kamau@wfp.org,Alice,Kamau,1234,Awanjiru4,0795811185,alice.kamau@wfp.org,2024-01-31 11:25:50.496,NULL,2024-04-06 00:00:00,8867191,29,,False,True
+741,True,12,2,robert.rioba@un.org,Robert,Rioba,1234,C@51e6f3ff,254722875282,robert.rioba@un.org,2024-01-31 11:26:04.169,NULL,2028-12-31 00:00:00,951571,36,,True,True
+742,True,12,2,Clare.yegorobby@un.org,Robby Clare,Yego,1234,C@742019f1,254724813303,Clare.yegorobby@un.org,2024-01-31 11:32:16.172,NULL,2024-04-01 00:00:00,10172132,13,,False,True
+743,True,409,2,cynthia.kahiga@wfp.org,Cynthia,Kahiga,1234,C@383fbb2f,254707410754,cynthia.kahiga@wfp.org,2024-01-31 11:36:30.41,NULL,2024-04-06 00:00:00,8867181,29,,False,True
+744,True,12,2,hannah.kibira@wfp.org,Hannah,Kibira,1234,Twanjiru123#,0722607755,hannah.kibira@wfp.org,2024-01-31 12:06:50.564,NULL,2024-09-30 00:00:00,526932,31,,False,True
+745,True,12,2,james.kasura@undp.org,James,Kasura,1234,C@ec83c9a,254715580979,james.kasura@undp.org,2024-01-31 12:11:43.959,NULL,2024-12-31 00:00:00,N000087251,10,NULL,False,True
+747,True,12,2,meymuna.adan@un.org,Meymuna Mohamed,Adan,1234,C@40b32c74,254716072652,meymuna.adan@un.org,2024-01-31 12:43:51.863,NULL,2024-10-07 00:00:00,10270258,36,,True,True
+748,True,409,2,fred.obachi@wfp.org,fred,okoth,1234,C@6403417,254797333295,fred.obachi@wfp.org,2024-01-31 12:44:57.214,NULL,2024-04-06 00:00:00,8867177,29,,False,True
+749,False,98,2,shilakuv@who.int,Valentine,Juna,1234,C@1e312004,254728169884,shilakuv@who.int,2024-01-31 12:54:13.928,NULL,2025-02-08 00:00:00,302949,32,,False,True
+750,True,98,2,Polycarp.Ondieki@un.org,Polycarp,Ondieki,1234,C@52ab846f,254728879543,Polycarp.Ondieki@un.org,2024-01-31 13:32:58.427,NULL,2025-01-17 00:00:00,71433739,27,,False,True
+751,True,409,2,michelle.wanyang@wfp.org,Michelle ,Ochieng,1234,C@771321aa,0716604169,michelle.wanyang@wfp.org,2024-01-31 13:45:05.146,NULL,2024-04-06 00:00:00,8867192,29,,False,True
+752,True,935,2,ruth.ogone@wfp.org,Ruth,Ogone,1234,C@795afa70,0720455495,ruth.ogone@wfp.org,2024-01-31 13:46:20.496,NULL,2024-10-31 00:00:00,8863744,30,,False,True
+753,True,98,2,kisomben@who.int,Nancy,Kisombe,1234,C@4ab67d1e,254733943779,kisomben@who.int,2024-01-31 13:46:32.029,NULL,2024-06-30 00:00:00,Contractor,33,NULL,False,True
+754,True,98,2,s.momanyi@unesco.org,sheilla,Momanyi,1234,C@fd2b002,254701462622,s.momanyi@unesco.org,2024-01-31 13:47:14.663,NULL,2024-12-31 00:00:00,10157519,14,,False,True
+755,True,12,2,nyasaka.alex@yahoo.com,Alex,Nyasaka,1234,C@1f16a979,0729957032,nyasaka.alex@yahoo.com,2024-01-31 13:47:23.387,NULL,2024-07-31 00:00:00,10274591,2,,False,True
+756,True,98,2,collins.otieno@wfp.org,collins,otieno,1234,C@2776951,254727743895,collins.otieno@wfp.org,2024-01-31 13:56:00.142,NULL,2024-03-31 00:00:00,8838294,31,,False,True
+757,True,98,2,florence.bunei@un.org,Florence,Bunei,1234,C@662c995e,254722784998,florence.bunei@un.org,2024-01-31 14:53:14.051,NULL,2029-11-30 00:00:00,852138,17,,False,True
+758,True,98,2,Michael.otieno@un.org,michael,otieno,1234,C@4db6a6c2,254728608794,Michael.otieno@un.org,2024-01-31 15:08:13.85,NULL,2025-12-31 00:00:00,920907,2,,False,True
+759,True,12,2,mgatimu@unicef.org,Martha,Gatimu,1234,making2000,254722238093,mgatimu@unicef.org,2024-01-31 16:07:41.565,NULL,2025-02-28 00:00:00,0395745,19,,False,True
+760,True,12,2,rsimiyu@unicef.org,Robert,Simiyu,1234,C@30e769bd,254721994118,rsimiyu@unicef.org,2024-01-31 16:19:15.926,NULL,2025-02-28 00:00:00,72001607,19,NULL,False,True
+761,True,12,2,john.cheruiyot@un.org,john,cheruiyot,1234,C@57d342ef,254721353614,john.cheruiyot@un.org,2024-01-31 16:48:39.871,NULL,2024-02-01 00:00:00,743845,36,,True,True
+762,True,98,2,isaiah.wafula@un.org,Isaiah,Wafula,1234,C@28e62bc4,254707439719,isaiah.wafula@un.org,2024-01-31 18:47:01.995,NULL,2024-02-01 00:00:00,10270285,36,,True,True
+763,True,98,2,kezia.machuki@wfp.org,Kezia,Machuki,1234,C@59b65c4f,254726107907,kezia.machuki@wfp.org,2024-01-31 19:41:58.264,NULL,2024-04-16 00:00:00,8830867,31,NULL,False,False
+764,True,12,2,Grace.macharia@un.org,Grace,Macharia,1234,C@6a20c984,254722453472,Grace.macharia@un.org,2024-02-01 03:21:06.552,NULL,2027-12-31 00:00:00,352223,13,NULL,False,True
+765,True,12,2,george.nyawa@un.org,George,Nyawa,1234,C@27e12082,254720857433,george.nyawa@un.org,2024-02-01 03:29:29.059,NULL,2025-08-31 00:00:00,180644,36,,True,True
+766,True,12,2,mwashuma@un.org,Charles,Mwashuma,1234,C@141d817f,254721222989,mwashuma@un.org,2024-02-01 04:54:19.416,NULL,2027-02-16 00:00:00,836534,36,NULL,True,True
+767,True,12,2,vincent.nyakundi@un.org,Vincent,nyakundi,1234,C@3b1a9a09,254726215720,vincent.nyakundi@un.org,2024-02-01 05:18:01.958,NULL,2024-10-07 00:00:00,10270259,36,,True,True
+768,True,12,2,yustino.masangula@un.org,Yustino,Masangula,1234,C@546c3c95,254701971618,yustino.masangula@un.org,2024-02-01 06:49:32.699,NULL,2025-12-31 00:00:00,449449,2,,True,True
+769,True,935,2,walter.opiyo@wfp.org,Walter,Opiyo,1234,Joshua@123,254721209067,walter.opiyo@wfp.org,2024-02-01 07:50:53.671,NULL,2024-11-13 00:00:00,8863983,30,,False,True
+770,True,12,2,mitchell.kagwima@un.org,Mitchell,Kagwima,1234,qwerty987.,254708000404,mitchell.kagwima@un.org,2024-02-01 08:14:01.004,NULL,2024-02-27 00:00:00,10268542,33,,False,True
+771,True,12,2,mary.ngei@un.org,Mary,Ngei,1234,MmkMnn91!,0717290063,mary.ngei@un.org,2024-02-01 08:34:34.693,NULL,2024-06-12 00:00:00,N000103636,13,NULL,False,True
+772,True,12,2,sgovedi@unicef.org,Susan,Govedi,1234,C@18899ad4,254722827030,sgovedi@unicef.org,2024-02-01 08:39:36.423,NULL,2030-09-30 00:00:00,316826,19,,False,True
+774,True,53,2,collins.josiah@un.org,Collins,Josiah,1234,1244,254722344030,collins.josiah@un.org,2024-02-01 09:56:48.529,NULL,2024-12-27 00:00:00,155504,13,,False,True
+775,True,935,2,eddah.wangondu@wfp.org,Eddah,Wangondu,1234,Bus7777777!,0741245078,eddah.wangondu@wfp.org,2024-02-01 12:35:14.893,NULL,2024-12-31 00:00:00,8865924,30,,False,True
+776,True,12,2,natasha.adami@un.org,Natasha,Adami,1234,Munchen@80897,0729113271,natasha.adami@un.org,2024-02-01 12:39:10.037,NULL,2025-05-11 00:00:00,729197,13,NULL,False,True
+777,True,12,2,rnjagi@unicef.org,Rose,Njagi,1234,C@21a35016,254702314426,rnjagi@unicef.org,2024-02-01 13:32:32.817,NULL,2028-12-31 00:00:00,527283,19,NULL,False,False
+778,True,12,2,pauline.mage@wfp.org,Pauline ,Mage,1234,C@3208636a,254707724711,pauline.mage@wfp.org,2024-02-01 13:34:53.356,NULL,2024-07-31 00:00:00,8829606,31,NULL,False,True
+779,True,12,2,Margaret.mwangi@wfp.org,MARGARET,MWANGI,1234,C@1afe3d1d,254736800588,Margaret.mwangi@wfp.org,2024-02-01 13:36:43.035,NULL,2024-09-30 00:00:00,8810665,31,,False,True
+780,True,12,2,mary.mavisi@unv.org,Mary Opisa,Mavisu,1234,C@339c339,0722856573,mary.mavisi@unv.org,2024-02-01 13:37:44.462,NULL,2026-01-14 00:00:00,398313,10,,False,True
+781,True,12,2,mwalimo@unhcr.org,Elijah,Mwalimo,1234,C@7a5d4c92,254798487955,mwalimo@unhcr.org,2024-02-01 13:41:58.427,NULL,2025-02-14 00:00:00,311979,12,,False,True
+782,True,12,2,jeremiah.otieno@un.org,Jeremiah,Otieno,1234,C@1a953bcb,254713985010,jeremiah.otieno@un.org,2024-02-01 13:51:52.908,NULL,2024-08-31 00:00:00,N000104789,13,NULL,False,True
+783,True,98,2,samuel.kiiru@wfp.org,Samuel,Kiiru,1234,C@30a1cb43,254733770235,samuel.kiiru@wfp.org,2024-02-01 13:59:15.346,NULL,2024-09-30 00:00:00,8800486,31,,False,True
+784,True,98,2,hassan.shariff@un.org,Hassan,Shariff,1234,314314shaa,254702286750,hassan.shariff@un.org,2024-02-01 14:25:02.628,NULL,2024-02-01 17:24:00,10270287,36,,True,True
+785,True,98,2,enyamwembe@unicef.org,evans,nyamwembe,1234,C@44e86643,254720458466,enyamwembe@unicef.org,2024-02-01 14:38:46.773,NULL,2024-05-31 00:00:00,72005989,19,,False,True
+786,True,12,2,jane.kiiru@un.org,Jane,Kiiru,1234,827920,254782626417,jane.kiiru@un.org,2024-02-01 14:50:22.095,NULL,2024-12-31 00:00:00,10203757,23,NULL,False,True
+787,True,12,2,badi.mohamed@un.org,Badi,MOHAMED,1234,C@6074ee63,254724259750,badi.mohamed@un.org,2024-02-01 14:52:33.315,NULL,2025-12-31 00:00:00,20992,2,,False,True
+788,True,12,2,samwel.adawo@un.org,Samwel,Adawo,1234,C@32300028,254711522968,samwel.adawo@un.org,2024-02-01 15:02:06.836,NULL,2025-01-03 00:00:00,N000099474,13,,False,True
+789,True,12,2,george.karanja@un.org,George,Karanja,1234,C@42b989dd,254721125657,george.karanja@un.org,2024-02-01 17:06:44.673,NULL,2024-10-09 00:00:00,10270283,36,,True,True
+790,True,12,2,richard.ongech@un.org,Richard,Ongech,1234,C@20846f53,254721759512,richard.ongech@un.org,2024-02-02 05:39:32.193,NULL,2024-02-14 00:00:00,626659,36,,True,True
+791,True,12,2,peter.maina@un.org,Peter,Mwangi,1234,C@f85cbfe,254725916394,peter.maina@un.org,2024-02-02 06:29:37.499,NULL,2024-12-24 00:00:00,10087522,36,,True,True
+792,True,12,2,jackson.mukiri@undp.org,Jackson,mukiri,1234,Nyamachoma,254722425467,jackson.mukiri@undp.org,2024-02-02 06:54:15.694,NULL,2024-12-31 00:00:00,350729,10,,False,True
+793,True,98,2,liza.okuthe@un.org,Liza,Okuthe,1234,C@660ef40f,0717232395,liza.okuthe@un.org,2024-02-02 07:30:05.45,NULL,2024-03-17 00:00:00,71423692,17,,False,True
+794,True,98,2,sabina.wasike@unv.org,sabina,wasike,1234,C@5768cd42,254723606023,sabina.wasike@unv.org,2024-02-02 08:11:23.785,NULL,2025-07-31 00:00:00,71413770,10,,False,True
+795,True,98,2,rehema.kibet@un.org,Rehema,Kibet,1234,C@2707c831,254710485360,rehema.kibet@un.org,2024-02-02 08:19:12.456,NULL,2024-09-01 00:00:00,414001,36,,True,True
+797,True,409,2,philomenatabesor@gmail.com,philomena,wanyama,1234,C@26f7af04,254722619652,philomenatabesor@gmail.com,2024-02-02 08:27:07.617,NULL,2024-09-30 00:00:00,8809697,29,,False,True
+798,True,409,2,linda.kyalo@wfp.org,Linda,Kyalo,1234,C@66195191,0717184704,linda.kyalo@wfp.org,2024-02-02 08:29:53.271,NULL,2025-01-03 00:00:00,8864614,29,,False,True
+799,True,12,2,mary.kanyua@undp.org,Mary,Kanyua,1234,C@72ea4d75,254723341866,mary.kanyua@undp.org,2024-02-02 08:40:49.657,NULL,2025-01-31 00:00:00,N000064841,12,NULL,False,True
+800,True,12,2,Kayeli.ian@un.org,Ian,Kayeli,1234,C@105cbe31,254718508150,Kayeli.ian@un.org,2024-02-02 09:17:42.588,NULL,2025-01-01 00:00:00,71431647,13,,False,True
+801,True,12,2,alice.kingoo@un.org,Alice,Kingoo ,1234,C@60d0fa6a,0723630052,alice.kingoo@un.org,2024-02-02 10:02:50.42,NULL,2025-06-30 00:00:00,649525,13,NULL,False,True
+802,True,934,2,john.musyimi@wfp.org,John,Musyimi,1234,546481,254722753425,john.musyimi@wfp.org,2024-02-02 10:38:07.887,NULL,2024-12-31 00:00:00,8809845,29,,False,True
+803,True,935,2,calvin.ogweyo@wfp.org,Calvin ,Ogweyo,1234,C@8688901,254769038662,calvin.ogweyo@wfp.org,2024-02-02 10:38:15.963,NULL,2024-11-30 00:00:00,8854457,30,,False,True
+804,True,98,2,margaret.muraya@wfp.org,margaret,muraya,1234,C@1384b758,254736120001,margaret.muraya@wfp.org,2024-02-02 11:10:36.128,NULL,2024-02-02 14:10:00,8810754,31,,False,True
+805,True,98,2,ekiganka@unicef.org,Edgar,Kiganka,1234,C@63aef7fd,254728752101,ekiganka@unicef.org,2024-02-02 11:21:00.019,NULL,2024-02-02 14:20:00,72005947,19,,False,True
+806,True,98,2,Joan.Onyango@un.org,Joan,Onyango,1234,C@265af66d,254714269666,Joan.Onyango@un.org,2024-02-02 14:49:39.637,NULL,2025-02-10 00:00:00,10080178,36,,True,True
+807,True,98,2,carolyn.awuonda@un.org,Carolyn,Awuonda,1234,C@6f8f17d,254725713140,carolyn.awuonda@un.org,2024-02-03 04:55:36.485,NULL,2024-12-31 00:00:00,445539,36,,True,True
+808,True,98,2,bernard.kimutai@un.org,BERNARD,KIMUTAI,1234,C@606312b0,254722637537,bernard.kimutai@un.org,2024-02-04 12:34:41.734,NULL,2025-01-31 00:00:00,315713,36,,True,True
+809,True,98,2,james.kavuwa@un.org,James,Kavuwa,1234,C@687f87ad,254728276361,james.kavuwa@un.org,2024-02-04 12:35:59.919,NULL,2024-02-05 00:00:00,624963,36,,True,True
+810,True,98,2,vigot.rono@un.org,Vigot,Rono,1234,C@1a08784d,254721957641,vigot.rono@un.org,2024-02-04 12:40:46.612,NULL,2025-10-01 00:00:00,10079927,19,NULL,True,True
+811,True,98,2,james.kavuwa,James,Kavuwa,1234,C@2387cef5,254728276361,james.kavuwa,2024-02-04 12:43:33.944,NULL,2025-01-01 00:00:00,624963,36,,True,True
+812,True,98,2,peters.tonui@un.org,peters ,tonui,1234,1234,254717780651,peters.tonui@un.org,2024-02-04 12:49:26.923,NULL,2025-04-14 00:00:00,870796,36,,True,True
+813,True,98,2,noah.kosgei@un.org,Noah,koskey,1234,C@604bbf32,254721781092,noah.kosgei@un.org,2024-02-04 13:09:03.867,NULL,2024-02-04 00:00:00,626799,36,,True,True
+814,True,98,2,wycliffe.odhiambo@un.org,Wycliffe,Odhiambo,1234,C@5b1363f9,254721547198,wycliffe.odhiambo@un.org,2024-02-04 13:17:54.838,NULL,2026-05-22 00:00:00,10042930,36,,True,True
+815,True,98,2,moses.muya@un.org,Muya,Moses,1234,C@6906392e,254721417194,moses.muya@un.org,2024-02-04 13:19:35.954,NULL,2025-07-14 00:00:00,0624891,36,,True,True
+816,True,98,2,hussein.abdi@un.org,Hussein,Abdi,1234,C@42936391,254722633583,hussein.abdi@un.org,2024-02-04 13:23:50.072,NULL,2024-07-31 00:00:00,10033496,36,,True,True
+817,True,98,2,caroline.mauta@un.org,caroline,mauta,1234,C@2dce76,254717216269,caroline.mauta@un.org,2024-02-04 13:31:54.645,NULL,2024-02-09 00:00:00,363561,2,,True,True
+818,True,98,2,peter.nzuva@un.org,Peter,Ngesa,1234,C@665b0750,254746263828,peter.nzuva@un.org,2024-02-04 13:58:51.194,NULL,2025-12-10 00:00:00,10087519,36,,True,True
+819,True,12,2,hillary.otwani@un.org,Hillary ,Otwani,1234,C@62de2c35,254721155448,hillary.otwani@un.org,2024-02-04 15:15:57.516,NULL,2027-12-31 00:00:00,779248,2,,True,True
+820,True,98,2,juliet.mwaura@unwomen.org,Juliet ,Mwaura,1234,C@58f8664b,254708541419,juliet.mwaura@unwomen.org,2024-02-04 16:39:28.211,NULL,2024-07-16 00:00:00,71418469,7,,False,True
+821,True,98,2,rebecca.mwangangi@un.org,Rebecca ,Mwangangi ,1234,C@2d6ab0f0,254721422747,rebecca.mwangangi@un.org,2024-02-04 16:40:53.28,NULL,2024-10-15 00:00:00,10080176,36,,True,True
+822,True,409,2,damaris.mulewa@wfp.org,Damaris,Musyoka ,1234,C@55289dbf,0725317457,damaris.mulewa@wfp.org,2024-02-04 16:48:29.718,NULL,2024-04-27 00:00:00,8861814,29,,False,True
+823,True,98,2,Julian.mshanga@un.org,Julian,Mshanga,1234,C@752eb2cb,254715153789,Julian.mshanga@un.org,2024-02-04 16:53:19.27,NULL,2024-02-05 00:00:00,826700,36,,True,True
+824,True,98,2,lkhaoya76@gmail.com,Lucas,Mukwabi,1234,C@6d6e403f,254729541150,lkhaoya76@gmail.com,2024-02-04 17:21:28.037,NULL,2024-10-07 00:00:00,10270298,36,,True,True
+825,True,98,2,francis.munyalo@un.org,Francis,Munyalo,1234,C@2430240e,254722999112,francis.munyalo@un.org,2024-02-04 17:32:38.093,NULL,2024-11-30 00:00:00,612019,36,,True,True
+826,True,98,2,david.kirogo@un.org,david,kirogo,1234,C@194a8296,254748606376,david.kirogo@un.org,2024-02-04 18:24:52.297,NULL,2025-02-28 00:00:00,813489,2,,False,True
+827,True,98,2,elijah.mairura@un.org,Elijah,Mairura,1234,C@1e6954c6,254708949325,elijah.mairura@un.org,2024-02-04 20:24:16.155,NULL,2024-10-07 00:00:00,10270257,36,,True,True
+828,True,98,2,everlyne.odhiambo@un.org,Everlyne ,Odhiambo,1234,C@1e193024,254728824591,everlyne.odhiambo@un.org,2024-02-05 01:09:54.988,NULL,2024-10-03 00:00:00,71424963,17,,False,True
+829,True,98,2,maureen.majiwa@un.org,Maureen,Majiwa,1234,C@620d53d3,254757296737,maureen.majiwa@un.org,2024-02-05 03:36:42.244,NULL,2024-10-09 00:00:00,10270261,36,,True,True
+830,True,98,2,richard.gitahi@un.org,Richard,Gitahi,1234,C@760d918c,254720536517,richard.gitahi@un.org,2024-02-05 05:36:25.827,NULL,2024-05-15 00:00:00,168462,36,,True,True
+831,True,323,2,benedictor.cheronoh@un.org,Benedictor Cheronoh,Mwaura,1234,C@24d48ca0,254721436787,benedictor.cheronoh@un.org,2024-02-05 06:27:38.569,NULL,2024-05-31 00:00:00,10094911,24,,False,True
+832,True,98,2,winfred.komen@un.org,winifred,komen,1234,C@2f0ac6a3,254721349660,winfred.komen@un.org,2024-02-05 07:30:53.834,NULL,2025-03-12 00:00:00,781511,36,,True,True
+833,True,98,2,miriti@un.org,Rose,Miriti,1234,C@5094159b,254736500455,miriti@un.org,2024-02-05 08:24:50.806,NULL,2025-07-31 00:00:00,917524,6,,False,True
+834,True,98,2,frieda.lukas@un.org,Frieda ,Lukas,1234,C@2074b08c,0794054516,frieda.lukas@un.org,2024-02-05 08:42:50.487,NULL,2024-11-05 00:00:00,71337177,13,,False,True
+835,True,98,2,lydia.wachira@un.org,lydiah ,wachira,1234,C@55cf6426,254797878813,lydia.wachira@un.org,2024-02-05 08:56:57.436,NULL,2024-02-06 00:00:00,10270281,36,,True,True
+836,True,409,2,faith.ndambuki@wfp.org,Faith,Ndambuki,1234,Katunge1979!,254723275124,faith.ndambuki@wfp.org,2024-02-05 09:08:57.446,NULL,2024-02-29 00:00:00,8865324,29,,False,True
+837,True,98,2,beatrice.njenga@undp.org,Gathoni,Njenga,1234,C@1e49d929,254712271818,beatrice.njenga@undp.org,2024-02-05 09:35:24.69,NULL,2024-12-31 00:00:00,N000101275,10,NULL,False,True
+838,True,98,2,jsifuma@unicef.org,Janet,Sifuma,1234,Oghema2@,254721414222,jsifuma@unicef.org,2024-02-05 10:09:49.733,NULL,2024-06-18 00:00:00,206236,19,,False,True
+839,True,12,2,fredrick.kuria@un.org,Fredrick,Kuria,1234,C@19ae0aa0,254726376424,fredrick.kuria@un.org,2024-02-05 10:15:19.738,NULL,2024-09-01 00:00:00,10158607,13,,False,True
+840,True,98,2,asante.kitumbika@un.org,Asante,KITUMBIKA,1234,C@40345086,254706855687,asante.kitumbika@un.org,2024-02-05 11:01:56.256,NULL,2025-10-30 00:00:00,74597,36,,True,True
+841,True,98,2,joseph.langat@un.org,joseph,langat,1234,C@4d61ca63,254724603159,joseph.langat@un.org,2024-02-05 11:23:12.214,NULL,2024-02-05 14:21:00,851934,17,,False,True
+842,True,98,2,lawrence.bebora@un.org,Lawrence,Bebora,1234,C@61b55abd,254723081908,lawrence.bebora@un.org,2024-02-05 11:23:21.586,NULL,2026-05-01 00:00:00,10079338,36,,True,True
+843,True,409,2,faith.nyamai@wfp.org,Faith,Nyamai,1234,2009fm1917,254722471917,faith.nyamai@wfp.org,2024-02-05 11:35:43.875,NULL,2024-12-31 00:00:00,8826188,29,,False,True
+844,True,323,2,martin.musambai@un.org,Martin,Musambai,1234,C@610e4c1d,254721545514,martin.musambai@un.org,2024-02-05 11:44:15.179,NULL,2024-12-31 00:00:00,10028660,24,,False,True
+845,True,53,2,tariro.mbiba@un.org,Tariro,Mbiba,1234,C@14b092b,0115340636,tariro.mbiba@un.org,2024-02-05 12:06:00.753,NULL,2024-03-30 00:00:00,10272096,33,NULL,False,False
+846,True,53,2,r.lubembe@unido.org,Rosemary,Lubembe,1234,C@3e26dec4,254728976832,r.lubembe@unido.org,2024-02-05 12:30:39.531,NULL,2024-06-20 00:00:00,511306,21,,False,True
+847,True,98,2,richard.waiguchu@un.org,Richard,Waiguchu,1234,C@5f89a545,254721788802,richard.waiguchu@un.org,2024-02-05 12:56:48.304,NULL,2025-07-31 00:00:00,879100,13,,False,True
+848,True,98,2,dsimalo@gmail.com,Daisy,Punyua,1234,C@29012fdd,0720269099,dsimalo@gmail.com,2024-02-05 13:18:43.984,NULL,2024-11-05 00:00:00,10270385,2,NULL,False,False
+849,True,749,2,mutunej@who.int,jacob,mutune,1234,C@28a8d338,254721534886,mutunej@who.int,2024-02-05 13:37:55.944,NULL,2025-12-31 00:00:00,201312,32,,False,True
+850,True,98,2,deche@un.org,Susan,Deche,1234,C@2eea9e72,254721444438,deche@un.org,2024-02-05 13:40:44.188,NULL,2033-07-31 00:00:00,855743,2,,False,True
+851,True,409,2,regina.mutisya@wfp.org,Regina,Mutisya,1234,C@1018a374,0702963054,regina.mutisya@wfp.org,2024-02-05 14:17:38.749,NULL,2024-09-30 00:00:00,8851550,29,,False,True
+852,True,98,2,kabaka@un.org,Charles,Kabaka,1234,C@427c58a8,254724410372,kabaka@un.org,2024-02-05 15:17:40.025,NULL,2024-09-13 00:00:00,113624,26,,False,True
+853,True,12,2,Diana.ngina@un.org,Diana,Ngina,1234,C@71865e3d,254738881180,Diana.ngina@un.org,2024-02-05 16:12:39.917,NULL,2024-11-27 00:00:00,71430189,13,,False,True
+854,True,12,2,mark.thuku@un.org,mark,thuku,1234,C@5cf0b4b7,254743038404,mark.thuku@un.org,2024-02-05 16:13:02.976,NULL,2024-07-31 00:00:00,939916,36,,True,True
+855,True,12,2,boniface.kiini@undp.org,Boniface,Kiini,1234,C@3e3ad14e,254722793200,boniface.kiini@undp.org,2024-02-05 21:08:57.705,NULL,2024-12-31 00:00:00,N000024017,10,NULL,False,True
+856,True,749,2,mwihandij@who.int,John,Mwihandi,1234,Matasia@2024,254723551464,mwihandij@who.int,2024-02-06 03:29:39.099,NULL,2024-12-31 00:00:00,07267,32,,False,True
+857,True,98,2,geoffrey.siele@un.org,Geoffrey,Kipngetich,1234,C@71958ae,254725937393,geoffrey.siele@un.org,2024-02-06 09:11:55.331,NULL,2025-01-31 00:00:00,10281506,2,,False,True
+858,True,12,2,constant.cap@un.org,Constant,Cap,1234,C@4eb86465,254721976972,constant.cap@un.org,2024-02-06 09:43:13.7,NULL,2024-03-26 00:00:00,10237876,13,,False,True
+859,True,12,2,bokayo.sora@undp.org,Bokayo,Sora,1234,C@7d484984,0726157804,bokayo.sora@undp.org,2024-02-06 10:24:36.2,NULL,2024-03-31 00:00:00,N000051989,10,NULL,False,True
+860,True,12,2,christabel.nguni@wfp.org,Christabel,Nguni,1234,Elian@2023,254723675989,christabel.nguni@wfp.org,2024-02-06 11:15:36.109,NULL,2024-03-31 00:00:00,8842277,31,,False,True
+861,True,12,2,oliver.rabuor@wfp.org,Oliver,Rabuor,1234,C@lcul@t0r,254704401809,oliver.rabuor@wfp.org,2024-02-06 11:15:51.798,NULL,2024-06-30 00:00:00,8864961,31,,False,True
+862,True,12,2,patrick.wangondu@un.org,Patrick,Wangondu,1234,C@10c00837,254700644333,patrick.wangondu@un.org,2024-02-06 11:18:52.764,NULL,2024-05-30 00:00:00,10073962,2,NULL,False,True
+863,True,12,2,stellah.lagat@un.org,Stellah,Lagat,1234,C@46ce953f,254720455441,stellah.lagat@un.org,2024-02-06 11:48:28.7,NULL,2024-10-07 00:00:00,10270215,36,,True,True
+864,True,12,2,migere.george2024@gmail.com,George,Migere,1234,C@2e4bc9a3,254720673220,migere.george2024@gmail.com,2024-02-06 13:06:05.457,NULL,2024-06-30 00:00:00,290969,10,NULL,False,True
+865,True,12,2,jmaritim@unicef.org,jacqueline,maritim,1234,C@f94671f,254722233156,jmaritim@unicef.org,2024-02-06 13:37:22.506,NULL,2028-01-31 00:00:00,11039,18,NULL,False,False
+866,True,12,2,sarah.mayeku@undp.org,sarah ,Mayeku,1234,C@7892ed9c,254724484545,sarah.mayeku@undp.org,2024-02-06 13:42:55.693,NULL,2024-12-31 00:00:00,625943,10,,False,True
+867,True,409,2,moses.kyuma@wfp.org,Moses,Kyuma,1234,Fidel@2008,254721333592,moses.kyuma@wfp.org,2024-02-06 18:46:50.364,NULL,2024-06-30 00:00:00,8813779,29,,False,True
+868,True,12,2,amakanyi@unicef.org,Agnes,Makanyi,1234,C@22867320,254720280227,amakanyi@unicef.org,2024-02-07 04:53:43.218,NULL,2038-03-01 00:00:00,10944,19,,False,True
+869,True,12,2,anne.pondo@unv.org,Anne,Pondo,1234,C@23996005,254721987798,anne.pondo@unv.org,2024-02-07 06:23:47.749,NULL,2025-09-30 00:00:00,71402909,10,,False,True
+870,True,12,2,caroline.okila@unv.org,Caroline,Okila,1234,C@7f8c73d,254726716784,caroline.okila@unv.org,2024-02-07 06:49:36.45,NULL,2025-07-05 00:00:00,71004324,10,,False,True
+871,True,409,2,ruth.amatalo@wfp.org,ruth,amatalo,1234,C@48791eaf,254722475505,ruth.amatalo@wfp.org,2024-02-07 07:00:21.108,NULL,2024-08-31 00:00:00,08810816,29,,False,True
+872,True,98,2,florence.kisoi@un.org,Florence,Kisoi,1234,C@383a39c1,254721772540,florence.kisoi@un.org,2024-02-07 09:56:52.985,NULL,2024-12-31 00:00:00,614666,36,,True,True
+873,True,98,2,mohammed.halakhe@un.org,Mohammed,Ali,1234,C@412c41fd,254725711314,mohammed.halakhe@un.org,2024-02-07 10:10:52.869,NULL,2024-12-10 00:00:00,10085201,36,,True,True
+874,True,98,2,Kimani.ruo@un.org,Ruo,Kimani,1234,C@3b2033bc,254722808634,Kimani.ruo@un.org,2024-02-07 11:16:21.204,NULL,2024-12-31 00:00:00,626630,36,,True,True
+875,True,98,2,doreen.nanyaro@un.org,Doreen,Nanyaro,1234,C@13c2a0db,254794673016,doreen.nanyaro@un.org,2024-02-07 11:36:07.965,NULL,2025-04-03 00:00:00,71348003,13,,False,True
+876,True,98,2,naomie.masika.mwamutsi@unv.org,Naomie ,Mwamutsi,1234,C@3b7e2c00,0719146010,naomie.masika.mwamutsi@unv.org,2024-02-07 12:16:37.56,NULL,2024-04-11 00:00:00,71425987,10,,False,True
+877,True,98,2,Patrick.munene@un.org,Patrick,munene,1234,munenep538,254720887100,Patrick.munene@un.org,2024-02-07 12:33:45.018,NULL,2024-02-08 00:00:00,55155,36,NULL,True,True
+878,True,12,2,dingo@un.org,Edith,Dingo,1234,C@988e80d,254720800412,dingo@un.org,2024-02-07 12:46:33.292,NULL,2033-01-31 00:00:00,563231,2,,False,True
+879,True,98,2,e.dombori@ifad.org,Elisabeth,Dombori,1234,C@23db8d0c,254721272541,e.dombori@ifad.org,2024-02-07 13:05:43.165,NULL,2024-12-31 00:00:00,861829,3,,False,True
+880,True,98,2,abubakar.omar@un.org,Abubakar,Omar,1234,C@23ee9d25,254726966695,abubakar.omar@un.org,2024-02-07 13:14:07.69,NULL,2024-02-08 00:00:00,10274779,13,,False,True
+881,True,98,2,Angela.manyeki@un.org,Angela,Manyeki,1234,C@66740962,254723802343,Angela.manyeki@un.org,2024-02-07 18:44:21.31,NULL,2025-12-31 00:00:00,559531,13,,False,True
+882,True,98,2,hassan.ngala@un.org,Hassan,Ngala,1234,C@a77e2f4,0769922628,hassan.ngala@un.org,2024-02-08 08:40:14.154,NULL,2024-07-02 00:00:00,71416252,13,,False,True
+883,True,53,2,constance.issika@un.org,Constance,Issika,1234,C@6aa1c2e2,254722215313,constance.issika@un.org,2024-02-09 05:24:26.838,NULL,2024-08-08 00:00:00,495943,2,,False,True
+884,True,409,2,marvin.wambura@wfp.org,marvin,wambura,1234,C@5f16c9db,254720492735,marvin.wambura@wfp.org,2024-02-09 07:27:02.13,NULL,2024-07-31 00:00:00,8825119,29,,False,True
+885,True,409,2,Rosa.Gathoni@wfp.org,Rosa,Gathoni,1234,C@70465aa4,254723257329,Rosa.Gathoni@wfp.org,2024-02-09 11:16:48.351,NULL,2024-04-30 00:00:00,08809982,29,,False,True
+886,True,98,2,salome.mnene@un.org,salome,mnene,1234,C@4b5a8e06,254724659490,salome.mnene@un.org,2024-02-09 17:33:36.356,NULL,2026-05-22 00:00:00,10032913,36,,True,True
+887,True,12,2,adan.abdikadir@un.org,Adan,Ibrahim,1234,C@1f56751e,254727985264,adan.abdikadir@un.org,2024-02-10 05:42:00.674,NULL,2025-11-12 00:00:00,10087516,36,,True,True
+888,True,98,2,cyrus.rotich@un.org,Cyrus,Rotich,1234,C@48f3ee3f,254720466998,cyrus.rotich@un.org,2024-02-10 07:10:45.813,NULL,2025-10-31 00:00:00,180460,36,,True,True
+889,True,409,2,queenter.adhiambo@wfp.org,Queenter,Adhiambo,1234,C@4207bca2,254707158689,queenter.adhiambo@wfp.org,2024-02-12 08:52:09.669,NULL,2024-09-30 00:00:00,8864970,29,,False,True
+890,True,12,2,mercy.kuraru@un.org,mercy,kuraru,1234,Jubilant20141,254723209455,mercy.kuraru@un.org,2024-02-12 09:01:59.32,NULL,2024-12-31 00:00:00,841034,36,,True,True
+891,True,12,2,dennis.muchucha@un.org,Dennis,Muchucha,1234,Menacethe138,25422267252,dennis.muchucha@un.org,2024-02-12 11:27:12.569,NULL,2037-02-25 00:00:00,777187,13,,False,True
+892,True,98,2,chelangat@yn.irg,Mastura,Chelangat,1234,C@7acf5262,254721884903,chelangat@yn.irg,2024-02-12 12:02:36.045,NULL,2024-06-02 00:00:00,601992,13,,False,True
+893,True,98,2,chelangat@un.org,Mastura,Chelangat,1234,C@bbad8bf,254721884903,chelangat@un.org,2024-02-12 12:14:21.664,NULL,2024-06-02 00:00:00,601992,13,,False,True
+894,False,0,2,njiiri@unhcr.org,wambui,njiiri,1234,C@a673d47,254759241177,njiiri@unhcr.org,2024-02-12 12:23:12.729,NULL,2024-02-14 00:00:00,993637,12,de2a569a-d934-464b-9ed8-f7eb4b818a93,False,True
+895,True,98,2,marie.hartmann@un.org,Marie,Hartmann,1234,C@534572df,254111916467,marie.hartmann@un.org,2024-02-12 12:27:29.446,NULL,2024-03-11 00:00:00,10271141,33,,False,True
+896,True,98,2,christian.musombi@un.org,Christian,Musombi,1234,C@3a64a3c0,254726613832,christian.musombi@un.org,2024-02-12 12:45:04.306,NULL,2024-08-04 00:00:00,234949,25,NULL,False,True
+897,True,935,2,lenah.ngumba@wfp.org,lenah,ngumba,1234,C@27397945,254710466229,lenah.ngumba@wfp.org,2024-02-13 07:06:18.356,NULL,2025-01-11 00:00:00,8865388,30,,False,True
+898,True,409,2,ceciliamb@unops.org,Cecilia,Kariuki,1234,C@157f50cd,0722736207,cecilia.kariuki@wfp.org,2024-02-13 08:44:43.702,NULL,2024-05-31 00:00:00,123113,25,NULL,False,True
+899,True,98,2,Emily.kimemia@wfp.org,Emily,Kimemia,1234,C@444849a,254734601162,Emily.kimemia@wfp.org,2024-02-13 09:22:04.585,NULL,2024-08-06 00:00:00,8810765,31,,False,True
+900,True,98,2,geofrey.kitheka@un.org,Geofrey,kitheka,1234,C@466cb664,254706505017,geofrey.kitheka@wfp.org,2024-02-13 10:10:46.521,NULL,2024-06-30 00:00:00,10291350,13,NULL,False,True
+901,True,12,2,maureen.nyagah@unwomen.org,Maureen,Nyagah,1234,C@78d6cfa0,254725677028,maureen.nyagah@unwomen.org,2024-02-13 12:24:51.799,NULL,2025-01-02 00:00:00,71337777,8,,False,True
+902,True,12,2,Jean.komuhangi@un.org,Jean,komuhangi,1234,C@2f1833ea,254799651644,Jean.komuhangi@un.org,2024-02-13 13:25:53.688,NULL,2026-02-09 00:00:00,10160160,36,,True,True
+903,True,98,2,hadi@un.org,Ahmed,Hadi,1234,C@d467bcb,254733591002,hadi@un.org,2024-02-13 17:06:14.319,NULL,2025-02-09 00:00:00,832979,23,,False,True
+904,True,12,2,Beatrice.koske@un.org,Beatrice,Koske,1234,C@16ea0964,254706006568,Beatrice.koske@un.org,2024-02-14 05:42:37.085,NULL,2024-04-01 00:00:00,10277132,2,,False,True
+905,True,12,2,cmutindi@unicef.org,Caroline ,Wawire,1234,C@4f7db808,0791330166,cmutindi@unicef.org,2024-02-14 09:29:18.863,NULL,2024-09-30 00:00:00,72005961,18,,False,True
+906,True,98,2,sharon.wekesa@undp.org,Sharon,Wekesa,1234,C@31f913a9,0710425548,sharon.wekesa@undp.org,2024-02-14 11:46:08.51,NULL,2024-07-31 00:00:00,71342713,10,,False,True
+907,True,98,2,sharon.chepsergon@undp.org,Sharon,Chepsergon,1234,C@432e8d2e,254701416453,sharon.chepsergon@undp.org,2024-02-14 11:49:09.252,NULL,2024-04-10 00:00:00,71330080,10,,False,True
+908,True,98,2,smagu@unicef.org,Samuel,Magu,1234,C@51dcb261,254798986672,smagu@unicef.org,2024-02-14 13:33:19.106,NULL,2025-04-25 00:00:00,193,19,,False,True
+909,True,283,2,educhege@gmail.com,edward,nganga,1234,C@3517390d,254702616783,educhege@gmail.com,2024-02-15 06:20:56.224,NULL,2024-03-25 00:00:00,6692022,37,,False,True
+910,True,98,2,flevian.meso@un.org,Flevian ,Meso,1234,C@50c2123a,0722476652,flevian.meso@un.org,2024-02-15 07:06:38.899,NULL,2026-12-15 00:00:00,657417,2,,False,True
+911,True,98,2,mwalevictor.iebc@gmail.com,UBA,khamisi,1234,C@493156a5,254759769685,mwalevictor.iebc@gmail.com,2024-02-15 07:11:04.629,NULL,2024-02-16 00:00:00,0759769695,14,,False,True
+912,True,12,2,beatrice.otira@unwomen.org,Beatrice,otira,1234,C@154ed9e,254720575755,beatrice.otira@unwomen.org,2024-02-15 12:55:45.52,NULL,2024-12-31 00:00:00,71413344,8,,False,True
+913,True,409,2,Francis.mbuvi@wfp.org,Francis,Mbuvi,1234,C@5aaf4910,254722711967,Francis.mbuvi@wfp.org,2024-02-16 08:10:38.75,NULL,2024-04-30 00:00:00,8809942,29,,False,True
+914,True,98,2,aonyango@unicef.org,Aloyce,Onyango,1234,C@a517fe3,254799966263,aonyango@unicef.org,2024-02-16 08:42:12.646,NULL,2024-07-29 00:00:00,72008315,19,,False,True
+915,True,98,2,Alfred.ofula@wfp.org,Alfred,Ofula,1234,C@321be87d,254722876625,Alfred.ofula@wfp.org,2024-02-18 16:14:23.391,NULL,2024-09-30 00:00:00,8825093,31,,False,True
+916,True,98,2,dominic.kineene@un.org,dominic,kineene,1234,5053Kala,254721278083,dominic.kineene@un.org,2024-02-18 18:23:00.16,NULL,2024-02-19 00:00:00,382504,36,,True,True
+917,True,98,2,benson.nkya@un.org,Benson,Nkya,1234,C@d62a456,254706860298,benson.nkya@un.org,2024-02-19 05:19:57.249,NULL,2025-10-31 00:00:00,796904,36,,True,True
+918,True,98,2,evelyn.etyang@unwomen.org,Evelyn,Etyang,1234,C@10d1a19a,0727433596,evelyn.etyang@unwomen.org,2024-02-19 06:54:25.6,NULL,2025-12-31 00:00:00,71345125,8,,False,True
+919,True,12,2,wanjik.kamira@un.org,Wanjiku,Kamira,1234,C@14099ab1,254705232427,wanjik.kamira@un.org,2024-02-19 10:16:25.205,NULL,2024-05-06 00:00:00,10282588,33,,False,True
+920,True,98,2,lawrence.nyabika@un.org,Lawrence,Nyabika,1234,C@1eca838c,254710707159,lawrence.nyabika@un.org,2024-02-19 11:30:30.482,NULL,2024-06-30 00:00:00,943348,36,,True,True
+921,True,98,2,alice.kiara@un.org,Alice,Kiara,1234,C@76e68fba,254722683336,alice.kiara@un.org,2024-02-19 11:34:32.579,NULL,2025-01-14 00:00:00,629149,36,,True,True
+922,True,98,2,alice.kiara@un.orgio99,Alice,Kiara,1234,C@4ff9b762,254722683336,alice.kiara@un.orgio99,2024-02-19 12:07:59.637,NULL,2025-01-14 00:00:00,629149,36,,True,True
+923,True,98,2,wanjiku.kamira@un.org,Wanjiku,Kamira,1234,C@11b74b22,254705232427,wanjiku.kamira@un.org,2024-02-19 13:30:17.418,NULL,2024-05-06 00:00:00,10282588,33,,False,True
+924,True,98,2,abdi.rasso@un.org,Abdi ,Raso,1234,C@4e12f2aa,254722327192,abdi.rasso@un.org,2024-02-20 06:03:15.85,NULL,2024-12-15 00:00:00,741741,36,,True,True
+925,True,98,2,elijah.kiti@un.org,Elijah ,Mwatsuma,1234,C@72288546,0723743727,elijah.kiti@un.org,2024-02-20 07:58:48.49,NULL,2025-01-14 00:00:00,612649,36,,True,True
+926,True,98,2,elvis.wabwire@un.org,Elvis,Wabwire,1234,C@282975a7,254729149930,elvis.wabwire@un.org,2024-02-20 08:51:56.929,NULL,2024-09-14 00:00:00,415636,36,,True,True
+927,True,98,2,ishaq.nyaga@un.org,ishaq,ibrahim,1234,C@6b170cf0,254725824324,ishaq.nyaga@un.org,2024-02-20 08:52:23.362,NULL,2025-07-30 00:00:00,270827,36,,True,True
+928,True,98,2,rachel.ogega@un.org,Rachel,Ogega,1234,C@604e2588,0729049755,rachel.ogega@un.org,2024-02-20 08:52:26.929,NULL,2025-02-20 00:00:00,962028,36,,True,True
+929,True,98,2,patryk.guenther@un.org,Patryk,Guenther,1234,C@4058c69c,254113327379,patryk.guenther@un.org,2024-02-20 10:32:13.663,NULL,2025-01-15 00:00:00,71432939,13,,False,True
+930,True,12,2,hussein.molu@un.org,Hussein ,Molu ,1234,C@4dfb536f,254721788407,hussein.molu@un.org,2024-02-20 12:32:40.273,NULL,2025-02-01 00:00:00,613151,36,,True,True
+931,True,0,2,hileli@cyinetmax.com,Hassan,Ileli,1234,C@2f00d514,254733770048,hileli@cyinetmax.com,2024-02-20 14:44:21.806,NULL,2024-02-29 00:00:00,1234567,37,142fff45-9daf-43d9-8843-86c528b3a07c,False,True
+932,True,0,2,nganga.n.kuuri@gmail.com,Eliud,Nganga,1234,C@6c7a15e6,254710842937,nganga.n.kuuri@gmail.com,2024-02-20 17:39:01.434,NULL,2025-03-20 00:00:00,10001,37,4e2e5c6a-dafc-455f-bf8c-db05a79253c7,False,True
+933,True,12,2,michelleo@unops.org,michelle,ongori ,1234,C@59b6fa88,254797561445,michelleo@unops.org,2024-02-21 07:22:22.004,NULL,2024-08-14 00:00:00,235368,25,,False,True
+934,False,98,2,Lydiah.Waithagu@wfp.org,Lydiah,WAITHAGU,1234,C@7c429dad,254112809770,Lydiah.Waithagu@wfp.org,2024-02-21 08:23:06.872,NULL,2024-12-31 00:00:00,8866908,29,,False,True
+935,False,98,2,rosemary.jumwa@wfp.org,Rosemary,Jumwa,1234,C@22e45bdb,254707723206,rosemary.jumwa@wfp.org,2024-02-21 12:15:21.142,NULL,2024-04-01 00:00:00,8817861,30,NULL,False,True
+936,False,98,2,jade.mwaniki@wfp.org,Jade,Mwaniki,1234,C@bcf2788,254707723415,jade.mwaniki@wfp.org,2024-02-21 12:20:28.332,NULL,2025-02-28 00:00:00,8824778,30,,False,True
+937,False,98,2,andrew.gikandi@wfp.org,Andrew,Gikandi,1234,C@6f8a218b,254729252778,andrew.gikandi@wfp.org,2024-02-21 12:21:54.904,NULL,2025-03-01 00:00:00,8865329,30,,False,True
+938,False,0,2,hkimemia2008@gmail.com,humphrey,kimemiah,1234,C@3df85555,254727488259,hkimemia2008@gmail.com,2024-02-21 12:47:03.715,NULL,2024-02-22 00:00:00,00603,36,3498d62a-069a-4dbd-a318-a24ee676e8f7,True,True
+939,False,98,2,kimeu@un.org,Charles,Kimeu,1234,C@752e108a,254738999984,kimeu@un.org,2024-02-21 12:56:57.771,NULL,2024-12-31 00:00:00,243217,22,,False,True
+940,True,98,2,monicah.wanjiru.wahome@unv.org,Monicah,Wahome,1234,Mutisya@793648,254743561373,monicah.wanjiru.wahome@unv.org,2024-02-22 05:54:53.433,NULL,2025-12-31 00:00:00,71009412,10,0cd572df-05c9-43d1-a50c-aa185e865f03,False,True
+941,True,98,2,hyrence.onguka@un.org,Hyrence,Onguka,1234,C@1b7d83e6,254717327398,hyrence.onguka@un.org,2024-02-22 08:37:30.175,NULL,2024-08-07 00:00:00,71419999,27,,False,True
+942,False,98,2,patrick.kinuthia@un.org,Patrick,Kinuthia,1234,C@787ab67,254722805466,patrick.kinuthia@un.org,2024-02-22 11:48:45.425,NULL,2024-06-30 00:00:00,369495,9,,False,True
+943,True,283,2,info@sidewaystoursandcarhire.com,Dispatch,Sideways,1234,C@25b336df,254722275231,info@sidewaystoursandcarhire.com,2024-02-23 05:27:14.196,NULL,2025-01-31 00:00:00,12345,37,,False,True
+944,True,0,2,julia.kanyi@un.org,Julia,Kanyi,1234,C@18cd794b,254721568479,julia.kanyi@un.org,2024-02-23 06:28:24.075,NULL,2024-09-14 00:00:00,415714,36,NULL,True,True
+945,False,0,2,,,,1234,C@47aca9b,,,2024-02-23 07:39:47.386,NULL,2024-01-31 00:00:00,,3,,False,True
+946,True,323,2,shirleen.nyadundo@un.org,Shirleen ,Nyadundo,1234,C@77b20807,254795972622,shirleen.nyadundo@un.org,2024-02-23 14:12:58.675,NULL,2024-08-22 00:00:00,5889154,24,,False,True
+947,True,98,2,mecha@un.org,Ismail ,Mecha ,1234,C@56c4b882,0717731601,mecha@un.org,2024-02-26 09:45:40.022,NULL,2027-12-31 00:00:00,162914 ,36,,True,True
+948,True,572,2,teddy.ochieng@un.org,Teddy,Ochieng,1234,C@3ffc0f7b,254720674425,teddy.ochieng@un.org,2024-02-27 06:51:01.625,NULL,2025-01-31 00:00:00,71431190,39,,False,True
+949,True,98,2,jedidah.njeru@un.org,jedidah,njeru,1234,C@c3f3d,2547200304689,jedidah.njeru@un.org,2024-02-27 06:57:38.048,NULL,2026-05-23 00:00:00,10032198,36,,True,True
+950,True,98,2,amos.mbugua@un.org,Amos,Mbugua,1234,C@32756c01,254722924398,amos.mbugua@un.org,2024-02-27 06:58:12.195,NULL,2025-11-30 00:00:00,743704,36,,True,True
+951,True,98,2,ally.babu1@un.org,Ally Said,Babu,1234,C@4e4e3d8a,0768890209,ally.babu1@un.org,2024-02-28 09:46:18.753,NULL,2024-10-08 00:00:00,10100636,2,,False,True
+952,True,98,2,john.mtui@un.org,john,mtui,1234,C@6d519bd2,254714241115,john.mtui@un.org,2024-02-28 11:48:14.37,NULL,2024-12-24 00:00:00,10079923,36,,True,True
+953,True,98,2,michelle.achieng@un.org,Michelle Tracy,Achieng,1234,C@3d13a548,0729561894,michelle.achieng@un.org,2024-02-28 12:52:56.498,NULL,2025-02-11 00:00:00,71435435,13,,False,True
+954,True,98,2,mwitarebeca569@gmail.com,Rebeca,mwita,1234,C@d1f3b67,254741483053,mwitarebeca569@gmail.com,2024-03-02 11:59:42.529,NULL,2024-03-03 00:00:00,24902553,33,,False,True
+955,False,0,2,mamoa@who.int,Anabay,Mamo,1234,C@3c84c569,254724305225,mamoa@who.int,2024-03-04 08:09:34.094,NULL,2024-12-31 00:00:00,165803,32,,False,True
+956,True,934,2,lucas.owino@wfp.org,Lucas,Owino,1234,C@1e2c6fba,254740237332,lucas.owino@wfp.org,2024-03-04 09:39:30.098,NULL,2024-08-14 00:00:00,8868921,29,,False,True
+957,True,98,2,elizabeth.mkerenga1@un.org,Elizabeth ,Mkerenga ,1234,C@68eb6239,0794990396,elizabeth.mkerenga1@un.org,2024-03-06 12:21:09.099,NULL,2025-01-31 00:00:00,71434278,17,,False,True
+958,False,0,2,Esther.wahome@un.org,Esther,Wanjiku ,1234,C@6c961d6d,254727616343,Esther.wahome@un.org,2024-03-07 07:38:23.55,NULL,2025-02-28 00:00:00,10243375,2,526a84f3-c832-41c4-8a8d-ebd80d94060e,False,True
+959,True,12,2,race.khabukwi@un.org,Race,Khabukwi,1234,C@3c73ef66,254799484167,race.khabukwi@un.org,2024-03-08 05:27:12.078,NULL,2024-09-03 00:00:00,71437003 ,13,,False,True
+960,True,0,2,lorna.onsare@un.org,Lorna ,ONSARE,1234,Shelisheli10.,0711847940,lorna.onsare@un.org,2024-03-11 05:44:31.291,NULL,2024-04-24 00:00:00,10272452,13,NULL,False,True
+961,True,323,2,judy.chepkurui@un.org,Judy,Chepkurui ,1234,C@1ac9f400,0721440265,judy.chepkurui@un.org,2024-03-11 09:33:43.307,NULL,2024-07-21 00:00:00,5643558,24,,False,True
+962,True,0,2,Samuel.kimani@undp.org,Samuel,Kimani,1234,C@2d3c7b40,254727111530,Samuel.kimani@undp.org,2024-03-11 10:25:42.452,NULL,2025-01-03 00:00:00,71348701,10,NULL,False,True
+963,True,98,2,eugene.omina@un.org,Eugene,Omina,1234,C@2022c3dc,254721884998,eugene.omina@un.org,2024-03-13 06:28:55.31,NULL,2024-03-13 00:00:00,820921,36,,True,True
+964,True,98,2,anitah.moywaywa@un.org,Anitah,Moywaywa,1234,C@33c3a918,0741860655,anitah.moywaywa@un.org,2024-03-13 07:55:29.61,NULL,2025-02-18 00:00:00,71436234,27,,False,True
+965,True,98,2,anthony.makau@un.org,Anthony ,Makau,1234,C@4433326,254715914475,anthony.makau@un.org,2024-03-13 08:07:51.703,NULL,2025-03-04 00:00:00,71437168,27,,False,True
+966,True,98,2,lucia.mbugua@un.org,Lucia,Mbugua,1234,Love@3lu!,0718917065,lucia.mbugua@un.org,2024-03-13 12:48:36.426,NULL,2024-06-04 00:00:00,2474021,27,,False,True
+967,True,98,2,hillary.kipngeno@un.org,Hillary,Kipngeno,1234,C@4f4ea236,254792139821,hillary.kipngeno@un.org,2024-03-14 07:48:08.83,NULL,2024-07-03 00:00:00,71436999,13,,False,True
+968,True,98,2,aisha.abdi@un.org,Aisha,Abdi,1234,C@508244c,254797583997,aisha.abdi@un.org,2024-03-14 12:51:42.864,NULL,2025-02-28 00:00:00,71436610,13,,False,True
+970,False,0,2,dankip7671@gmail.com,Daniel,Kipchumba,1234,C@1abaf062,254700463015,dankip7671@gmail.com,2024-03-18 09:10:28.019,NULL,2025-04-19 00:00:00,0700463015,33,337026cb-97d7-42ff-b5fd-8773782ca5a2,False,True
+971,True,323,2,akola.munyiri@un.org,Akola,Munyiri,1234,C@1baa9302,254768182680,akola.munyiri@un.org,2024-03-18 12:35:57.709,NULL,2024-09-07 00:00:00,71412607,24,,False,True
+972,True,98,2,emilly.niringiye@un.org,Emilly ,Niringiye ,1234,C@1864ca17,0795081855,emilly.niringiye@un.org,2024-03-19 08:24:55.891,NULL,2025-01-11 00:00:00,71433750,13,,False,True
+973,True,466,2,marindij@who.int,Joseph,Marindi,1234,C@48f3725f,254728984349,marindij@who.int,2024-03-19 09:24:09.047,NULL,2024-06-30 00:00:00,304173,32,NULL,False,True
+974,True,98,2,munyua@unhcr.org,Agnes,Munyua,1234,C@620ef319,254722300374,munyua@unhcr.org,2024-03-20 09:52:48.251,NULL,2024-06-11 00:00:00,251718,12,,False,True
+975,True,98,2,damaris.kanyi@un.org,Damaris,Kanyi,1234,Muringisd58*,0729496499,damaris.kanyi@un.org,2024-03-21 05:36:03.059,NULL,2025-02-25 00:00:00,71418143,13,,False,True
+976,True,98,2,jonathan. tuwei@un.org,Jonathan,Tuwei,1234,C@1d3208d8,254722578908,jonathan. tuwei@un.org,2024-03-24 15:19:47.238,NULL,2025-06-30 00:00:00,233083,36,,True,True
+977,True,98,2,winfred.muchemi@un.org,Winfred,Muchemi,1234,C@1b60b123,254723718908,winfred.muchemi@un.org,2024-03-25 08:23:43.044,NULL,2025-03-14 00:00:00,10282068,2,,False,True
+978,True,98,2,dinah.korir@un.org,DINAH,KORIR,1234,Assembly2019,0722420370,dinah.korir@un.org,2024-03-25 09:33:37.703,NULL,2028-01-31 00:00:00,543435,13,,False,True
+979,True,98,2,tiffany.njoki@un.org,Tiffany ,Njoki,1234,C@788b7850,0704858715,tiffany.njoki@un.org,2024-03-25 12:00:44.894,NULL,2025-03-03 00:00:00,71436885,13,,False,True
+980,True,98,2,vmutero@unicef.org,Violet,Mutero,1234,C@6bb78f83,722249047,vmutero@unicef.org,2024-03-26 09:30:12.656,NULL,2024-12-31 00:00:00,788544,19,,False,True
+981,True,98,2,eunicemw@unops.org,Eunice,Mwaura,1234,C@4d42285d,254722421243,eunicemw@unops.org,2024-03-27 11:44:39.893,NULL,2029-12-31 00:00:00,208631,25,,False,True
+982,True,98,2,sereme@un.org,Elkana,SEREM,1234,C@66fba49c,254722620619,sereme@un.org,2024-04-02 05:00:05.8156,NULL,2024-04-02 00:00:00,554423,2,,False,True
+983,False,0,2,asha.anab@wfp.org,Asha,Anab,1234,C@72be35af,0768988680,asha.anab@wfp.org,2024-04-02 09:59:39.598858,NULL,2024-11-14 00:00:00,8864023,29,8f87e15a-b1d5-4f60-8478-841cd2c2f175,False,True
+984,True,323,2,flavia.ouya@un.org,Flavia,Ouya,1234,C@671355de,254794608503,flavia.ouya@un.org,2024-04-02 10:28:31.324793,NULL,2024-08-09 00:00:00,10263954,24,,False,True
+985,True,98,2,stegmainasm52@gmail.com,Steve,Maina,1234,C@3c9d92c5,254722648470,stegmainasm52@gmail.com,2024-04-02 10:38:03.055814,NULL,2025-03-31 00:00:00,10282788,2,,False,True
+986,True,12,2,john.mwaturi@un.org,John,Mwaturi ,1234,C@2ad6ff45,0721303049,john.mwaturi@un.org,2024-04-02 12:13:55.127851,NULL,2025-12-10 00:00:00,10079339,36,,True,True
+987,True,98,2,franklin.mutwiri@un.org,Franklin,Mutuura,1234,MutuuraMutw1r1@!,254722918642,franklin.mutwiri@un.org,2024-04-02 12:41:48.565014,NULL,2025-10-01 00:00:00,907280,2,,False,True
+988,True,12,2,ewaitha@unicef.org,Elizabeth,Waitha,1234,ewa1973*,254740029163,ewaitha@unicef.org,2024-04-02 13:09:48.58725,NULL,2036-01-31 00:00:00,550300,19,,False,True
+989,True,12,2,sakine@unicef.org,Stanley,Akine,1234,C@598154e4,254720485238,sakine@unicef.org,2024-04-02 13:13:48.662218,NULL,2024-12-31 00:00:00,241049,19,,False,True
+990,True,98,2,aggrey.balah@un.org,Juma,Balah,1234,C@7fe51227,254728608730,aggrey.balah@un.org,2024-04-02 13:21:08.393101,NULL,2024-04-03 00:00:00,10249919,33,,False,True
+991,True,98,2,verna.wakobola@un.org,Verna,wakobola,1234,C@c66ce4b,254723770160,verna.wakobola@un.org,2024-04-03 06:44:44.930825,NULL,2025-02-19 00:00:00,71438802,13,,False,True
+992,True,98,2,winnifred.akiso@un.org,Winnifred,Akiao,1234,C@6ffd59e5,254726702672,winnifred.akiso@un.org,2024-04-03 09:44:17.360823,NULL,2025-02-28 00:00:00,71436614,27,,False,True
+993,True,98,2,kennedy.mati@un.org,kennedy,mati,1234,C@16dac742,254720865491,kennedy.mati@un.org,2024-04-04 03:55:45.953,NULL,2024-04-04 00:00:00,175721,36,,True,True
+994,True,98,2,Eric.Ndirangu@un.org,Eric,Ndirangu,1234,C@2ce65b63,254722106922,Eric.Ndirangu@un.org,2024-04-04 12:28:04.558668,NULL,2024-11-17 00:00:00,899139,13,,False,True
+995,True,12,2,manyango@icao.int,Mildred,Anyango,1234,C@2df4ce5d,254722656161,manyango@icao.int,2024-04-05 07:14:51.875346,NULL,2026-07-24 00:00:00,49099,1,,False,True
+996,True,98,2,joshua.munyao@un.org,joshua,Munyao,1234,C@69a4dad0,254723449010,joshua.munyao@un.org,2024-04-08 06:40:05.590759,NULL,2024-12-31 00:00:00,627499,36,,True,True
+997,True,935,2,sandra.sum@wfp.org,Sandra,Sum,1234,C@1fe42642,0791683933,sandra.sum@wfp.org,2024-04-08 09:58:47.972188,NULL,2024-07-07 00:00:00,8865962,30,,False,True
+999,True,12,2,eherman@unicef.org,Elizabeth,Herman,1234,C@64b9ad17,254713566317,eherman@unicef.org,2024-04-15 11:36:00.737291,NULL,2025-04-01 00:00:00,216623,19,,False,True
+1000,True,12,2,gladys.ogombo@un.org,Gladys,Ogombo,1234,C@248c38c0,254723889185,gladys.ogombo@un.org,2024-04-15 14:39:09.988944,NULL,2024-12-31 00:00:00,350016,13,,False,True
+1001,False,0,2,kkibubi5@gmail.com@unfpa.org,Kevin,kibubi,1234,C@2894b64b,254720672038,kkibubi5@gmail.com@unfpa.org,2024-04-16 11:17:18.696102,NULL,2024-05-16 00:00:00,556966,33,8959687c-9b0f-4f29-8429-e4b666cc0294,False,True
+1002,True,12,2,kkibubi5@gmail.com,Kevin,Kibubi,1234,C@2269d366,254720672038,kkibubi5@gmail.com,2024-04-16 11:19:13.458517,NULL,2024-05-16 00:00:00,556966,16,NULL,False,True
+1003,True,12,2,jmurea@unicef.org,Jacob,Murea,1234,C@1e750fd5,254700716757,jmurea@unicef.org,2024-04-16 11:23:27.367549,NULL,2026-04-30 00:00:00,378597,19,,False,True
+1004,True,12,2,nelly.kangethe@un.org,Nelly,Kangethe,1234,C@612e5654,254726995565,nelly.kangethe@un.org,2024-04-16 13:02:00.87901,NULL,2041-07-31 00:00:00,376821,17,,False,True
+1005,True,12,2,vmaleya@unicef.org,Violet,Maleya,1234,C@1b13f01b,254705180304,vmaleya@unicef.org,2024-04-17 06:15:57.473133,NULL,2027-12-31 00:00:00,992864,19,,False,True
+1006,True,12,2,jackson.kimani1@un.org,Jackson,Kimani,1234,C@156cda44,0727277434,jackson.kimani1@un.org,2024-04-17 11:44:28.658798,NULL,2024-10-14 00:00:00,10107047,2,,False,True
+1007,True,12,2,omaridark4@gmail.com,George,Omari,1234,C@3a7ac426,0704424342,omaridark4@gmail.com,2024-04-17 12:05:01.562411,NULL,2025-12-17 00:00:00,route test,33,,False,True
+1008,True,12,2,mohammed.ahamed@un.org ,Mohammed,Ahmed,1234,C@7414286,254720587777,mohammed.ahamed@un.org ,2024-04-18 06:19:22.713249,NULL,2026-11-30 00:00:00,781219,36,,True,True
+1009,True,12,2,judith.vugutsa@un.org,Judith,Vugutsa,1234,C@3827ceb5,254720512977,judith.vugutsa@un.org,2024-04-19 09:40:39.982447,NULL,2024-10-03 00:00:00,71439411,13,,False,True
+1010,True,12,2,dennis.kiproptoo@un.org,Dennis,Too,1234,Kapkagut1chemiso2,254713503815,dennis.kiproptoo@un.org,2024-04-23 09:02:43.487231,NULL,2025-04-03 00:00:00,E71337326,13,,False,True
+1011,True,12,2,maryanne.mwema@un.org,Maryanne,Mwema,1234,C@16acae95,0712352279,maryanne.mwema@un.org,2024-04-23 09:06:39.798146,NULL,2025-04-10 00:00:00,71440068,13,,False,True
+1012,True,98,2,norah.katunga@un.org,Norah,Katunga,1234,0707nashlalA,0711160661,norah.katunga@un.org,2024-04-23 09:42:28.653177,NULL,2024-10-16 00:00:00,71426677,28,,False,True
+1013,True,98,2,shaban.magili@un.org,Shaban Kashindye,Magili,1234,C@56a77f63,254708130563,shaban.magili@un.org,2024-04-23 09:50:21.238924,NULL,2025-04-07 00:00:00,71439736,13,,False,True
+1014,True,12,2,schale@unicef.org,Sammy ,Chale ,1234,C@37d203d6,254705245991,schale@unicef.org,2024-04-23 15:42:28.313533,NULL,2025-05-31 00:00:00,72007962,19,,False,True
+1015,True,409,2,Alice.mwangi@wfp.org,Alice,Mwangi,1234,C@6b18baef,254729429474,Alice.mwangi@wfp.org,2024-04-29 13:45:17.336901,NULL,2025-05-09 00:00:00,8824629,29,,False,True
+1016,True,409,2,lilian.matama@wfp.org,Lilian,Matama,1234,C@6031512b,254721755425,lilian.matama@wfp.org,2024-04-30 04:47:16.417786,NULL,2025-03-22 00:00:00,08864972,29,,False,True
+1017,True,98,2,alexander.nguriareng@un.org,Alexander,Nguriareng,1234,C@5175ded6,254722576130,alexander.nguriareng@un.org,2024-05-01 14:02:36.899255,NULL,2039-12-31 00:00:00,723966,36,,True,True
+1018,True,98,2,joe.ongom@un.org,joe,ongom,1234,C@5e3f950e,254714240217,joe.ongom@un.org,2024-05-04 11:55:02.622551,NULL,2024-05-05 00:00:00,10079746,36,,True,True
+1019,True,12,2,hakan.ozkan@un.org,Hakan,Özkan,1234,Hkn55999.,0793610826,hakan.ozkan@un.org,2024-05-06 12:51:55.885733,NULL,2025-04-24 00:00:00,71440923,13,,False,True
+1020,True,60,2,muchira@gmail.com,otieno,muchira,1234,C@39b754c5,254739569822,muchira@gmail.com,2024-05-06 18:34:22.858955,NULL,2027-12-06 00:00:00,OM39,37,,False,True
+1021,True,98,2,nuriat. tushemerirwe@un.org,Nuriat,Tushemerirwe,1234,C@638c2ed9,254743030732,nuriat. tushemerirwe@un.org,2024-05-07 09:16:32.041251,NULL,2025-10-16 00:00:00,10079342,36,,True,True
+1022,True,98,2,nuriat.tushemerirwe@un.org,nuriat.tushemerirwe@un.org,Nuriat ,1234,C@685b87b4,254743030732,nuriat.tushemerirwe@un.org,2024-05-07 09:22:11.571131,NULL,2025-10-16 00:00:00,10079342,36,,True,True
+1023,True,409,2,raphael.mwangombe@wfp.org,Raphael,Mwangombe,1234,Kirangu@123456789,0713294690,raphael.mwangombe@wfp.org,2024-05-08 08:42:39.641049,NULL,2024-08-06 00:00:00,8844963,29,,False,True
+1024,True,409,2,tatyana.atyang@wfp.org,Tatyana,Atyang',1234,11@Christine123,254791619660,tatyana.atyang@wfp.org,2024-05-08 08:44:22.386693,NULL,2024-09-06 00:00:00,8866705,29,,False,True
+1025,True,98,2,kennedy.okongo@un.org,Kennedy,Okongo,1234,C@1e5cc045,254725555917,kennedy.okongo@un.org,2024-05-08 13:29:29.963902,NULL,2024-06-30 00:00:00,162953,36,,True,True
+1026,True,98,2,valentinemasheti33@gmail.com,valentine,masheti,1234,C@2757200c,254742334032,valentinemasheti33@gmail.com,2024-05-09 08:28:58.389305,NULL,2024-05-10 00:00:00,01,12,,False,True
+1027,True,98,2,evance.ochoo@un.org,Evance,Ochoo,1234,C@625c97dd,254736499255,evance.ochoo@un.org,2024-05-09 10:39:19.665082,NULL,2026-04-21 00:00:00,71440902,13,,False,True
+1028,True,98,2,kimani.ruo@un.org,Ruo,Kimani,1234,C@b23051b,254722808634,kimani.ruo@un.org,2024-05-09 18:34:29.366429,NULL,2024-12-31 00:00:00,62663p,36,,True,True
+1029,True,98,2,snyagaya@unicef.org,Stanley,Nyagaya,1234,C@b8b9cd6,254798684247,snyagaya@unicef.org,2024-05-10 09:19:44.210977,NULL,2025-03-26 00:00:00,71438805,18,,False,True
+1030,False,0,2,mbitavero@gmail.com,Veronica,Mbita,1234,C@3eb98ae9,254795161223,mbitavero@gmail.com,2024-05-12 04:22:37.650898,NULL,2024-05-13 00:00:00,33792856,32,05bf8e7c-0c20-4864-8133-4039e63e1eb4,False,True
+1031,True,98,2,francis.munyalo@un.org ,Francis,Munyalo,1234,C@48c50010,254722999112,francis.munyalo@un.org ,2024-05-12 11:31:02.010577,NULL,2024-11-30 00:00:00,612019,36,,True,True
+1047,True,0,2,ogwel@unhcr.org,Beatrice,OGWEL,1234,C@5cab6f91,254790025418,ogwel@unhcr.org,2024-05-13 09:47:55.651745,NULL,2025-12-31 00:00:00,197350,12,032c0076-b306-41e2-8bb6-163a2628a1ae,False,True
+1048,True,1047,6,wale@unhcr.org,Peter,Wale,1234,NauliYaKazini2024.,254700894385,wale@unhcr.org,2024-05-13 09:56:01.947976,NULL,2025-01-14 00:00:00,177517,12,,False,True
+1049,True,1047,6,kotut@unhcr.org,Karen,Kotut,1234,Kakuma2013!,254721332620,kotut@unhcr.org,2024-05-13 09:56:21.701036,NULL,2024-12-31 00:00:00,468339,12,,False,True
+1050,True,1047,6,habimand@unhcr.org,Didier,Habimana,1234,Ndagukunda93!,254713719455,habimand@unhcr.org,2024-05-13 09:56:23.362439,NULL,2024-07-03 00:00:00,71431975,12,,False,True
+1051,True,1047,6,mwangie@unhcr.org,Esther,Mwangi,1234,Shuttle2024,254705912490,mwangie@unhcr.org,2024-05-13 09:56:36.971207,NULL,2024-12-31 00:00:00,73008037,12,,False,True
+1052,True,1047,6,sidibe@unhcr.org,Fatumata,Sidibe,1234,Nankoria1@,254722464331,sidibe@unhcr.org,2024-05-13 09:57:05.130422,NULL,2024-12-31 00:00:00,849559,12,,False,True
+1053,True,1047,6,mlongo@unhcr.org,Joseph,Mlongo,1234,C@2fbd2d90,254702262696,mlongo@unhcr.org,2024-05-13 09:57:24.890846,NULL,2026-12-31 00:00:00,0071065,12,,False,True
+1054,True,1047,6,kariru@unhcr.org,Winfred,Kriru,1234,W@nj1ru$me,0722862416,kariru@unhcr.org,2024-05-13 09:57:26.496604,NULL,2024-12-31 00:00:00,540356,12,,False,True
+1055,True,1047,6,salim@unhcr.org,Mohamed,salim,1234,C@2c475231,254728604398,salim@unhcr.org,2024-05-13 09:57:29.506764,NULL,2024-05-14 00:00:00,046962,12,,False,True
+1056,True,1047,6,jepkoecs@unhcr.org,Scolastica,Jepkoech,1234,Jamari2019!,254728340035,jepkoecs@unhcr.org,2024-05-13 09:57:36.294573,NULL,2026-02-28 00:00:00,500163,12,,False,True
+1057,True,1047,6,chomba@unhcr.org,Charity,Chomba,1234,CHARlyn@73,254722677992,chomba@unhcr.org,2024-05-13 09:57:39.745004,NULL,2025-01-14 00:00:00,660345,12,,False,True
+1058,True,1047,6,muchege@unhcr.org,Evans ,Muchege,1234,2024Mafura@2024,254719292555,muchege@unhcr.org,2024-05-13 09:57:39.781295,NULL,2024-05-14 00:00:00,198993,12,,False,True
+1059,True,1047,6,muigaia@unhcr.org,Anne,Gatei,1234,Nathan87,254710653836,muigaia@unhcr.org,2024-05-13 09:58:22.216897,NULL,2028-05-24 00:00:00,673258,12,,False,True
+1060,True,1047,6,kavua@unhcr.org,Nancy,Chiuri,1234,ispeaklife1987$,0712507350,kavua@unhcr.org,2024-05-13 09:58:27.714903,NULL,2024-12-31 00:00:00,5121479,12,,False,True
+1061,True,1047,2,kingori@unhcr.org,David,Kingori,1234,C@221facf6,254723245461,kingori@unhcr.org,2024-05-13 10:02:24.986329,NULL,2025-10-31 00:00:00,786340,12,NULL,False,True
+1062,True,98,2,charles_bamfo@hotmail.com,Charles,Bamfo Jnr,1234,C@7f47c5a4,0793881216,charles_bamfo@hotmail.com,2024-05-13 10:56:40.081882,NULL,2025-02-06 00:00:00,71434966,13,,False,True
+1063,True,323,2,johnmarknjui@gmail.com,JOHN,NJUI,1234,Lonewolf6,0713022069,johnmarknjui@gmail.com,2024-05-13 11:10:33.814347,NULL,2024-11-05 00:00:00,217883,24,,False,True
+1064,True,1047,6,gichuhit@unhcr.org,Mumbi ,Gichuhi,1234,C@3643afb,254714353171,gichuhit@unhcr.org,2024-05-13 16:34:43.881255,NULL,2024-12-31 00:00:00,73008239,12,,False,True
+1065,True,935,2,edward.njuguna@wfp.org,Edward,Njuguna,1234,C@2c11eb90,254727907692,edward.njuguna@wfp.org,2024-05-14 09:47:39.750393,NULL,2024-06-01 00:00:00,8866395,30,,False,True
+1066,True,98,2,ckamonde@unicef.org,Charles,Kamonde,1234,C@7a7836f4,254721352014,ckamonde@unicef.org,2024-05-14 10:37:45.197514,NULL,2024-10-31 00:00:00,995627,19,,False,True
+1067,False,0,2,mainabrian4002@gmail.com,maina,brian,1234,C@2bf213b3,254106540240,mainabrian4002@gmail.com,2024-05-14 12:32:54.246165,NULL,2024-05-31 00:00:00,mziza,13,,False,True
+1068,True,98,2,owen.mugesi@un.org,Owen,Mugesi,1234,C@7bee5a70,254726638108,owen.mugesi@un.org,2024-05-15 07:04:12.029158,NULL,2024-11-01 00:00:00,71441886,27,,False,True
+1069,True,409,2,livingstone.mumelo@wfp.org,Livingstone,Mumelo,1234,C@320b2dd7,254704159594,livingstone.mumelo@wfp.org,2024-05-15 08:56:48.819522,NULL,2025-05-12 00:00:00,8869504,29,,False,True
+1070,True,98,2,mmmbaga@unicef.org,Mariam,Mmbaga,1234,C@1530e91f,0792327721,mmmbaga@unicef.org,2024-05-15 13:13:33.37291,NULL,2025-03-09 00:00:00,71325110,18,,False,True
+1071,True,98,2,ali19@un.org,Luluwa,Ali,1234,C@22d7ed1d,254727532144,ali19@un.org,2024-05-18 12:39:03.780418,NULL,2024-12-31 00:00:00,179534,23,,False,True
+1072,True,98,2,mohamedrashid.haji@un.org,Mohamedrashid,Haji,1234,C@3644c06,254720311197,mohamedrashid.haji@un.org,2024-05-20 06:31:04.033122,NULL,2025-01-31 00:00:00,71436873,27,,False,True
+1073,True,98,2,letare.mwanga@un.org,Letare,Mwanga,1234,Simba1234,254701850869,letare.mwanga@un.org,2024-05-20 13:10:21.86438,NULL,2024-12-31 00:00:00,502628,36,,True,True
+1074,True,98,2,dorcas.kilimtali@un.org,Dorcas,Kilimtali,1234,Mzaitunii95!,0748363974,dorcas.kilimtali@un.org,2024-05-21 11:49:16.930819,NULL,2026-02-23 00:00:00,10160171,36,,True,True
+1075,True,1047,2,matara@unhcr.org,Nancy,Matara,1234,Daisy@9209,254729550176,matara@unhcr.org,2024-05-21 12:48:11.722804,NULL,2025-05-16 00:00:00,10037292,12,NULL,False,True
+1076,True,98,2,livingstone.kubo@un.org,Livingstone ,Mbala ,1234,C@f29df2c,0716830111,livingstone.kubo@un.org,2024-05-21 14:54:43.496877,NULL,2024-12-24 00:00:00,10087787,2,,False,True
+1077,True,98,2,vivianmuchiri@gmail.com,Vivian ,Muchiri,1234,C@2f687e69,0758190189,vivianmuchiri@gmail.com,2024-05-22 06:36:38.688153,NULL,2024-11-20 00:00:00,10291996,40,NULL,False,True
+1078,False,0,2,gregory.otieno@unwomen,Gregory,Otieno,1234,C@3e9e3c96,254710645847,gregory.otieno@unwomen,2024-05-24 06:58:32.984137,NULL,2024-05-24 00:00:00,71441889,8,7484f0f5-2b14-4c36-bee9-80a498215e74,False,True
+1079,False,0,2,henrymanyonyi4@gmail.com,Henry,Manyonyi,1234,C@6b97b29e,254708180665,henrymanyonyi4@gmail.com,2024-05-24 14:37:13.472022,NULL,2027-07-01 00:00:00,12345678,32,86197d1f-acc4-4c5f-a770-649814639bdf,False,True
+1080,True,98,2,gladys.cheserek@un.org,Gladys,Cheserek,1234,C@4c4f4c9c,254722300218,gladys.cheserek@un.org,2024-05-28 07:52:05.458381,NULL,2024-11-07 00:00:00,10288347,2,,False,True
+1081,True,98,2,cwahome@unicef.org,CYRUS,WAHOME,1234,C@66237236,254720986186,cwahome@unicef.org,2024-05-28 11:57:47.282573,NULL,2024-05-29 00:00:00,72009517,19,,False,True
+1082,True,323,2,Clarence.karanja@un.org,Clarence,Karanja,1234,C@729e0946,254725547337,Clarence.karanja@un.org,2024-05-28 17:41:46.840782,NULL,2024-11-15 00:00:00,218526,24,,False,True
+1083,True,937,2,lillian.ngonoi@wfp.org,Lillian,Ngonoi,1234,C@5136d678,254722755756,lillian.ngonoi@wfp.org,2024-05-29 09:35:08.780144,NULL,2024-09-26 00:00:00,8869595,30,,False,True
+1084,True,937,2,sheila.muturi@wfp.org,Sheila,Muturi,1234,442020s,254707722601,sheila.muturi@wfp.org,2024-05-30 08:52:00.275039,NULL,2025-05-21 00:00:00,8869571,30,,False,True
+1085,False,0,2,murayamichael2018@gmail.com,michael,muraya,1234,C@7aaf3f8a,254722419478,murayamichael2018@gmail.com,2024-05-30 13:53:02.969299,NULL,2024-05-31 00:00:00,26090538,13,fe54fe7c-a6ed-425e-842f-5e39d5c3df59,False,True
+1086,True,12,2,daud.abdi@un.org,Daud,Abdi,1234,C@27928ab0,0725596690,daud.abdi@un.org,2024-06-03 09:57:35.685772,NULL,2025-09-27 00:00:00,833342,13,,False,True
+1087,True,934,2,mariam.shuary@wfp.org,Mariam,Shuary,1234,C@2fe46a5d,254718144640,mariam.shuary@wfp.org,2024-06-03 12:41:50.461052,NULL,2025-06-02 00:00:00,8869677,29,,False,True
+1088,True,1047,2,mberia@unhcr.org,John,Mberia,1234,C@41b724bb,254722770084,mberia@unhcr.org,2024-06-03 13:12:31.091592,NULL,2024-12-31 00:00:00,815832,12,,False,True
+1089,True,934,2,patrick.lobali@wfp.org,Patrick,Lobali,1234,Kobetraa@2211,254748583494,patrick.lobali@wfp.org,2024-06-04 09:23:37.292516,NULL,2024-09-30 00:00:00,8833961,29,,False,True
+1090,True,98,2,imwai@unicef.org,Irene,Mwai,1234,C@49b9d84e,254721279981,imwai@unicef.org,2024-06-04 11:23:29.512997,NULL,2024-06-04 00:00:00,041487,18,,False,True
+1091,True,98,2,jean.komuhangi@un.org,Jean,komuhangi,1234,C@1c906fd6,254799651644,jean.komuhangi@un.org,2024-06-04 11:46:59.620508,NULL,2025-06-05 00:00:00,10160160,36,,True,True
+1092,True,98,2,paulette.odongo@unwomen.org,Paulette,Odongo,1234,C@7f56f229,254724346344,paulette.odongo@unwomen.org,2024-06-04 11:54:07.27854,NULL,2024-11-01 00:00:00,217838,7,NULL,False,True
+1093,True,98,2,loicen@unops.org,Loice,Ndurah,1234,C@5e3eef24,254725815584,loicen@unops.org,2024-06-05 09:49:40.990809,NULL,2027-12-31 00:00:00,229163,25,,False,True
+1094,True,98,2,victoria.angore@un.org,Victoria,Angore,1234,Kuwona21?,0701878120,victoria.angore@un.org,2024-06-05 10:15:37.582784,NULL,2024-07-04 00:00:00,10286834,33,NULL,False,False
+1095,True,12,2,donah.kigunda@un.org,Donah,Kigunda,1234,C@1c146e8,254797137231,donah.kigunda@un.org,2024-06-05 15:25:33.68259,NULL,2024-10-08 00:00:00,71425449,17,,False,True
+1096,True,98,2,gsharon.sw@gmail.com,sharon,amukohe,1234,C@73033f19,254706050201,gsharon.sw@gmail.com,2024-06-06 11:38:19.483784,NULL,2025-06-02 00:00:00,71444121,33,,False,True
+1097,True,98,2,flavieresilaba@gmail.com,Flavier,Esilaba,1234,C@1822b5c1,254717414432,flavieresilaba@gmail.com,2024-06-06 11:38:51.267006,NULL,2025-05-28 00:00:00,71444079,27,,False,True
+1098,False,0,2,ndiritucarey23@gmail.com,Mary,Ndiritu,1234,C@7ecd53b5,254705565979,ndiritucarey23@gmail.com,2024-06-07 06:18:18.057618,NULL,2024-06-08 00:00:00,25570968,13,67eb5791-499b-46fe-8161-fe72d602202c,False,True
+1099,True,466,2,gathirwas@who.int,SERAH,GATHIRWA ,1234,C@3a3ef432,254729208966,gathirwas@who.int,2024-06-10 11:23:59.967247,NULL,2031-09-30 00:00:00,S202879,32,,False,True
+1100,True,12,2,evans.muthoka@un.org,Evans,Muthoka,1234,C@16624461,254720479610,evans.muthoka@un.org,2024-06-10 11:36:20.171065,NULL,2025-04-02 00:00:00,10186409,13,,False,True
+1101,True,98,2,senjuur.cheworei@un.org,Senjuur,Cheworei ,1234,C@f0f692c,0110929680,senjuur.cheworei@un.org,2024-06-13 12:58:01.249777,NULL,2024-12-31 00:00:00,501703,36,,True,True
+1102,True,98,2,andreu.carroviladoms@un.org,Andreu,Carro VIladoms,1234,C@ea01a8b,0796176909,andreu.carroviladoms@un.org,2024-06-18 06:11:42.418612,NULL,2025-05-31 00:00:00,10291138,13,,False,True
+1103,True,98,2,alessia.iovinelli@un.org,Alessia,Iovinelli,1234,C@6e31c241,254711124355,alessia.iovinelli@un.org,2024-06-18 09:18:24.430726,NULL,2025-05-31 00:00:00,71444306,27,NULL,False,True
+1104,True,98,2,vanessa.tyaba@un.org,Vanessa ,Tyaba ,1234,C@cdabd91,0740924988,vanessa.tyaba@un.org,2024-06-18 09:20:18.984957,NULL,2025-06-06 00:00:00,714445557,13,,False,True
+1106,True,98,2,winnie.vanessa32@gmail.com,Vanessa,Winnie,1234,C@40500bee,254792758770,winnie.vanessa32@gmail.com,2024-06-19 08:21:16.402654,NULL,2024-07-18 00:00:00,10783,33,NULL,False,True
+1107,True,1047,2,lobar@unhcr.org,Everlyne ,Lobar,1234,C@41859767,254723326103,lobar@unhcr.org,2024-06-19 13:17:10.235846,NULL,2028-12-31 00:00:00,73000741,12,,False,True
+1108,True,1047,2,mogaka@unhcr.org,Billiah,Mogaka,1234,C@38a54154,254722617601,mogaka@unhcr.org,2024-06-21 11:14:33.458214,NULL,2024-12-31 00:00:00,214056,12,,False,True
+1109,True,1047,2,elmih@unhcr.org,Hodan,ELMI,1234,yacquubo,254722742168,elmih@unhcr.org,2024-06-24 12:55:18.014959,NULL,2024-06-24 00:00:00,73007809,12,,False,True
+1110,True,1047,2,monje@unhcr.org,Joyce,Monje,1234,1234567890,254723859430,monje@unhcr.org,2024-06-24 13:12:20.18561,NULL,2024-12-31 00:00:00,506290,12,,False,True
+1111,False,0,2,Dominic.mwatela@un.org,Dominic,Mwatela,1234,C@980c5aa,254724393852,Dominic.mwatela@un.org,2024-06-24 14:22:58.24353,NULL,2024-09-12 00:00:00,10292161,24,27b2577d-5951-4aa7-8ba7-36c20c813b95,False,True
+1112,True,98,2,nellymw@unops.org,Nelly ,Mwamburi,1234,C@1cd56475,254727972931,nellymw@unops.org,2024-06-26 05:47:18.655935,NULL,2024-07-01 00:00:00,0222770,25,,False,True
+1113,True,12,2,fridah.kipsang@un.org,Fridah,Kipsang,1234,C@65d6f61,254714314387,fridah.kipsang@un.org,2024-06-27 06:19:11.543682,NULL,2024-08-31 00:00:00,10232156,2,,False,True
+1114,True,12,2,naomi.ngumbi@un.org,Naomi,Ngumbi,1234,C@13a1d3bd,0717638503,naomi.ngumbi@un.org,2024-06-27 12:44:08.046655,NULL,2024-12-12 00:00:00,10115886,13,NULL,False,True
+1115,True,98,2,eunice.kirera@un.org,Eunice,M'kirera,1234,C@2c8d4036,254721351046,eunice.kirera@un.org,2024-06-28 11:43:51.02929,NULL,2025-10-31 00:00:00,627962,36,,True,True
+1116,False,0,2,james@domain.com,james,mwrrekaa,1234,C@3b45de71,08,james@domain.com,2024-06-29 16:09:50.92463,NULL,2024-07-01 00:00:00,1233,15,a1b762a9-6427-41ea-ad62-450b86550133,False,True
+1117,False,0,2,james3@domain.com,james,mwrrekaa,1234,C@5b4297dc,1232,james3@domain.com,2024-06-29 16:13:39.794524,NULL,2025-07-29 00:00:00,1232,10,669d73d3-416a-4875-9873-e633d2bdd9cd,False,True
+1118,False,0,7,john@domain.com,john,doe,1234,C@37c513d7,1234,john@domain.com,2024-06-29 16:26:24.076812,NULL,2024-12-12 00:00:00,1234,19,7700b4db-d800-4dc0-8eb7-ddcbaadfd09b,False,True
+1119,False,0,6,km@domian.com,kenyatta,muhoho,1234,C@700d9a44,12432,km@domian.com,2024-06-29 16:29:09.364861,NULL,2024-12-12 00:00:00,1232,17,f0a2c76b-11d7-4e9b-9beb-51308af7429d,False,True
+1120,False,0,2,francmape@gmail.com,Francis,Akilimali,1234,C@de174de,254722743354,francmape@gmail.com,2024-06-30 16:35:17.84946,NULL,2024-07-31 00:00:00,001,33,1fb5d67b-00fd-4bf8-b0e4-ec0b83959f71,False,True
+1121,True,98,2,mwashuma.charles@gmail.com,Charles,Mwashuma,1234,C@ed3b32b,254721222989,mwashuma.charles@gmail.com,2024-07-02 06:45:55.473791,NULL,2030-12-31 00:00:00,836534,36,,True,True
+1122,True,12,2,Albert.Timothy@un.org,Albert,Timothy,1234,C@215932d9,254727848291,Albert.Timothy@un.org,2024-07-02 08:53:58.609956,NULL,2025-06-30 00:00:00,899294,13,,False,True
+1123,True,98,2,deniseaoko@gmail.com,Denise,Owino,1234,C@320ab7bf,254724963848,denise.owino@un.org,2024-07-03 09:23:29.892634,NULL,2025-06-30 00:00:00,10291127,17,NULL,False,True
+1124,True,935,2,salome.kiama@wfp.org,Salome,Kiama,1234,C@2371e3bb,719887730,salome.kiama@wfp.org,2024-07-03 09:59:50.422504,NULL,2025-06-23 00:00:00,8869855,30,,False,True
+1125,True,98,2,kennedy. karanja@un.org,Kennedy,Karanja,1234,C@80f2f45,254717010641,kennedy. karanja@un.org,2024-07-04 06:14:16.485965,NULL,2025-06-17 00:00:00,71446433,13,,False,True
+1126,True,0,2,kennedy.karanja@un.org,Kennedy,Karanja,1234,C@61425bf8,254717010641,kennedy.karanja@un.org,2024-07-04 06:15:52.221712,NULL,2025-06-17 00:00:00,71446433,13,NULL,False,True
+1127,True,934,2,nimat.khan@wfp.org,Nimat,Khan,1234,C@49485cdc,254702950325,nimat.khan@wfp.org,2024-07-04 09:44:09.889347,NULL,2024-10-02 00:00:00,8867865,29,,False,True
+1128,True,12,2,aaron.lokoel@un.org,Aaron ,Lokoel,1234,C@696686fe,254712389152,aaron.lokoel@un.org,2024-07-05 07:22:21.98133,NULL,2024-09-30 00:00:00,10294820,17,,False,True
+1129,True,937,2,david.kavunja@wfp.org,David ,Kavunja,1234,C@60282606,0714176840,david.kavunja@wfp.org,2024-07-05 09:05:14.835524,NULL,2025-05-12 00:00:00,8869506,30,,False,True
+1130,True,98,2,denise.owino@un.org,Denise,Owino,1234,C@4774d4c6,254724963848,denise.owino@un.org,2024-07-08 08:34:17.660025,NULL,2025-06-30 00:00:00,10291127,17,,False,True
+1131,True,98,2,warorua@un.org,Miriam,Warorua,1234,C@2b082a8c,254721986660,warorua@un.org,2024-07-08 13:22:21.761696,NULL,2025-06-30 00:00:00,134457,26,,False,True
+1132,True,98,2,monicah.wanjiru.wahome@unv.org,Monicah,Wahome,1234,C@9b1701e,254743561373,monicawahome@gmail.com,2024-07-10 15:03:36.99629,NULL,2025-12-31 00:00:00,71009412,10,NULL,False,True
+1133,True,12,2,kjacque08@gmail.com,Jacqueline ,Wainaina ,1234,C@4a473e8c,0720572726,kjacque08@gmail.com,2024-07-14 09:41:54.467858,NULL,2024-12-31 00:00:00,10157643,14,,False,True
+1134,True,98,2,ktanaka@unicef.org,Kei,Tanaka,1234,C@788fc3f8,0113004556,ktanaka@unicef.org,2024-07-17 12:17:18.037607,NULL,2024-11-01 00:00:00,01150162,19,,False,True
+1135,False,0,2,dominic.mwatela@un.org,Mwatela,Dominic,1234,C@70af8283,254724393852,dominic.mwatela@un.org,2024-07-17 13:19:04.126845,NULL,2024-09-12 00:00:00,10292161,24,a45a9859-1f61-41de-849c-f55046e4cb2b,False,True
+1136,True,98,2,Tabitha.nzula.mwanzia@unv.org,Tabitha,Mwanzia,1234,C@6f58344c,254726576960,Tabitha.nzula.mwanzia@unv.org,2024-07-21 11:47:07.741647,NULL,2025-12-31 00:00:00,71009507,10,,False,True
+1137,True,937,2,chegewaithira@gmail.com,Christine ,Chege,1234,C@5fc2a74e,0703380877,chegewaithira@gmail.com,2024-07-22 08:44:50.905758,NULL,2025-06-21 00:00:00,8858087,30,,False,True
+1138,True,98,2,inka.hyttinen@unwomen.org,Inka,Hyttinen,1234,C@1d0b80d7,254701244363,inka.hyttinen@unwomen.org,2024-07-23 08:59:26.142812,NULL,2025-07-14 00:00:00,6194342,8,,False,True
+1139,True,936,2,denis.njogu@wfp.org,Denis,Njogu,1234,C@3a0f4a43,254723079223,denis.njogu@wfp.org,2024-07-24 13:15:58.946889,NULL,2025-05-05 00:00:00,8869444,30,,False,True
+1140,True,98,2,kelvin.kamande@un.org,Kelvin,Kamande,1234,C@3529460a,254705694322,kelvin.kamande@un.org,2024-07-25 08:47:33.163417,NULL,2025-06-30 00:00:00,71348109,13,,False,True
+1141,True,98,2,michelle.gikonyo@un.org,Michelle,Gikonyo,1234,C@217f9891,254700545490,michelle.gikonyo@un.org,2024-07-26 05:37:14.5271,NULL,2025-01-22 00:00:00,10298205,40,,False,True
+1142,True,466,2,simiyua@who.int,Anne,Simiyu,1234,C@2c82e886,254722514158,simiyua@who.int,2024-07-26 16:10:32.257377,NULL,2024-12-31 00:00:00,185889,32,,False,True
+1143,True,98,2,sandra.yebyo@un.org,Sandra,Mebrahtu,1234,C@3eb6971,0706167170,sandra.yebyo@un.org,2024-07-29 12:12:43.43357,NULL,2025-01-22 00:00:00,10298209,33,,False,True
+1144,True,98,2,elvis.ayiemba@un.org,Elvis,Ayiemba,1234,C@54967b42,254725589166,elvis.ayiemba@un.org,2024-07-30 09:03:22.772211,NULL,2025-04-08 00:00:00,71439882,23,,False,True
+1145,True,98,2,mushobozi.manwa@un.org,Mushobozi,Manwa,1234,C@686c4582,254706855685,mushobozi.manwa@un.org,2024-07-31 10:45:10.861086,NULL,2025-11-14 00:00:00,118700,36,,True,True
+1146,True,935,2,tom.oluoch@wfp.org,Tom,oluoch,1234,C@be21f0c,254707723702,tom.oluoch@wfp.org,2024-07-31 11:24:46.08448,NULL,2025-04-01 00:00:00,8824501,30,,False,True
+1147,True,98,2,Rukiya.baraka@un.org,Rukiya,Baraka,1234,C@551b6b5a,254724349196,Rukiya.baraka@un.org,2024-07-31 12:17:54.388593,NULL,2030-08-01 00:00:00,767065,36,,True,True
+1148,True,98,2,onesmus.wambua@un.org,Onesmus,Wambua,1234,C@29bc16d3,254728384296,onesmus.wambua@un.org,2024-07-31 15:12:43.91843,NULL,2024-08-01 00:00:00,10293669,2,,False,True
+1149,True,934,2,bridget.mweseli@wfp.org,Bridget,Mweseli,1234,C@7725ffbb,254723692441,bridget.mweseli@wfp.org,2024-07-31 16:01:27.694388,NULL,2025-03-31 00:00:00,08895976,29,,False,True
+1150,True,937,2,Iptizam.abbeyhassan,Iptizam,Abbey Hassan,1234,C@3c9029a,254719168770,Iptizam.abbeyhassan,2024-08-01 09:32:42.872907,NULL,2024-08-01 00:00:00,8895092,30,,False,True
+1151,True,409,2,Maurine.khaemba@wfp.org,maurine,Khaemba,1234,C@3b32e0a5,254741043856,Maurine.khaemba@wfp.org,2024-08-01 09:52:47.097105,NULL,2025-03-31 00:00:00,101362,29,,False,True
+1152,True,409,2,collins.kimani@wfp.org,Collins,Kimani,1234,Lovechild_1,254746571324,collins.kimani@wfp.org,2024-08-01 12:53:22.816662,NULL,2025-03-31 00:00:00,8895081,29,,False,True
+1153,True,934,2,Cynthia.kamau@wfp.org,cynthia ,kamau,1234,C@6ad92dfb,254713193756,Cynthia.kamau@wfp.org,2024-08-01 13:32:41.336232,NULL,2025-03-14 00:00:00,8895093,29,,False,True
+1154,True,934,2,caroline.chege@wfp.org,Caroline ,Chege,1234,C@41e1d6f3,254724579766,caroline.chege@wfp.org,2024-08-01 14:26:06.83767,NULL,2025-03-31 00:00:00,101363,29,,False,True
+1155,True,98,2,jiner.fan@unwomen.org,Jiner,Fan,1234,C@a41270e,0705609790,jiner.fan@unwomen.org,2024-08-02 07:29:37.694839,NULL,2024-11-27 00:00:00,221001,7,,False,True
+1156,True,409,2,maline.ooko@wfp.org,Maline,Ooko,1234,C@1534881,254796788804,maline.ooko@wfp.org,2024-08-02 07:50:30.63196,NULL,2025-03-31 00:00:00,8895074,29,,False,True
+1157,True,409,2,gloriah.mwangangi@wfp,gloriah,mutheu,1234,C@4bc66ca1,254708826924,gloriah.mwangangi@wfp,2024-08-02 10:04:50.445089,NULL,2025-02-28 00:00:00,8895120,29,,False,True
+1158,True,934,2,iptyzamabbey@gmail.com,Iptizam,Hassan,1234,Aazur2020!,254719168770,iptyzamabbey@gmail.com,2024-08-05 05:18:08.370115,NULL,2025-03-31 00:00:00,101350,29,,False,True
+1159,True,409,2,gloriah.mwangangi@wfp.org,Gloriah Mutheu,Mwangangi,1234,C@27ec2960,254708826924,gloriah.mwangangi@wfp.org,2024-08-05 06:54:18.313872,NULL,2025-02-14 00:00:00,8895120,29,,False,True
+1160,True,98,2,Carole.Wasike@gmail.com,Caroline,Wasike,1234,C@4f3f2f2e,254722751645,Carole.Wasike@gmail.com,2024-08-05 09:11:24.625672,NULL,2025-07-30 00:00:00,316955,19,,False,True
+1161,False,0,2,lenoxwilliam96@gmail.com,lenox,ongesa,1234,C@ce0306f,254741773494,lenoxwilliam96@gmail.com,2024-08-09 10:05:18.689256,NULL,2024-08-10 00:00:00,10293987,33,70de3c39-bc9f-4715-af03-84b983d8fb67,False,True
+1162,True,12,2,isaack.kiprop@undp.org,kiprop,isaack,1234,C@6709d69f,254704245580,isaack.kiprop@undp.org,2024-08-12 07:23:43.691155,NULL,2025-02-04 00:00:00,71450466,10,,False,True
+1163,True,98,2,sidi.mwakalu@un.org,sidi,mwakalu,1234,C@290c62d5,254720473434,sidi.mwakalu@un.org,2024-08-12 11:24:03.351491,NULL,2025-01-23 00:00:00,71450454,24,,False,True
+1164,True,934,2,tracy.kirui@wfp.org,tracy,kirui,1234,12345,254700229588,tracy.kirui@wfp.org,2024-08-12 17:19:29.71841,NULL,2026-03-31 00:00:00,8895088,29,,False,True
+1165,True,98,2,ahmad.gabr@un.org,Ahmad,Gabr,1234,C@78893975,254796002756,ahmad.gabr@un.org,2024-08-13 06:56:16.069072,NULL,2025-05-09 00:00:00,71442474,27,,False,True
+1166,True,98,2,ritah.kanja@un.org,Ritah,Kanja,1234,C@2c30b259,254726022679,ritah.kanja@un.org,2024-08-13 09:51:19.784707,NULL,2025-07-31 00:00:00,71450470,27,,False,True
+1167,True,98,2,sprewitt@unicef.org,Sierra,Prewitt,1234,C@63de301,254745919303,sprewitt@unicef.org,2024-08-13 12:41:05.175553,NULL,2025-07-28 00:00:00,71450457,19,,False,True
+1168,True,12,2,duha.zakaria@un.org,Duha ,Zakaria ,1234,C@435c7729,0796304829,duha.zakaria@un.org,2024-08-14 11:53:39.448087,NULL,2025-09-22 00:00:00,71424950,13,,False,True
+1169,True,98,2,alice.kagumba1@un.org,Alice,Kagumba,1234,C@7f41836,254717591358,alice.kagumba1@un.org,2024-08-14 12:56:36.388936,NULL,2025-07-28 00:00:00,71450449,17,,False,True
+1170,True,98,2,urmanbaeva@unfpa.org,Kamazhan,Urmanbaeva,1234,C@682716bf,254794108549,urmanbaeva@unfpa.org,2024-08-15 12:06:58.823867,NULL,2025-07-29 00:00:00,71449703,15,,False,True
+1171,True,98,2,ally.babu1@un.org,Ally Said,Babu,1234,C@4e0bebbd,254768890209,allybabu37@gmail.com,2024-08-16 08:36:23.138956,NULL,2024-10-06 00:00:00,10100636,36,NULL,True,True
+1172,True,98,2,sheila.karue@un.org,Sheila,Karue,1234,C@2a9f6ffa,0721776517,sheila.karue@un.org,2024-08-19 12:53:50.450639,NULL,2024-10-17 00:00:00,225711,13,,False,True
+1173,True,98,2,grace.odhiambo@un.org,Grace,Odhiambo,1234,C@562f0c6c,254720876463,grace.odhiambo@un.org,2024-08-20 08:20:46.738013,NULL,2024-09-24 00:00:00,233872,25,NULL,False,True
+1174,False,0,2,johnmutuabk@gmail.com,john,kiilu,1234,C@6830bbbc,254705975330,johnmutuabk@gmail.com,2024-08-25 16:22:15.032944,NULL,2024-08-27 00:00:00,23381,2,,False,True
+1175,True,98,2,mercy. kikuyu@undp.org,Mercy,Kikuyu,1234,C@5f82d408,254797822412,mercy. kikuyu@undp.org,2024-08-26 11:36:54.205737,NULL,2024-08-27 00:00:00,71442221,10,,False,True
+1176,True,98,2,nfaith@unicef.org,Nyaboke ,Omache ,1234,C@684fdba0,254719739123,nfaith@unicef.org,2024-08-28 10:12:17.553393,NULL,2025-06-23 00:00:00,71446673,18,,False,True
+1177,True,98,2,mercy.kikuyu@undp.org,Mercy ,Kikuyu,1234,C@57e61fbd,0797822412,mercy.kikuyu@undp.org,2024-08-29 06:25:11.763159,NULL,2024-11-08 00:00:00,71442221,10,,False,True
+1178,True,98,2,ashura.michael@undp.org,Ashura,Michael,1234,C@193ba71f,254738208445,ashura.michael@undp.org,2024-08-29 07:27:26.958404,NULL,2024-08-30 00:00:00,29759437,10,,False,True
+1179,True,98,2,jmwaura@unicef.org,Josephine,Mwaura,1234,C@41c7d96,254728815478,jmwaura@unicef.org,2024-08-29 08:40:17.589948,NULL,2025-04-30 00:00:00,180238,18,,False,True
+1180,True,98,2,david.ombee@undp.org,David,Ombee,1234,C@63cb620b,254700050376,david.ombee@undp.org,2024-08-29 11:45:30.212274,NULL,2025-02-13 00:00:00,71451769,10,,False,True
+1181,True,98,2,vnyakangi@unicef.org,Vivian,Nyakangi,1234,C@6644dd65,725102000,vnyakangi@unicef.org,2024-08-30 10:57:08.498833,NULL,2025-02-28 00:00:00,72007309,19,,False,True
+1182,False,0,2,0nunga4120@gmail.com,Venessa,Onunga,1234,C@976e47c,254742646282,0nunga4120@gmail.com,2024-08-30 20:22:15.637234,NULL,2024-08-30 00:00:00,37856740,33,,False,True
+1183,True,98,2,angelique.umutesi.m@gmail.com,Angelique,Muhavani,1234,C@432f3136,0717977221,angelique.umutesi.m@gmail.com,2024-09-03 08:52:08.431404,NULL,2025-02-28 00:00:00,10301778,33,,False,True
+1184,True,98,2,l_0813@naver.com,Daye,Moon,1234,C@15866132,0713224767,l_0813@naver.com,2024-09-03 13:03:37.737284,NULL,2025-03-01 00:00:00,6188432,8,,False,True
+1185,True,98,2,omari.ogeto@un.org,JAMES,OGETO,1234,C@43b6797a,254720242895,omari.ogeto@un.org,2024-09-04 07:20:35.278365,NULL,2025-01-31 00:00:00,89373,36,,True,True
+1186,True,98,2,anthony.okisegere@un.org,anthony,Ityeng,1234,C@857389f,25407213113366,anthony.okisegere@un.org,2024-09-04 07:25:29.748538,NULL,2025-12-31 00:00:00,741397,36,NULL,False,True
+1187,True,98,2,ronald.ntabo@un.org,Ronald,ntabo,1234,C@5791b00a,254722785876,ronald.ntabo@un.org,2024-09-04 08:08:01.634341,NULL,2025-09-05 00:00:00,182063,36,,True,True
+1188,True,98,2,Irene.wasike@un.org,Irene,wasike,1234,C@1b457964,254728350038,Irene.wasike@un.org,2024-09-08 09:58:23.729954,NULL,2024-09-09 00:00:00,10160201,36,,True,True
+1189,True,98,2,merceline.okoth@un.org,Merceline Atieno,Okoth,1234,C@7c8a3344,0722526185,merceline.okoth@un.org,2024-09-09 12:25:44.588107,NULL,2025-09-01 00:00:00,71452540,9,,False,True
+1190,False,0,2,wanjiku.njuguna@un.org,Wanjiku,Njuguna,1234,C@24c14d51,254728451658,wanjiku.njuguna@un.org,2024-09-09 12:59:09.43664,NULL,2026-08-07 00:00:00,10133774,13,004a00d3-d181-4b91-8ca2-48c9f0ee472a,False,True
+1191,True,98,2,juliet.petlane@un.org,Juliet,Petlane,1234,C@4a63d3c9,254791855150,juliet.petlane@un.org,2024-09-10 05:51:52.009528,NULL,2025-02-21 00:00:00,71451903,27,NULL,False,True
+1192,True,98,2,sara.matasci@un.org,Sara,Matasci,1234,C@7458fa19,0706568118,sara.matasci@un.org,2024-09-11 10:41:07.248795,NULL,2025-01-21 00:00:00,71533727,27,,False,True
+1193,True,98,2,sulastri.manik@un.org,Sulastri,Manik,1234,C@7d70a00f,254720154017,sulastri.manik@un.org,2024-09-11 10:41:07.835602,NULL,2025-08-28 00:00:00,10264965,27,,False,True
+1194,False,0,7,wacera.thande@un.org,Wacera,Thande,1234,C@525e657e,0725555177,wacera.thande@un.org,2024-09-11 13:11:52.790463,NULL,2025-03-07 00:00:00,intern,13,,False,True
+1195,True,98,2,ayub.kiptanui@un.org,Ayub,Kiptanui ,1234,C@7c053dde,0734503922,ayub.kiptanui@un.org,2024-09-11 19:08:12.600088,NULL,2024-12-05 00:00:00,10277948,2,,False,True
+1196,True,98,2,margaret.muchuku@un.org,Margaret,Muchuku,1234,C@374feed6,254721828474,margaret.muchuku@un.org,2024-09-13 06:05:29.109024,NULL,2025-02-28 00:00:00,567923,24,,False,True
+1197,True,98,2,gmusembi@unicef.org,Gabriel,Musembi,1234,C@1b181203,254721922764,gmusembi@unicef.org,2024-09-13 06:36:11.822273,NULL,2026-09-30 00:00:00,10231127,19,,False,True
+1198,True,98,2,paul.ngugi@undp.org,Paul,Ngugi ,1234,C@618703b8,0720925434,paul.ngugi@undp.org,2024-09-13 10:35:26.182411,NULL,2024-12-31 00:00:00,71453346,10,,False,True
+1199,True,98,2,mundiapaul4@gmail.com,Paul ,Ngugi,1234,C@227a91fa,254720925434,mundiapaul4@gmail.com,2024-09-13 10:44:10.492582,NULL,2024-12-31 00:00:00,71453336,10,,False,True
+1200,True,98,2,wilfrida.kwoba@un.org,Wilfrida,Kwoba,1234,C@5b0d3aa3,0725116812,wilfrida.kwoba@un.org,2024-09-17 06:42:09.033053,NULL,2025-12-31 00:00:00,546704,36,,True,True
+1201,True,98,2,dawit.seyoum@un.org,Dawit,Seyoum,1234,C@6f17f672,254741745610,dawit.seyoum@un.org,2024-09-17 15:01:08.873264,NULL,2025-09-01 00:00:00,7145884,2,NULL,False,False
+1202,False,0,2,paulobiero147@gmail.com,Paul,Obiero,1234,C@6fd988fe,254799442437,paulobiero147@gmail.com,2024-09-17 15:37:38.561216,NULL,2024-09-18 00:00:00,129,37,80037cb2-3354-4a24-b8bf-e4655867b4b8,False,True
+1203,True,98,2,lorna.makena@un.org,Lorna,Makena,1234,C@31f972f2,0794167484,lorna.makena@un.org,2024-09-18 09:56:34.195997,NULL,2024-12-31 00:00:00,71452547,23,,False,True
+1204,True,98,2,peter.wangai@un.org,Peter,Wangai,1234,C@6f646a46,254717731586,peter.wangai@un.org,2024-09-20 07:21:01.702685,NULL,2027-12-31 00:00:00,781223,36,,True,True
+1205,True,12,2,gregory otieno@unwomen.org,Gregory,Otieno,1234,C@37d4bc77,254710645847,gregory otieno@unwomen.org,2024-09-23 12:22:58.398845,NULL,2025-05-05 00:00:00,71441889,8,,False,True
+1206,True,98,2,timothy.kibui@un.org,Timothy,Kabui,1234,C@2ff979f9,0791282649,timothy.kibui@un.org,2024-09-24 12:43:55.277013,NULL,2025-08-25 00:00:00,71451932,27,,False,True
+1207,True,98,7,aida.lo@un.org,Aïda,Lo ,1234,C@188e3156,0796384090,aida.lo@un.org,2024-09-25 12:39:24.759952,NULL,2024-12-31 00:00:00,71434513,24,NULL,False,True
+1208,True,98,7,ak.mmbaiza@unesco.org,ANdrew,Kegode,1234,C@6de3d26b,0721442761,ak.mmbaiza@unesco.org,2024-09-25 13:04:17.219058,NULL,2026-08-31 00:00:00,10128528,14,NULL,False,True
+1209,True,0,2,andykegs@gmail.com,Andrew,Kegode,1234,C@36e347bc,0721442761,andykegs@gmail.com,2024-09-26 05:29:56.36592,NULL,2026-08-31 00:00:00,10128528,14,NULL,False,True
+1210,True,98,2,calvin.justus@un.org,Justus ,Bahati ,1234,C@7eaa4574,0712814274,calvin.justus@un.org,2024-09-27 07:05:12.790958,NULL,2025-04-27 00:00:00,10289374,2,,False,True
+1211,True,98,2,naom.iteba@un.org,Naom,Iteba,1234,C@16df6a61,0721422395,naom.iteba@un.org,2024-09-30 06:26:06.121267,NULL,2025-02-14 00:00:00,774106,36,,True,True
+1212,False,0,2,dawitygz2008@gmail.com,Dawit,Yigzaw,1234,C@25d0399f,0741745610,dawitygz2008@gmail.com,2024-09-30 08:10:53.620997,NULL,2025-09-01 00:00:00,7145884,2,87e9bccc-d02d-4165-989d-3e62b0a013e8,False,True
+1213,True,98,2,irene.mwoga@un.org,Irene,Mwoga,1234,C@641ed8ab,0115082483,irene.mwoga@un.org,2024-09-30 08:39:43.303597,NULL,2026-09-14 00:00:00,71005174,33,,False,True
+1214,False,0,7,makopiyo@unicef.org,Maureen,Kopiyo,1234,C@f8fff44,0721538982,makopiyo@unicef.org,2024-09-30 09:39:51.208523,NULL,2029-12-31 00:00:00,739099,19,e54ef434-c273-4ce9-aaf0-f658539a8d9b,False,True
+1215,True,98,2,judy.mugo@undp.org,Judy ,Mugo,1234,C@6b8b18c9,0722354995,judy.mugo@undp.org,2024-09-30 12:07:14.190174,NULL,2024-12-31 00:00:00,80010,10,,False,True
+1216,False,0,2,magatie@who.int,EDNA,MAGATI,1234,C@a6b6b0,0720557094,magatie@who.int,2024-09-30 12:58:51.398968,NULL,2025-12-31 00:00:00,209737,32,75b5dcee-736c-4f82-8899-edd7eef26115,False,True
+1217,True,323,2,Margaret.muchuku@un.org,Margaret,Muchuku,1234,C@1304a39f,254721828474,Margaret.muchuku@un.org,2024-10-01 09:30:12.966835,NULL,2025-02-28 00:00:00,567923,24,,False,True
+1218,True,323,2,christine.okidi@un.org,Christine ,Okidi ,1234,C@1e71c982,0704788433,christine.okidi@un.org,2024-10-01 12:00:08.583279,NULL,2025-03-23 00:00:00,88261874,24,,False,True
+1219,True,98,2,daisy.awuor@un.org,Daisy,Awuor,1234,C@3fffd953,0792444590,daisy.awuor@un.org,2024-10-01 12:04:59.625929,NULL,2025-03-12 00:00:00,10302985,33,,False,True
+1220,True,98,2,locholla@icao.int,Lynette,A Ocholla,1234,C@3a55bfe4,0726929552,apkimoro@yahoo.fr,2024-10-01 12:23:43.412557,NULL,2027-09-30 00:00:00,58254,1,NULL,False,True
+1221,True,98,2,ann.gachingiri@un.org,Ann,Gachingiri,1234,C@319ed0d1,254113452227,ann.gachingiri@un.org,2024-10-01 12:44:24.79345,NULL,2030-04-30 00:00:00,94656,13,,False,True
+1222,True,98,2,dianah.ochwangi@uonwomen.org,Dianah,Ochwangi ,1234,C@7c99a68e,0797260116,dianah.ochwangi@uonwomen.org,2024-10-01 13:07:52.776372,NULL,2025-03-31 00:00:00,227033,7,,False,True
+1223,True,98,2,gregotieno@gmail.com,Gregory,Otieno,1234,C@1bb1c135,254710645847,gregotieno@gmail.com,2024-10-01 13:19:11.417638,NULL,2025-05-05 00:00:00,71441889,8,,False,True
+1224,True,0,2,oguti@unhcr.org,Patrick Ikileng,Oguti,1234,C@6ca29465,254726895673,oguti@unhcr.org,2024-10-04 10:09:41.4996,NULL,2024-12-31 00:00:00,221985,12,NULL,False,True
+1225,False,0,2,kleng93@gmail.com,Patrick Ikileng,Oguti,1234,C@7637a4fe,254726895673,kleng93@gmail.com,2024-10-04 10:14:34.44932,NULL,2024-12-31 00:00:00,221985,12,6e26a0ce-1dfa-4531-921a-56d7352b4665,False,True
+1226,True,98,7,p.limo@unesco.org,Pasaka,Limo,1234,C@7f5308b9,0702194525,p.limo@unesco.org,2024-10-04 10:21:56.028678,NULL,2024-12-31 00:00:00,10165836,14,NULL,False,True
+1227,True,98,2,rosemary.wambui@un.org,Rosemary ,Wambui,1234,C@5999bc7b,0713325380,rosemary.wambui@un.org,2024-10-07 09:43:15.248939,NULL,2025-10-06 00:00:00,10300280,2,,False,True
+1228,True,98,2,petersonberyl@gmail.com,Beryl,Odhiambo,1234,C@33a613ce,0701337534,petersonberyl@gmail.com,2024-10-07 13:17:45.21297,NULL,2026-10-02 00:00:00,6423756,18,,False,True
+1229,True,98,2,dianah.ochwangi@unwomen.org,Dianah,Ochwangi,1234,8884,254797260116,dianah.ochwangi@unwomen.org,2024-10-08 11:28:26.280633,NULL,2025-03-31 00:00:00,227033,7,,False,True
+1230,True,98,2,emily.mwasame@unv.org ,Emily,Mwasame,1234,C@23797cbd,254726695789,emily.mwasame@unv.org ,2024-10-08 11:43:43.820784,NULL,2029-10-09 00:00:00,71455790,7,,False,True
+1231,True,98,2,kwame.kantai@wfp.org,Kwame,Kantai,1234,C@7eb08349,254794994716,kwame.kantai@wfp.org,2024-10-08 12:15:48.147487,NULL,2024-12-31 00:00:00,8829976,31,,False,True
+1232,True,98,2,emily.mwasame@unwomen.org,Emily ,Mwasame,1234,Ethanelyanah2024#,254726695789,emily.mwasame@unwomen.org,2024-10-08 12:44:16.51959,NULL,2029-09-30 00:00:00,71455790,7,,False,True
+1233,True,12,2,antonnette.mutuku@undp.org,Antonnette ,Mutuku,1234,C@16292dfc,254727469160,antonnette.mutuku@undp.org,2024-10-09 08:53:05.349322,NULL,2025-10-01 00:00:00,71455996,10,,False,True
+1234,True,12,2,hellen.shilele1@un.org,Hellen,Shilele,1234,C@73b8b9cb,0704182358,hellen.shilele1@un.org,2024-10-09 12:53:44.405097,NULL,2025-09-30 00:00:00,10143571,17,,False,True
+1235,True,98,2,lazarus.kariithi@un.org,Lazarus,Muki,1234,C@131fbfa0,254798715212,lazarus.kariithi@un.org,2024-10-10 07:13:00.906906,NULL,2024-12-18 00:00:00,10294837,17,,False,True
+1236,True,98,2,k.mokua@unido.org,Kevin,Mokua,1234,C@75d16f15,254799774242,k.mokua@unido.org,2024-10-10 11:31:17.699516,NULL,2025-02-04 00:00:00,222960,21,,False,True
+1237,True,98,7,opportuna.marura@undp.org,Opportuna,Marura,1234,C@69c22f9f,254725177305,opportuna.marura@undp.org,2024-10-10 13:51:46.041516,NULL,2025-07-28 00:00:00,71450076,10,NULL,False,True
+1238,True,935,2,jerono.odhiambo@wfp.org,Jerono,Odhiambo,1234,C@2299fc48,0738936980,jerono.odhiambo@wfp.org,2024-10-11 09:50:55.371508,NULL,2025-09-09 00:00:00,8845725,30,,False,True
+1239,True,98,2,aida.lo@outlook.fr,Aida,Lo ,1234,C@35aef9fe,0796384090,aida.lo@outlook.fr,2024-10-14 07:41:59.589363,NULL,2025-12-31 00:00:00,6077845,24,,False,True
+1240,True,935,2,fancy.jemutai@wfp.org,Fancy,Jemutai,1234,C@657096ce,254723208584,fancy.jemutai@wfp.org,2024-10-15 07:45:18.404458,NULL,2025-07-04 00:00:00,8850391,30,,False,True
+1241,True,98,2,rebecca.nzive@un.org,Rebecca,Nzive,1234,C@6fd3f782,254712554560,rebecca.nzive@un.org,2024-10-15 11:37:05.425769,NULL,2025-08-25 00:00:00,10296463,36,,True,True
+1242,True,98,2,anne.obara@un.org,Anne,Obara,1234,C@247d4336,254723417560,anne.obara@un.org,2024-10-15 11:37:19.344018,NULL,2025-08-25 00:00:00,10296462,36,,True,True
+1243,True,98,2,sylus.musa@un.org,Sylus,Musa,1234,C@4bd4addc,254725560378,sylus.musa@un.org,2024-10-15 11:37:23.291189,NULL,2025-08-25 00:00:00,10297114,36,,True,True
+1244,True,98,2,kyambeju@un.org,Thobias,Kyambeju,1234,!1975Bujesi3,254751595875,kyambeju@un.org,2024-10-15 11:37:41.015232,NULL,2025-08-25 00:00:00,30931,36,,True,True
+1245,True,98,2,maureen.ochieng@un.org,Maureen,Ochieng',1234,C@4a186bab,254729333266,maureen.ochieng@un.org,2024-10-15 11:37:41.700006,NULL,2025-08-25 00:00:00,10296620,36,,True,True
+1246,True,98,2,tabitha.miano@un.org,TABITHA,MIANO,1234,C@4bece2c2,254711165670,tabitha.miano@un.org,2024-10-15 11:37:41.72131,NULL,2025-10-25 00:00:00,10296460,36,,True,True
+1247,True,98,2,masome@un.org,Michael,Masome,1234,@MaryroseM200719MM,254723663589,masome@un.org,2024-10-15 11:37:41.759084,NULL,2025-08-25 00:00:00,10023025,36,,True,True
+1248,True,98,2,sylvia.onkoba@un.org,Sylvia,Onkoba,1234,C@407a1a4,254712677450,sylvia.onkoba@un.org,2024-10-15 11:37:51.577327,NULL,2025-08-25 00:00:00,10300187,36,,True,True
+1249,True,98,2,callestus.chemonges@un.org,Callestus,Chemonges,1234,C@1ad10a65,254718384255,callestus.chemonges@un.org,2024-10-15 11:37:52.386714,NULL,2025-08-25 00:00:00,24144,36,,True,True
+1250,True,98,2,edina.rwabutembo@un.org,Edina,Rwabutembo,1234,C@617a96f,254706914878,edina.rwabutembo@un.org,2024-10-15 11:37:57.669265,NULL,2025-08-25 00:00:00,10142327,36,,True,True
+1251,True,98,2,nzelani@un.org,matrona,nzelani,1234,C@1f07c4df,254708459411,nzelani@un.org,2024-10-15 11:38:02.308043,NULL,2025-08-25 00:00:00,10068161,36,,True,True
+1252,True,98,2,Everson.kaaya@un.org,Everson,Kaaya,1234,C@16db6f7c,254732479197,Everson.kaaya@un.org,2024-10-15 11:38:36.327866,NULL,2025-08-25 00:00:00,10145306,36,,True,True
+1253,True,98,2,vincent.kunga@un.org,Vincent,kunga,1234,C@4eebf457,254726452667,vincent.kunga@un.org,2024-10-15 11:38:55.242506,NULL,2025-08-25 00:00:00,10296459,36,,True,True
+1254,True,98,2,julius.lekoira@un.org,JULIUS,LEKOIRA,1234,C@212b027b,254705772373,julius.lekoira@un.org,2024-10-15 11:39:14.608015,NULL,2025-08-25 00:00:00,10296762,36,,True,True
+1255,True,98,2,naftal.zacharia@un.org,naftal,zacharia,1234,C@6cd43516,254728842748,naftal.zacharia@un.org,2024-10-15 11:39:30.057282,NULL,2025-08-25 00:00:00,10296763,36,,True,True
+1256,True,98,2,tausi.kuzenza@un.org,Tausi,Kuzenza,1234,C@28228bf7,254707282678,tausi.kuzenza@un.org,2024-10-15 11:40:42.868076,NULL,2025-08-25 00:00:00,10145305,36,,True,True
+1257,True,98,2,neema,Neema,Kimumbi,1234,C@5b38e7ad,254743030756,neema,2024-10-16 09:15:41.31297,NULL,2025-04-01 00:00:00,517446,36,,True,True
+1258,True,98,2,Hillary.nadwa@unwomen.org,Hillary Ojwang’,Nandwa,1234,C@17002a0b,0746343000,Hillary.nadwa@unwomen.org,2024-10-16 11:34:22.430302,NULL,2025-09-30 00:00:00,71455728,8,,False,True
+1259,True,98,2,dorcas.ibalai@un.org,Sinaida,IBALAI,1234,C@4ad212b6,254717038784,dorcas.ibalai@un.org,2024-10-16 12:23:53.43464,NULL,2025-10-25 00:00:00,10296618,36,,True,True
+1260,True,98,2,neema.kimumbi@un.org,Neema,Kimumbi,1234,C@3ee9be3c,254743030756,neema.kimumbi@un.org,2024-10-16 15:42:30.000419,NULL,2025-04-01 00:00:00,517446,36,,True,True
+1261,True,98,2,opportuna.marura@undp.org,Opportuna,Marura,1234,C@640bff39,0725177305,mopportuna@gmail.com,2024-10-18 09:20:26.686028,NULL,2025-07-28 00:00:00,71450076,10,NULL,False,True

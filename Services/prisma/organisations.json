@@ -1,0 +1,412 @@
+[
+  {
+    "id": "bb780402-434d-476f-b186-f4e598906d5c",
+    "old_id": "2",
+    "name": "UNON",
+    "agencyType": "SUPERCAPACCOUNT",
+    "parentAgencyId": null,
+    "status": false,
+    "created_at": "2024-09-30T13:06:14.071Z",
+    "updated_at": null
+  },
+  {
+    "id": "ac5b0030-4e32-4a75-82d0-ff2c3a886f61",
+    "old_id": "6",
+    "name": "UNHCR",
+    "agencyType": "SUPERCAPACCOUNT",
+    "parentAgencyId": null,
+    "status": true,
+    "created_at": "2024-09-30T13:06:14.071Z",
+    "updated_at": null
+  },
+  {
+    "id": "d4b70fd1-3dc5-4112-9aab-c87782e3e3ae",
+    "old_id": "7",
+    "name": "Sideways",
+    "agencyType": "SUPERCAPACCOUNT",
+    "parentAgencyId": null,
+    "status": true,
+    "created_at": "2024-09-30T13:06:14.071Z",
+    "updated_at": null
+  },
+  {
+    "id": "e92e86b4-b67d-40f7-bbf7-24ad4ea12898",
+    "old_id": "3",
+    "name": "IFAD",
+    "agencyType": "CAPACCOUNT",
+    "parentAgencyId": "bb780402-434d-476f-b186-f4e598906d5c",
+    "status": true,
+    "created_at": "2024-09-30T13:06:14.072Z",
+    "updated_at": null
+  },
+  {
+    "id": "74c299d2-8603-4e33-8490-786857c5ddab",
+    "old_id": "4",
+    "name": "IMO/ESA RO",
+    "agencyType": "CAPACCOUNT",
+    "parentAgencyId": "bb780402-434d-476f-b186-f4e598906d5c",
+    "status": true,
+    "created_at": "2024-09-30T13:06:14.072Z",
+    "updated_at": null
+  },
+  {
+    "id": "b0370b49-bd3c-4610-8cdf-5954e0cc876a",
+    "old_id": "5",
+    "name": "OIOS INV",
+    "agencyType": "CAPACCOUNT",
+    "parentAgencyId": "bb780402-434d-476f-b186-f4e598906d5c",
+    "status": true,
+    "created_at": "2024-09-30T13:06:14.072Z",
+    "updated_at": null
+  },
+  {
+    "id": "46f9afe7-1e50-4588-9aa9-7d9b8098de6e",
+    "old_id": "7",
+    "name": "UN Women- RB",
+    "agencyType": "CAPACCOUNT",
+    "parentAgencyId": "bb780402-434d-476f-b186-f4e598906d5c",
+    "status": true,
+    "created_at": "2024-09-30T13:06:14.072Z",
+    "updated_at": null
+  },
+  {
+    "id": "a1a45129-782c-4058-9435-f7ec052ca67f",
+    "old_id": "8",
+    "name": "UN Women-KCO",
+    "agencyType": "CAPACCOUNT",
+    "parentAgencyId": "bb780402-434d-476f-b186-f4e598906d5c",
+    "status": true,
+    "created_at": "2024-09-30T13:06:14.072Z",
+    "updated_at": null
+  },
+  {
+    "id": "38fadcf9-ddd6-4dcb-9399-b09b40e5de90",
+    "old_id": "10",
+    "name": "UNDP KCO",
+    "agencyType": "CAPACCOUNT",
+    "parentAgencyId": "bb780402-434d-476f-b186-f4e598906d5c",
+    "status": true,
+    "created_at": "2024-09-30T13:06:14.072Z",
+    "updated_at": null
+  },
+  {
+    "id": "f6852ea3-1f9b-4fa6-a113-d59e0db305bb",
+    "old_id": "11",
+    "name": "UNDP Som",
+    "agencyType": "CAPACCOUNT",
+    "parentAgencyId": "bb780402-434d-476f-b186-f4e598906d5c",
+    "status": true,
+    "created_at": "2024-09-30T13:06:14.072Z",
+    "updated_at": null
+  },
+  {
+    "id": "50eaa7d2-55db-4e62-ad8d-8bc7396288da",
+    "old_id": "13",
+    "name": "UNEP",
+    "agencyType": "CAPACCOUNT",
+    "parentAgencyId": "bb780402-434d-476f-b186-f4e598906d5c",
+    "status": true,
+    "created_at": "2024-09-30T13:06:14.072Z",
+    "updated_at": null
+  },
+  {
+    "id": "f96ef8a4-72c3-40a5-b0bd-736d8a06ee44",
+    "old_id": "14",
+    "name": "UNESCO",
+    "agencyType": "CAPACCOUNT",
+    "parentAgencyId": "bb780402-434d-476f-b186-f4e598906d5c",
+    "status": true,
+    "created_at": "2024-09-30T13:06:14.072Z",
+    "updated_at": null
+  },
+  {
+    "id": "c04d2071-3e1b-44ab-a23b-03e0da2ea1e5",
+    "old_id": "15",
+    "name": "UNFPA KCO",
+    "agencyType": "CAPACCOUNT",
+    "parentAgencyId": "bb780402-434d-476f-b186-f4e598906d5c",
+    "status": true,
+    "created_at": "2024-09-30T13:06:14.072Z",
+    "updated_at": null
+  },
+  {
+    "id": "eed7cef8-642f-4a9f-b205-a4c943e6d020",
+    "old_id": "16",
+    "name": "UNFPA Som",
+    "agencyType": "CAPACCOUNT",
+    "parentAgencyId": "bb780402-434d-476f-b186-f4e598906d5c",
+    "status": true,
+    "created_at": "2024-09-30T13:06:14.072Z",
+    "updated_at": null
+  },
+  {
+    "id": "809450fc-5265-458f-9194-880673150fa2",
+    "old_id": "17",
+    "name": "UNHABITAT",
+    "agencyType": "CAPACCOUNT",
+    "parentAgencyId": "bb780402-434d-476f-b186-f4e598906d5c",
+    "status": true,
+    "created_at": "2024-09-30T13:06:14.072Z",
+    "updated_at": null
+  },
+  {
+    "id": "329ee5e8-fcc6-4934-81c6-e194a90480ae",
+    "old_id": "18",
+    "name": "UNICEF ESARO",
+    "agencyType": "CAPACCOUNT",
+    "parentAgencyId": "bb780402-434d-476f-b186-f4e598906d5c",
+    "status": true,
+    "created_at": "2024-09-30T13:06:14.072Z",
+    "updated_at": null
+  },
+  {
+    "id": "286728af-bb54-4eea-a3ee-1a9982e04ab7",
+    "old_id": "19",
+    "name": "UNICEF KCO",
+    "agencyType": "CAPACCOUNT",
+    "parentAgencyId": "bb780402-434d-476f-b186-f4e598906d5c",
+    "status": true,
+    "created_at": "2024-09-30T13:06:14.072Z",
+    "updated_at": null
+  },
+  {
+    "id": "80f1a188-199b-4562-b152-2717955429b4",
+    "old_id": "21",
+    "name": "UNIDO KCO",
+    "agencyType": "CAPACCOUNT",
+    "parentAgencyId": "bb780402-434d-476f-b186-f4e598906d5c",
+    "status": true,
+    "created_at": "2024-09-30T13:06:14.072Z",
+    "updated_at": null
+  },
+  {
+    "id": "81e6485e-3a65-4b8e-b3e6-9affbdae2923",
+    "old_id": "23",
+    "name": "UNOCHA/RSO-CEA",
+    "agencyType": "CAPACCOUNT",
+    "parentAgencyId": "bb780402-434d-476f-b186-f4e598906d5c",
+    "status": true,
+    "created_at": "2024-09-30T13:06:14.072Z",
+    "updated_at": null
+  },
+  {
+    "id": "9af31135-3e65-4ab3-b641-9aaec9f62ba3",
+    "old_id": "25",
+    "name": "UNOPS",
+    "agencyType": "CAPACCOUNT",
+    "parentAgencyId": "bb780402-434d-476f-b186-f4e598906d5c",
+    "status": true,
+    "created_at": "2024-09-30T13:06:14.072Z",
+    "updated_at": null
+  },
+  {
+    "id": "fe82f7ea-0b03-407d-92ad-fb8182055026",
+    "old_id": "26",
+    "name": "UNSOA",
+    "agencyType": "CAPACCOUNT",
+    "parentAgencyId": "bb780402-434d-476f-b186-f4e598906d5c",
+    "status": true,
+    "created_at": "2024-09-30T13:06:14.072Z",
+    "updated_at": null
+  },
+  {
+    "id": "e048cf13-1f92-4026-9fe0-5cdc91f45cff",
+    "old_id": "27",
+    "name": "UNV UNEP",
+    "agencyType": "CAPACCOUNT",
+    "parentAgencyId": "bb780402-434d-476f-b186-f4e598906d5c",
+    "status": true,
+    "created_at": "2024-09-30T13:06:14.072Z",
+    "updated_at": null
+  },
+  {
+    "id": "3544cbfb-1d43-406e-a4a9-0b756f8ce820",
+    "old_id": "28",
+    "name": "UNV-Habitat",
+    "agencyType": "CAPACCOUNT",
+    "parentAgencyId": "bb780402-434d-476f-b186-f4e598906d5c",
+    "status": true,
+    "created_at": "2024-09-30T13:06:14.072Z",
+    "updated_at": null
+  },
+  {
+    "id": "c98fe8e9-b8d2-4468-9f69-204afb87f720",
+    "old_id": "31",
+    "name": "WFP-Somalia",
+    "agencyType": "CAPACCOUNT",
+    "parentAgencyId": "bb780402-434d-476f-b186-f4e598906d5c",
+    "status": true,
+    "created_at": "2024-09-30T13:06:14.072Z",
+    "updated_at": null
+  },
+  {
+    "id": "2f207f20-c21c-4570-aed5-646c13deff27",
+    "old_id": "2",
+    "name": "UNON",
+    "agencyType": "CAPACCOUNT",
+    "parentAgencyId": "bb780402-434d-476f-b186-f4e598906d5c",
+    "status": true,
+    "created_at": "2024-09-30T13:06:14.072Z",
+    "updated_at": null
+  },
+  {
+    "id": "ec1f0558-1fb3-42bc-a58f-f26eff6470a4",
+    "old_id": "1",
+    "name": "ICAO RO",
+    "agencyType": "CAPACCOUNT",
+    "parentAgencyId": "bb780402-434d-476f-b186-f4e598906d5c",
+    "status": true,
+    "created_at": "2024-09-30T13:06:14.072Z",
+    "updated_at": null
+  },
+  {
+    "id": "520f66f3-0e8a-4e5e-b2fb-2e850516abfb",
+    "old_id": "36",
+    "name": "UNDSS",
+    "agencyType": "CAPACCOUNT",
+    "parentAgencyId": "bb780402-434d-476f-b186-f4e598906d5c",
+    "status": true,
+    "created_at": "2024-09-30T13:06:14.072Z",
+    "updated_at": null
+  },
+  {
+    "id": "47e74239-10fb-4fe1-bd95-ca7e1d6aef35",
+    "old_id": "38",
+    "name": "UNIS",
+    "agencyType": "CAPACCOUNT",
+    "parentAgencyId": "bb780402-434d-476f-b186-f4e598906d5c",
+    "status": true,
+    "created_at": "2024-09-30T13:06:14.072Z",
+    "updated_at": null
+  },
+  {
+    "id": "7296fd15-85c7-49e2-99f6-c7b8e3fa0b7b",
+    "old_id": "37",
+    "name": "X-Test",
+    "agencyType": "CAPACCOUNT",
+    "parentAgencyId": "bb780402-434d-476f-b186-f4e598906d5c",
+    "status": true,
+    "created_at": "2024-09-30T13:06:14.072Z",
+    "updated_at": null
+  },
+  {
+    "id": "ebd5aa38-d67e-4d8e-b76a-dfa73a09735a",
+    "old_id": "32",
+    "name": "WHO",
+    "agencyType": "CAPACCOUNT",
+    "parentAgencyId": "bb780402-434d-476f-b186-f4e598906d5c",
+    "status": true,
+    "created_at": "2024-09-30T13:06:14.072Z",
+    "updated_at": null
+  },
+  {
+    "id": "3edb0b63-beb4-4c69-bdd0-e1ffbf1d2861",
+    "old_id": "29",
+    "name": "WFP KCO",
+    "agencyType": "CAPACCOUNT",
+    "parentAgencyId": "bb780402-434d-476f-b186-f4e598906d5c",
+    "status": true,
+    "created_at": "2024-09-30T13:06:14.072Z",
+    "updated_at": null
+  },
+  {
+    "id": "2d7890d2-e438-479c-b347-06fcd3fb5c24",
+    "old_id": "30",
+    "name": "WFP RB",
+    "agencyType": "CAPACCOUNT",
+    "parentAgencyId": "bb780402-434d-476f-b186-f4e598906d5c",
+    "status": true,
+    "created_at": "2024-09-30T13:06:14.072Z",
+    "updated_at": null
+  },
+  {
+    "id": "309cc56f-c1ec-4138-9ffc-7acabfe30858",
+    "old_id": "22",
+    "name": "UNOCHA Somalia",
+    "agencyType": "CAPACCOUNT",
+    "parentAgencyId": "bb780402-434d-476f-b186-f4e598906d5c",
+    "status": true,
+    "created_at": "2024-09-30T13:06:14.072Z",
+    "updated_at": null
+  },
+  {
+    "id": "38ef98dd-b78f-4db1-8c6e-b345dd7ce581",
+    "old_id": "24",
+    "name": "UNODC",
+    "agencyType": "CAPACCOUNT",
+    "parentAgencyId": "bb780402-434d-476f-b186-f4e598906d5c",
+    "status": true,
+    "created_at": "2024-09-30T13:06:14.072Z",
+    "updated_at": null
+  },
+  {
+    "id": "4472c5b8-54a7-4cd4-9774-87c8eb455c28",
+    "old_id": "9",
+    "name": "UNDRR",
+    "agencyType": "CAPACCOUNT",
+    "parentAgencyId": "bb780402-434d-476f-b186-f4e598906d5c",
+    "status": true,
+    "created_at": "2024-09-30T13:06:14.072Z",
+    "updated_at": null
+  },
+  {
+    "id": "32b27819-4fa5-41bc-a00c-84f64cde246e",
+    "old_id": "39",
+    "name": "OHCHR",
+    "agencyType": "CAPACCOUNT",
+    "parentAgencyId": "bb780402-434d-476f-b186-f4e598906d5c",
+    "status": true,
+    "created_at": "2024-09-30T13:06:14.072Z",
+    "updated_at": null
+  },
+  {
+    "id": "fe860474-ca85-48d8-9773-c1c98476e4ce",
+    "old_id": "40",
+    "name": "UNON Transport",
+    "agencyType": "CAPACCOUNT",
+    "parentAgencyId": "bb780402-434d-476f-b186-f4e598906d5c",
+    "status": true,
+    "created_at": "2024-09-30T13:06:14.072Z",
+    "updated_at": null
+  },
+  {
+    "id": "5f9211e9-e6e5-4868-a6fc-91f64e8d199f",
+    "old_id": "33",
+    "name": "Consultants/Interns ",
+    "agencyType": "CAPACCOUNT",
+    "parentAgencyId": "bb780402-434d-476f-b186-f4e598906d5c",
+    "status": true,
+    "created_at": "2024-09-30T13:06:14.072Z",
+    "updated_at": null
+  },
+  {
+    "id": "13b351a7-0456-4a6e-9736-116fa4ce1cfe",
+    "old_id": "12",
+    "name": "UNHCR",
+    "agencyType": "CAPACCOUNT",
+    "parentAgencyId": "bb780402-434d-476f-b186-f4e598906d5c",
+    "status": true,
+    "created_at": "2024-09-30T13:06:14.072Z",
+    "updated_at": null
+  },
+  {
+    "id": "2ac84115-3355-4780-896b-c4b58d4d150c",
+    "old_id": "20",
+    "name": "UNICEF Som",
+    "agencyType": "CAPACCOUNT",
+    "parentAgencyId": "bb780402-434d-476f-b186-f4e598906d5c",
+    "status": true,
+    "created_at": "2024-09-30T13:06:14.072Z",
+    "updated_at": null
+  },
+  {
+    "id": "6714cd88-05b7-4096-b201-410719ec69a5",
+    "old_id": "6",
+    "name": "SESG-GL",
+    "agencyType": "CAPACCOUNT",
+    "parentAgencyId": "bb780402-434d-476f-b186-f4e598906d5c",
+    "status": true,
+    "created_at": "2024-09-30T13:06:14.072Z",
+    "updated_at": null
+  }
+]
